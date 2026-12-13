@@ -1,0 +1,138 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "UV Black Lighting Bar - 18 LEDs x 3W",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      350,
+      370,
+      180
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Function": {
+      "defaultValue": 25,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            50
+          ],
+          "type": "Effect",
+          "effectName": "Continuous Light"
+        },
+        {
+          "dmxRange": [
+            51,
+            100
+          ],
+          "type": "Effect",
+          "effectName": "Hopping"
+        },
+        {
+          "dmxRange": [
+            101,
+            200
+          ],
+          "type": "Effect",
+          "effectName": "Fade"
+        },
+        {
+          "dmxRange": [
+            201,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Activated",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "UV1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "UV1"
+      }
+    },
+    "UV2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "UV2"
+      }
+    },
+    "UV3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "UV3"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "7-channel",
+      "shortName": "7ch",
+      "channels": [
+        "Dimmer",
+        "Strobe",
+        "Function",
+        "Speed",
+        "UV1",
+        "UV2",
+        "UV3"
+      ]
+    }
+  ]
+}

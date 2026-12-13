@@ -1,0 +1,158 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "SPC149Z1",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "Night Sun"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Macro": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            50
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            51,
+            100
+          ],
+          "type": "Effect",
+          "effectName": "Jump Mode"
+        },
+        {
+          "dmxRange": [
+            101,
+            150
+          ],
+          "type": "Effect",
+          "effectName": "Gradient Mode"
+        },
+        {
+          "dmxRange": [
+            151,
+            200
+          ],
+          "type": "Effect",
+          "effectName": "Pulse Mode"
+        },
+        {
+          "dmxRange": [
+            201,
+            240
+          ],
+          "type": "Effect",
+          "effectName": "Horse Running Mode"
+        },
+        {
+          "dmxRange": [
+            241,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Voice Mode"
+        }
+      ]
+    },
+    "Macro Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "8-channel",
+      "shortName": "8ch",
+      "channels": [
+        "Dimmer",
+        "Strobe",
+        "Macro",
+        "Macro Speed",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    }
+  ]
+}

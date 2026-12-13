@@ -1,0 +1,211 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "WAM36 Aurora LED 36x15W Moving Head Wash Light",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 600,
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "tiltMax": 185
+    }
+  },
+  "availableChannels": {
+    "Tilt": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Shutter": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            8,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Dimmer": {
+      "fineChannelAliases": [
+        "Dimmer fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Red": {
+      "fineChannelAliases": [
+        "Red fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "fineChannelAliases": [
+        "Green fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "fineChannelAliases": [
+        "Blue fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "White": {
+      "fineChannelAliases": [
+        "White fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "CTC": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            4
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            5,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "2000K to 10000K"
+        }
+      ]
+    },
+    "Color Fader": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            11,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Fader"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "7-channel",
+      "shortName": "7ch",
+      "channels": [
+        "Tilt",
+        "Shutter",
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "8-channel",
+      "shortName": "8ch",
+      "channels": [
+        "Tilt",
+        "Shutter",
+        "Dimmer",
+        "CTC",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "9-channel",
+      "shortName": "9ch",
+      "channels": [
+        "Tilt",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine"
+      ]
+    },
+    {
+      "name": "10-channel",
+      "shortName": "10ch",
+      "channels": [
+        "Tilt",
+        "Shutter",
+        "Dimmer",
+        "Dimmer fine",
+        "CTC",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Fader"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "GO18ED",
+  "categories": [
+    "Color Changer"
+  ],
+  "meta": {
+    "authors": [
+      "FX LAB"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      280,
+      240,
+      140
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Mode": {
+      "defaultValue": 24,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            49
+          ],
+          "type": "Effect",
+          "effectName": "Off"
+        },
+        {
+          "dmxRange": [
+            50,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "On"
+        },
+        {
+          "dmxRange": [
+            100,
+            149
+          ],
+          "type": "Effect",
+          "effectName": "MusicMic"
+        },
+        {
+          "dmxRange": [
+            150,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "auto"
+        }
+      ]
+    },
+    "Color wheel rotation": {
+      "defaultValue": 49,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            100,
+            199
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off"
+        },
+        {
+          "dmxRange": [
+            200,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        }
+      ]
+    },
+    "Speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Speed2": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Color": {
+      "defaultValue": 49,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            99
+          ],
+          "type": "ColorPreset",
+          "comment": "Half color (2 colors)",
+          "colors": [
+            "#3fff15",
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            100,
+            199
+          ],
+          "type": "ColorPreset",
+          "comment": "Color",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            200,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "Color2",
+          "colors": [
+            "#00ff00"
+          ]
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "5-channel",
+      "shortName": "5ch",
+      "channels": [
+        "Mode",
+        "Color wheel rotation",
+        "Speed",
+        "Speed2",
+        "Color"
+      ]
+    }
+  ]
+}

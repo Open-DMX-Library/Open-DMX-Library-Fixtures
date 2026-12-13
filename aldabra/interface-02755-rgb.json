@@ -1,0 +1,107 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Interface_02755_RGB",
+  "categories": [
+    "Other"
+  ],
+  "meta": {
+    "authors": [
+      "Aldabra"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      690,
+      30,
+      50
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Reserved": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Undef"
+      }
+    },
+    "Strobe Sync": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Sync"
+      }
+    },
+    "Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Strobe delay": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Delay"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "8-channel",
+      "shortName": "8ch",
+      "channels": [
+        "Green",
+        "Red",
+        "Blue",
+        "Reserved",
+        "Strobe Sync",
+        "Strobe",
+        "Strobe delay",
+        "Reserved"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "PAR56",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "KAM"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      690,
+      30,
+      50
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Color": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "Effect",
+          "effectName": "ShutterClose"
+        },
+        {
+          "dmxRange": [
+            8,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "color"
+        }
+      ]
+    },
+    "Shutter": {
+      "defaultValue": 255,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            1,
+            254
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            255,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "speed": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "CBlue105"
+        },
+        {
+          "dmxRange": [
+            128,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer"
+        },
+        {
+          "dmxRange": [
+            160,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer2"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "MusicHP"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "7-channel",
+      "shortName": "7ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue",
+        "Color",
+        "Shutter",
+        "speed",
+        "Dimmer"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LED Zoom COB LED Par Light",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        50,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Motor": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Amber": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Amber"
+      }
+    },
+    "White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "Reset": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            249
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        }
+      ]
+    },
+    "Motor Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Auto Effect Selection": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Auto Effect Selection"
+        }
+      ]
+    },
+    "Auto Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "5-channel",
+      "shortName": "5ch",
+      "channels": [
+        "Motor",
+        "Dimmer",
+        "Amber",
+        "White",
+        "Reset"
+      ]
+    },
+    {
+      "name": "9-channel",
+      "shortName": "9ch",
+      "channels": [
+        "Motor",
+        "Motor Speed",
+        "Dimmer",
+        "Amber",
+        "White",
+        "Strobe",
+        "Auto Effect Selection",
+        "Auto Speed",
+        "Reset"
+      ]
+    }
+  ]
+}

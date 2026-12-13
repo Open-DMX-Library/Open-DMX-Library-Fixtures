@@ -1,0 +1,193 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Solena Professional Max Par 70 RGBW",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      350,
+      370,
+      180
+    ],
+    "power": 75,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 31,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            63
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            64,
+            249
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Color Change": {
+      "defaultValue": 15,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "CH1-CH5 Working"
+        },
+        {
+          "dmxRange": [
+            32,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Manually Select Static Color"
+        },
+        {
+          "dmxRange": [
+            96,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Auto Color Dimmer"
+        },
+        {
+          "dmxRange": [
+            128,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Auto Color Fade In"
+        },
+        {
+          "dmxRange": [
+            160,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Auto Color Fade Out"
+        },
+        {
+          "dmxRange": [
+            192,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "Auto Color Jumping"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Active Color Jumping",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Color Change Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "5-channel",
+      "shortName": "5ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "8-channel",
+      "shortName": "8ch",
+      "channels": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Change",
+        "Color Change Speed",
+        "Strobe"
+      ]
+    }
+  ]
+}

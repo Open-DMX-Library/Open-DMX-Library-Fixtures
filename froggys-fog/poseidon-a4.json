@@ -1,0 +1,125 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Poseidon A4",
+  "categories": [
+    "Other"
+  ],
+  "meta": {
+    "authors": [
+      "Froggys Fog"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      200,
+      210,
+      470
+    ],
+    "power": 2430,
+    "bulb": {
+      "type": "led",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Fog": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "Fog Off"
+        },
+        {
+          "dmxRange": [
+            11,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Fog"
+        }
+      ]
+    },
+    "Fan Speed": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "PanTiltSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            11,
+            255
+          ],
+          "type": "PanTiltSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Humidity": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            11,
+            81
+          ],
+          "type": "Effect",
+          "effectName": "Low"
+        },
+        {
+          "dmxRange": [
+            82,
+            163
+          ],
+          "type": "Effect",
+          "effectName": "Medium"
+        },
+        {
+          "dmxRange": [
+            164,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "High"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "3-channel",
+      "shortName": "3ch",
+      "channels": [
+        "Fog",
+        "Fan Speed",
+        "Humidity"
+      ]
+    }
+  ]
+}

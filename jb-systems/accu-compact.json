@@ -1,0 +1,319 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "ACCU-COMPACT",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "JB Systems"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      350,
+      370,
+      180
+    ],
+    "power": 60,
+    "bulb": {
+      "type": "led",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        25,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Color Mixing": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Color Mixing"
+      }
+    },
+    "White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "Amber": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Amber"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            14
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            15,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Automatic Modes": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "Open"
+        },
+        {
+          "dmxRange": [
+            32,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Close-Open"
+        },
+        {
+          "dmxRange": [
+            64,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Open-Close"
+        },
+        {
+          "dmxRange": [
+            96,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Open-Close-Open (White)"
+        },
+        {
+          "dmxRange": [
+            128,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Color Fading"
+        },
+        {
+          "dmxRange": [
+            160,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Open-Close-Open (Colors)"
+        },
+        {
+          "dmxRange": [
+            192,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "Color Changing"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Dimmer Modes": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            6,
+            55
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            56,
+            105
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            106,
+            155
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            156,
+            205
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            206,
+            255
+          ],
+          "type": "Intensity"
+        }
+      ]
+    },
+    "Dimmer/Strobe": {
+      "defaultValue": 25,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            51
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            52,
+            103
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            104,
+            155
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            156,
+            255
+          ],
+          "type": "Intensity"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Color Mixing",
+        "White",
+        "Amber",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "5-channel",
+      "shortName": "5ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber"
+      ]
+    },
+    {
+      "name": "9-channel",
+      "shortName": "9ch",
+      "channels": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Strobe",
+        "Automatic Modes",
+        "Speed"
+      ]
+    },
+    {
+      "name": "10-channel",
+      "shortName": "10ch",
+      "channels": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Strobe",
+        "Automatic Modes",
+        "Speed",
+        "Dimmer Modes"
+      ]
+    },
+    {
+      "name": "4-channel (2)",
+      "shortName": "4ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer/Strobe"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Merlin - C - Pro",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Toplite"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      250,
+      320,
+      250
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        18,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 520,
+      "tiltMax": 245
+    }
+  },
+  "availableChannels": {
+    "X": {
+      "fineChannelAliases": [
+        "X fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Y": {
+      "fineChannelAliases": [
+        "Y fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Speed": {
+      "capability": {
+        "type": "EffectSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 127,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            10,
+            127
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            128,
+            254
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            255,
+            255
+          ],
+          "type": "Intensity"
+        }
+      ]
+    },
+    "Gobo": {
+      "defaultValue": 26,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            17
+          ],
+          "type": "Effect",
+          "effectName": "Open"
+        },
+        {
+          "dmxRange": [
+            18,
+            35
+          ],
+          "type": "Effect",
+          "effectName": "Gobo01"
+        },
+        {
+          "dmxRange": [
+            36,
+            53
+          ],
+          "type": "Effect",
+          "effectName": "Gobo02"
+        },
+        {
+          "dmxRange": [
+            54,
+            71
+          ],
+          "type": "Effect",
+          "effectName": "Gobo03"
+        },
+        {
+          "dmxRange": [
+            72,
+            89
+          ],
+          "type": "Effect",
+          "effectName": "Gobo04"
+        },
+        {
+          "dmxRange": [
+            90,
+            107
+          ],
+          "type": "Effect",
+          "effectName": "Gobo05"
+        },
+        {
+          "dmxRange": [
+            108,
+            125
+          ],
+          "type": "Effect",
+          "effectName": "Gobo06"
+        },
+        {
+          "dmxRange": [
+            126,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Gobo07"
+        },
+        {
+          "dmxRange": [
+            128,
+            192
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            193,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        }
+      ]
+    },
+    "Gobo indexation": {
+      "defaultValue": 63,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Index"
+        },
+        {
+          "dmxRange": [
+            128,
+            192
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            193,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        }
+      ]
+    },
+    "Color": {
+      "capability": {
+        "type": "ColorPreset",
+        "comment": "White",
+        "colors": [
+          "#ffffff"
+        ]
+      }
+    },
+    "Focus": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Focus linear"
+      }
+    },
+    "Zoom": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "Zoom simple2"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Zoom simple"
+        }
+      ]
+    },
+    "Reset": {
+      "defaultValue": 99,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            199
+          ],
+          "type": "Effect",
+          "effectName": "Undef"
+        },
+        {
+          "dmxRange": [
+            200,
+            219
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        },
+        {
+          "dmxRange": [
+            220,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Undef2"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "13-channel",
+      "shortName": "13ch",
+      "channels": [
+        "X",
+        "X fine",
+        "Y",
+        "Y fine",
+        "Speed",
+        "Dimmer",
+        "Gobo",
+        "Gobo",
+        "Gobo indexation",
+        "Color",
+        "Focus",
+        "Zoom",
+        "Reset"
+      ]
+    }
+  ]
+}

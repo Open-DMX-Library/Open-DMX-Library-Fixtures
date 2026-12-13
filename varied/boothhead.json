@@ -1,0 +1,290 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "BoothHead",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Shutter": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            11,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Prism": {
+      "defaultValue": 63,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "No Prism"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Prism 3F"
+        }
+      ]
+    },
+    "GOBO Wheel": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "Effect",
+          "effectName": "Open"
+        },
+        {
+          "dmxRange": [
+            16,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "3beam"
+        },
+        {
+          "dmxRange": [
+            32,
+            47
+          ],
+          "type": "Effect",
+          "effectName": "A_DJ_008"
+        },
+        {
+          "dmxRange": [
+            48,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "DTS-0516G087"
+        },
+        {
+          "dmxRange": [
+            64,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "DTS-0516G059"
+        },
+        {
+          "dmxRange": [
+            80,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "DotCone"
+        },
+        {
+          "dmxRange": [
+            96,
+            111
+          ],
+          "type": "Effect",
+          "effectName": "Fan7"
+        },
+        {
+          "dmxRange": [
+            112,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "PLATGBST12"
+        },
+        {
+          "dmxRange": [
+            128,
+            143
+          ],
+          "type": "Effect",
+          "effectName": "3beam"
+        },
+        {
+          "dmxRange": [
+            144,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "A-DJ_008"
+        },
+        {
+          "dmxRange": [
+            160,
+            175
+          ],
+          "type": "Effect",
+          "effectName": "DTS-0516G087"
+        },
+        {
+          "dmxRange": [
+            176,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "DTS-0516G059"
+        },
+        {
+          "dmxRange": [
+            192,
+            207
+          ],
+          "type": "Effect",
+          "effectName": "DotCone"
+        },
+        {
+          "dmxRange": [
+            208,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "Fan7"
+        },
+        {
+          "dmxRange": [
+            224,
+            239
+          ],
+          "type": "Effect",
+          "effectName": "PLATGBST12"
+        },
+        {
+          "dmxRange": [
+            240,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        }
+      ]
+    },
+    "Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Zoom": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom linear"
+      }
+    },
+    "Focus": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Focus linear"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "12-channel",
+      "shortName": "12ch",
+      "channels": [
+        "Pan",
+        "Tilt",
+        "Dimmer",
+        "Shutter",
+        "Prism",
+        "GOBO Wheel",
+        "Speed",
+        "Red",
+        "Green",
+        "Blue",
+        "Zoom",
+        "Focus"
+      ]
+    }
+  ]
+}

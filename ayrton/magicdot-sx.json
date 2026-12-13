@@ -1,0 +1,708 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "MagicDot SX",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Ayrton"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Speed": {
+      "defaultValue": 112,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            225
+          ],
+          "type": "PanTiltSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            226,
+            235
+          ],
+          "type": "PanTiltSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            236,
+            255
+          ],
+          "type": "PanTiltSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Pan Motor Rotation": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt Motor Rotation": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "Shutter & Strobe": {
+      "defaultValue": 15,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            31
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            32,
+            63
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            64,
+            95
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            96,
+            127
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            128,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Flash"
+        },
+        {
+          "dmxRange": [
+            160,
+            191
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            192,
+            223
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Macro": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            8,
+            39
+          ],
+          "type": "Effect",
+          "effectName": "Macro 01"
+        },
+        {
+          "dmxRange": [
+            40,
+            71
+          ],
+          "type": "Effect",
+          "effectName": "Macro 02"
+        },
+        {
+          "dmxRange": [
+            72,
+            103
+          ],
+          "type": "Effect",
+          "effectName": "Macro 03"
+        },
+        {
+          "dmxRange": [
+            104,
+            135
+          ],
+          "type": "Effect",
+          "effectName": "Macro 04"
+        },
+        {
+          "dmxRange": [
+            136,
+            167
+          ],
+          "type": "Effect",
+          "effectName": "Macro 05"
+        },
+        {
+          "dmxRange": [
+            168,
+            199
+          ],
+          "type": "Effect",
+          "effectName": "Macro 06"
+        },
+        {
+          "dmxRange": [
+            200,
+            231
+          ],
+          "type": "Effect",
+          "effectName": "Macro 07"
+        },
+        {
+          "dmxRange": [
+            232,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Crossfading Colors"
+        }
+      ]
+    },
+    "Color Wheel": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            4
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            5,
+            9
+          ],
+          "type": "ColorPreset",
+          "comment": "White 2700K",
+          "colors": [
+            "#ffae54"
+          ]
+        },
+        {
+          "dmxRange": [
+            10,
+            14
+          ],
+          "type": "ColorPreset",
+          "comment": "White 3200K",
+          "colors": [
+            "#ffc076"
+          ]
+        },
+        {
+          "dmxRange": [
+            15,
+            19
+          ],
+          "type": "ColorPreset",
+          "comment": "White 4200K",
+          "colors": [
+            "#ffd9ab"
+          ]
+        },
+        {
+          "dmxRange": [
+            20,
+            24
+          ],
+          "type": "ColorPreset",
+          "comment": "White 5600K",
+          "colors": [
+            "#ffefe1"
+          ]
+        },
+        {
+          "dmxRange": [
+            25,
+            29
+          ],
+          "type": "ColorPreset",
+          "comment": "White 6500K",
+          "colors": [
+            "#fff9fb"
+          ]
+        },
+        {
+          "dmxRange": [
+            30,
+            34
+          ],
+          "type": "ColorPreset",
+          "comment": "White 8000K",
+          "colors": [
+            "#e5e9ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            35,
+            39
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow",
+          "colors": [
+            "#ffff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            40,
+            44
+          ],
+          "type": "ColorPreset",
+          "comment": "Candy",
+          "colors": [
+            "#ff007f"
+          ]
+        },
+        {
+          "dmxRange": [
+            45,
+            49
+          ],
+          "type": "ColorPreset",
+          "comment": "Turquoise",
+          "colors": [
+            "#00ffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            50,
+            54
+          ],
+          "type": "ColorPreset",
+          "comment": "Salmon",
+          "colors": [
+            "#ff9cc6"
+          ]
+        },
+        {
+          "dmxRange": [
+            55,
+            59
+          ],
+          "type": "ColorPreset",
+          "comment": "Turquoise",
+          "colors": [
+            "#007fff"
+          ]
+        },
+        {
+          "dmxRange": [
+            60,
+            64
+          ],
+          "type": "ColorPreset",
+          "comment": "Light Green",
+          "colors": [
+            "#00ff7f"
+          ]
+        },
+        {
+          "dmxRange": [
+            65,
+            69
+          ],
+          "type": "ColorPreset",
+          "comment": "Steel Blue",
+          "colors": [
+            "#52d6ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            70,
+            74
+          ],
+          "type": "ColorPreset",
+          "comment": "Orange",
+          "colors": [
+            "#ff7f00"
+          ]
+        },
+        {
+          "dmxRange": [
+            75,
+            79
+          ],
+          "type": "ColorPreset",
+          "comment": "Tint",
+          "colors": [
+            "#ffd694"
+          ]
+        },
+        {
+          "dmxRange": [
+            80,
+            84
+          ],
+          "type": "ColorPreset",
+          "comment": "Pale Lavender",
+          "colors": [
+            "#cecef7"
+          ]
+        },
+        {
+          "dmxRange": [
+            85,
+            89
+          ],
+          "type": "ColorPreset",
+          "comment": "Pink",
+          "colors": [
+            "#ff00ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            90,
+            94
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            95,
+            99
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            100,
+            104
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            105,
+            109
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            110,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Color Preset Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Zoom": {
+      "fineChannelAliases": [
+        "Zoom fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom"
+      }
+    },
+    "Internal Programs": {
+      "defaultValue": 9,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            19
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            20,
+            39
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        },
+        {
+          "dmxRange": [
+            40,
+            59
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        },
+        {
+          "dmxRange": [
+            60,
+            79
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            80,
+            99
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        },
+        {
+          "dmxRange": [
+            100,
+            119
+          ],
+          "type": "Effect",
+          "effectName": "Macro 01"
+        },
+        {
+          "dmxRange": [
+            120,
+            139
+          ],
+          "type": "Effect",
+          "effectName": "Macro 02"
+        },
+        {
+          "dmxRange": [
+            140,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Macro 03"
+        },
+        {
+          "dmxRange": [
+            160,
+            179
+          ],
+          "type": "Effect",
+          "effectName": "Macro 04"
+        },
+        {
+          "dmxRange": [
+            180,
+            199
+          ],
+          "type": "Effect",
+          "effectName": "Macro 05"
+        },
+        {
+          "dmxRange": [
+            200,
+            219
+          ],
+          "type": "Effect",
+          "effectName": "Macro 06"
+        },
+        {
+          "dmxRange": [
+            220,
+            239
+          ],
+          "type": "Effect",
+          "effectName": "Macro 07"
+        },
+        {
+          "dmxRange": [
+            240,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Macro 08"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "16-channel",
+      "shortName": "16ch",
+      "channels": [
+        "Pan",
+        "Tilt",
+        "Speed",
+        "Pan Motor Rotation",
+        "Tilt Motor Rotation",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shutter & Strobe",
+        "Dimmer",
+        "Macro",
+        "Color Wheel",
+        "Color Preset Dimmer",
+        "Zoom",
+        "Internal Programs"
+      ]
+    },
+    {
+      "name": "19-channel",
+      "shortName": "19ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Speed",
+        "Pan Motor Rotation",
+        "Tilt Motor Rotation",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shutter & Strobe",
+        "Dimmer",
+        "Macro",
+        "Color Wheel",
+        "Color Preset Dimmer",
+        "Zoom",
+        "Zoom fine",
+        "Internal Programs"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,812 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "XLED 1537 PR-8120L",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "PR Lighting"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 650,
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        52,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 540,
+      "tiltMax": 270
+    }
+  },
+  "availableChannels": {
+    "Strobe": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            8,
+            127
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            128,
+            135
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            136,
+            177
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            178,
+            185
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            186,
+            227
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            228,
+            235
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            236,
+            249
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Color Temp": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "2700K to 10000K"
+        }
+      ]
+    },
+    "Color Macros": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Fading Rainbow Effect"
+        }
+      ]
+    },
+    "Colors": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "255 Colors"
+        }
+      ]
+    },
+    "Area Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Area Red"
+      }
+    },
+    "Area Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Area Green"
+      }
+    },
+    "Area Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Area Blue"
+      }
+    },
+    "Area White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Area White"
+      }
+    },
+    "Zoom": {
+      "fineChannelAliases": [
+        "Zoom fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom"
+      }
+    },
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Animation": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            8
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            9,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Animation Insertion"
+        }
+      ]
+    },
+    "Front Color Dimmer": {
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Back Color Dimmer": {
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Macro": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Macro Selection"
+        }
+      ]
+    },
+    "Macro Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Front Color - Red": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Front Color - Green": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Front Color - Blue": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Front Color - White": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Back Color - Red": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Back Color - Green": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Back Color - Blue": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Control Function": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            4
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            5,
+            19
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            20,
+            24
+          ],
+          "type": "Effect",
+          "effectName": "Display On"
+        },
+        {
+          "dmxRange": [
+            25,
+            29
+          ],
+          "type": "Effect",
+          "effectName": "Display Off"
+        },
+        {
+          "dmxRange": [
+            30,
+            46
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            47,
+            48
+          ],
+          "type": "Effect",
+          "effectName": "Fan Standard Mode"
+        },
+        {
+          "dmxRange": [
+            49,
+            50
+          ],
+          "type": "Effect",
+          "effectName": "Fan Theater Mode"
+        },
+        {
+          "dmxRange": [
+            51,
+            52
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            53,
+            54
+          ],
+          "type": "Effect",
+          "effectName": "Fast Dimmer Speed"
+        },
+        {
+          "dmxRange": [
+            55,
+            56
+          ],
+          "type": "Effect",
+          "effectName": "Medium Dimmer Speed"
+        },
+        {
+          "dmxRange": [
+            57,
+            58
+          ],
+          "type": "Effect",
+          "effectName": "Slow Dimmer Speed"
+        },
+        {
+          "dmxRange": [
+            59,
+            60
+          ],
+          "type": "Effect",
+          "effectName": "Gamma 2.0"
+        },
+        {
+          "dmxRange": [
+            61,
+            62
+          ],
+          "type": "Effect",
+          "effectName": "Gamma 2.2"
+        },
+        {
+          "dmxRange": [
+            63,
+            64
+          ],
+          "type": "Effect",
+          "effectName": "Gamma 2.4"
+        },
+        {
+          "dmxRange": [
+            65,
+            66
+          ],
+          "type": "Effect",
+          "effectName": "Gamma 2.6"
+        },
+        {
+          "dmxRange": [
+            67,
+            68
+          ],
+          "type": "Effect",
+          "effectName": "LED Refresh Rate 1200Hz"
+        },
+        {
+          "dmxRange": [
+            69,
+            70
+          ],
+          "type": "Effect",
+          "effectName": "LED Refresh Rate 2400Hz"
+        },
+        {
+          "dmxRange": [
+            71,
+            72
+          ],
+          "type": "Effect",
+          "effectName": "LED Refresh Rate 4800Hz"
+        },
+        {
+          "dmxRange": [
+            73,
+            74
+          ],
+          "type": "Effect",
+          "effectName": "LED Refresh Rate 10000Hz"
+        },
+        {
+          "dmxRange": [
+            75,
+            76
+          ],
+          "type": "Effect",
+          "effectName": "LED Refresh Rate 12000Hz"
+        },
+        {
+          "dmxRange": [
+            77,
+            78
+          ],
+          "type": "Effect",
+          "effectName": "LED Refresh Rate 15000Hz"
+        },
+        {
+          "dmxRange": [
+            79,
+            80
+          ],
+          "type": "Effect",
+          "effectName": "LED Refresh Rate 20000Hz"
+        },
+        {
+          "dmxRange": [
+            81,
+            85
+          ],
+          "type": "Effect",
+          "effectName": "LED Refresh Rate 25000Hz"
+        },
+        {
+          "dmxRange": [
+            86,
+            89
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            90,
+            94
+          ],
+          "type": "Effect",
+          "effectName": "Pan/Tilt Mode: Speed"
+        },
+        {
+          "dmxRange": [
+            95,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Pan/Tilt Mode: Time"
+        },
+        {
+          "dmxRange": [
+            100,
+            139
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            140,
+            149
+          ],
+          "type": "Maintenance",
+          "comment": "Pan/Tilt Reset"
+        },
+        {
+          "dmxRange": [
+            150,
+            179
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            180,
+            189
+          ],
+          "type": "Maintenance",
+          "comment": "Zoom Reset"
+        },
+        {
+          "dmxRange": [
+            190,
+            199
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            200,
+            209
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        },
+        {
+          "dmxRange": [
+            210,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Pan/TIlt Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "1. Area Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Area Red"
+      }
+    },
+    "1. Area Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Area Green"
+      }
+    },
+    "1. Area Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Area Blue"
+      }
+    },
+    "1. Area White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Area White"
+      }
+    },
+    "2. Area Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Area Red"
+      }
+    },
+    "2. Area Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Area Green"
+      }
+    },
+    "2. Area Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Area Blue"
+      }
+    },
+    "2. Area White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Area White"
+      }
+    },
+    "3. Area Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Area Red"
+      }
+    },
+    "3. Area Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Area Green"
+      }
+    },
+    "3. Area Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Area Blue"
+      }
+    },
+    "3. Area White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Area White"
+      }
+    },
+    "4. Area Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Area Red"
+      }
+    },
+    "4. Area Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Area Green"
+      }
+    },
+    "4. Area Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Area Blue"
+      }
+    },
+    "4. Area White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Area White"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "25-channel",
+      "shortName": "25ch",
+      "channels": [
+        "Strobe",
+        "Dimmer",
+        "Color Temp",
+        "Color Macros",
+        "Colors",
+        "Area Red",
+        "Area Green",
+        "Area Blue",
+        "Area White",
+        "Zoom",
+        "Pan",
+        "Tilt",
+        "Animation",
+        "Front Color Dimmer",
+        "Back Color Dimmer",
+        "Macro",
+        "Macro Speed",
+        "Front Color - Red",
+        "Front Color - Green",
+        "Front Color - Blue",
+        "Front Color - White",
+        "Back Color - Red",
+        "Back Color - Green",
+        "Back Color - Blue",
+        "Control Function"
+      ]
+    },
+    {
+      "name": "29-channel",
+      "shortName": "29ch",
+      "channels": [
+        "Strobe",
+        "Dimmer",
+        "Color Temp",
+        "Color Macros",
+        "Colors",
+        "Area Red",
+        "Area Green",
+        "Area Blue",
+        "Area White",
+        "Zoom",
+        "Zoom fine",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/TIlt Speed",
+        "Animation",
+        "Front Color Dimmer",
+        "Back Color Dimmer",
+        "Macro",
+        "Macro Speed",
+        "Front Color - Red",
+        "Front Color - Green",
+        "Front Color - Blue",
+        "Front Color - White",
+        "Back Color - Red",
+        "Back Color - Green",
+        "Back Color - Blue",
+        "Control Function"
+      ]
+    },
+    {
+      "name": "41-channel",
+      "shortName": "41ch",
+      "channels": [
+        "Strobe",
+        "Dimmer",
+        "Color Temp",
+        "Color Macros",
+        "Colors",
+        "1. Area Red",
+        "1. Area Green",
+        "1. Area Blue",
+        "1. Area White",
+        "2. Area Red",
+        "2. Area Green",
+        "2. Area Blue",
+        "2. Area White",
+        "3. Area Red",
+        "3. Area Green",
+        "3. Area Blue",
+        "3. Area White",
+        "4. Area Red",
+        "4. Area Green",
+        "4. Area Blue",
+        "4. Area White",
+        "Zoom",
+        "Zoom fine",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/TIlt Speed",
+        "Animation",
+        "Front Color Dimmer",
+        "Back Color Dimmer",
+        "Macro",
+        "Macro Speed",
+        "Front Color - Red",
+        "Front Color - Green",
+        "Front Color - Blue",
+        "Front Color - White",
+        "Back Color - Red",
+        "Back Color - Green",
+        "Back Color - Blue",
+        "Control Function"
+      ]
+    }
+  ]
+}

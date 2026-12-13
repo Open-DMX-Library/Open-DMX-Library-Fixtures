@@ -1,0 +1,254 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "SMART 2 PRO RGBWA+UV",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "Rainbow Lights"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      350,
+      370,
+      180
+    ],
+    "power": 165,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        30,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "Amber": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Amber"
+      }
+    },
+    "UV": {
+      "capability": {
+        "type": "Generic",
+        "comment": "UV"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Function": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "Closed"
+        },
+        {
+          "dmxRange": [
+            10,
+            29
+          ],
+          "type": "Effect",
+          "effectName": "Blending Select"
+        },
+        {
+          "dmxRange": [
+            30,
+            49
+          ],
+          "type": "Effect",
+          "effectName": "Auto Change"
+        },
+        {
+          "dmxRange": [
+            50,
+            69
+          ],
+          "type": "Effect",
+          "effectName": "Gradual Change"
+        },
+        {
+          "dmxRange": [
+            70,
+            89
+          ],
+          "type": "Effect",
+          "effectName": "Sudden Change"
+        },
+        {
+          "dmxRange": [
+            90,
+            109
+          ],
+          "type": "Effect",
+          "effectName": "Strobe + Red Background"
+        },
+        {
+          "dmxRange": [
+            110,
+            129
+          ],
+          "type": "Effect",
+          "effectName": "Strobe + Green Background"
+        },
+        {
+          "dmxRange": [
+            130,
+            149
+          ],
+          "type": "Effect",
+          "effectName": "Strobe + Blue Background"
+        },
+        {
+          "dmxRange": [
+            150,
+            169
+          ],
+          "type": "Effect",
+          "effectName": "Strobe + Amber Background"
+        },
+        {
+          "dmxRange": [
+            170,
+            189
+          ],
+          "type": "Effect",
+          "effectName": "Strobe + UV Background"
+        },
+        {
+          "dmxRange": [
+            190,
+            209
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            210,
+            229
+          ],
+          "type": "Effect",
+          "effectName": "Sound 1",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            230,
+            249
+          ],
+          "type": "Effect",
+          "effectName": "Sound 2",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound 3",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Function Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
+    },
+    {
+      "name": "10-channel",
+      "shortName": "10ch",
+      "channels": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Function",
+        "Function Speed"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Power Flower",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "Equinox"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      290,
+      430,
+      290
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Show": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            8,
+            67
+          ],
+          "type": "Effect",
+          "effectName": "Show 01"
+        },
+        {
+          "dmxRange": [
+            68,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Show 02"
+        },
+        {
+          "dmxRange": [
+            128,
+            187
+          ],
+          "type": "Effect",
+          "effectName": "Show 03"
+        },
+        {
+          "dmxRange": [
+            188,
+            247
+          ],
+          "type": "Effect",
+          "effectName": "Sound Active",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            248,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Random Show"
+        }
+      ]
+    },
+    "GOBO Wheel": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            14
+          ],
+          "type": "Effect",
+          "effectName": "Gobo01"
+        },
+        {
+          "dmxRange": [
+            15,
+            29
+          ],
+          "type": "Effect",
+          "effectName": "Gobo02"
+        },
+        {
+          "dmxRange": [
+            30,
+            44
+          ],
+          "type": "Effect",
+          "effectName": "Gobo03"
+        },
+        {
+          "dmxRange": [
+            45,
+            59
+          ],
+          "type": "Effect",
+          "effectName": "Gobo04"
+        },
+        {
+          "dmxRange": [
+            60,
+            74
+          ],
+          "type": "Effect",
+          "effectName": "Gobo05"
+        },
+        {
+          "dmxRange": [
+            75,
+            89
+          ],
+          "type": "Effect",
+          "effectName": "Gobo06"
+        },
+        {
+          "dmxRange": [
+            90,
+            104
+          ],
+          "type": "Effect",
+          "effectName": "Gobo07"
+        },
+        {
+          "dmxRange": [
+            105,
+            119
+          ],
+          "type": "Effect",
+          "effectName": "Gobo08"
+        },
+        {
+          "dmxRange": [
+            120,
+            134
+          ],
+          "type": "Effect",
+          "effectName": "Gobo09"
+        },
+        {
+          "dmxRange": [
+            135,
+            149
+          ],
+          "type": "Effect",
+          "effectName": "Gobo10"
+        },
+        {
+          "dmxRange": [
+            150,
+            164
+          ],
+          "type": "Effect",
+          "effectName": "Gobo11"
+        },
+        {
+          "dmxRange": [
+            165,
+            209
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            210,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        }
+      ]
+    },
+    "Mirror Rotation": {
+      "defaultValue": 89,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            179
+          ],
+          "type": "Effect",
+          "effectName": "Rot 360"
+        },
+        {
+          "dmxRange": [
+            180,
+            214
+          ],
+          "type": "Effect",
+          "effectName": "RotRight"
+        },
+        {
+          "dmxRange": [
+            215,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "RotLeft"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Sound Active": {
+      "defaultValue": 9,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            19
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            20,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Active",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Shutter": {
+      "defaultValue": 8,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            17
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            18,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "1-channel",
+      "shortName": "1ch",
+      "channels": [
+        "Show"
+      ]
+    },
+    {
+      "name": "3-channel",
+      "shortName": "3ch",
+      "channels": [
+        "GOBO Wheel",
+        "Mirror Rotation",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "5-channel",
+      "shortName": "5ch",
+      "channels": [
+        "GOBO Wheel",
+        "Mirror Rotation",
+        "Dimmer",
+        "Sound Active",
+        "Shutter"
+      ]
+    }
+  ]
+}

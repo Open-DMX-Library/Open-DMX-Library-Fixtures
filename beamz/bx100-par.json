@@ -1,0 +1,319 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "BX100 PAR",
+  "categories": [
+    "Color Changer"
+  ],
+  "meta": {
+    "authors": [
+      "BeamZ"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      350,
+      370,
+      180
+    ],
+    "power": 38,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "SMD 1": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "SMD 2": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "SMD 3": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Laser": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            10,
+            69
+          ],
+          "type": "ColorPreset",
+          "comment": "Laser R",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            70,
+            129
+          ],
+          "type": "ColorPreset",
+          "comment": "Laser G",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            130,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "Laser RG",
+          "colors": [
+            "#ff0000",
+            "#00ff00"
+          ]
+        }
+      ]
+    },
+    "Laser Motor": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            10,
+            129
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            130,
+            149
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off"
+        },
+        {
+          "dmxRange": [
+            150,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        }
+      ]
+    },
+    "LED Strobe": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            10,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Auto/Sound": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            10,
+            119
+          ],
+          "type": "Effect",
+          "effectName": "DMX Auto Program"
+        },
+        {
+          "dmxRange": [
+            120,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "DMX Sound Program",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Macros": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            10,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Static Color"
+        }
+      ]
+    },
+    "SMD Ring": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            10,
+            255
+          ],
+          "type": "Intensity"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "13-channel",
+      "shortName": "13ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "SMD 1",
+        "SMD 2",
+        "SMD 3",
+        "Dimmer",
+        "Laser",
+        "Laser Motor",
+        "LED Strobe",
+        "Auto/Sound",
+        "Speed"
+      ]
+    },
+    {
+      "name": "9-channel",
+      "shortName": "9ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "SMD 1",
+        "SMD 2",
+        "SMD 3",
+        "Laser",
+        "Laser Motor"
+      ]
+    },
+    {
+      "name": "8-channel",
+      "shortName": "8ch",
+      "channels": [
+        "Dimmer",
+        "Macros",
+        "SMD Ring",
+        "Laser",
+        "Laser Motor",
+        "Auto/Sound",
+        "LED Strobe",
+        "Speed"
+      ]
+    },
+    {
+      "name": "2-channel",
+      "shortName": "2ch",
+      "channels": [
+        "Auto/Sound",
+        "Speed"
+      ]
+    }
+  ]
+}

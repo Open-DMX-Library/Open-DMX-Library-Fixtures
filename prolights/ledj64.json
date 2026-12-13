@@ -1,0 +1,161 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LEDJ64",
+  "categories": [
+    "Other"
+  ],
+  "meta": {
+    "authors": [
+      "Prolights"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      690,
+      30,
+      50
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Color": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            8,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Macro Mixing"
+        }
+      ]
+    },
+    "Strobe": {
+      "defaultValue": 136,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            16
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            17,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Color (2)": {
+      "defaultValue": 15,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            31
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            32,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Color Mixing"
+        },
+        {
+          "dmxRange": [
+            96,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "RGB Color Mixing"
+        },
+        {
+          "dmxRange": [
+            160,
+            233
+          ],
+          "type": "Effect",
+          "effectName": "7 Color Change"
+        },
+        {
+          "dmxRange": [
+            234,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Activation",
+          "soundControlled": true
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "3-channel",
+      "shortName": "3ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue",
+        "Color",
+        "Strobe",
+        "Color (2)"
+      ]
+    }
+  ]
+}

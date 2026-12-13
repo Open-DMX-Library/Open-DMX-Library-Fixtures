@@ -1,0 +1,253 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LED FE-600 RGB DMX Flower Effect",
+  "categories": [
+    "Color Changer"
+  ],
+  "meta": {
+    "authors": [
+      "Eurolite"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      290,
+      430,
+      290
+    ],
+    "power": 55,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        60,
+        110
+      ]
+    }
+  },
+  "availableChannels": {
+    "Color Wheel": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "Blackout"
+        },
+        {
+          "dmxRange": [
+            10,
+            19
+          ],
+          "type": "ColorPreset",
+          "comment": "R",
+          "colors": [
+            "#ff000c"
+          ]
+        },
+        {
+          "dmxRange": [
+            20,
+            29
+          ],
+          "type": "ColorPreset",
+          "comment": "G",
+          "colors": [
+            "#37ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            30,
+            39
+          ],
+          "type": "ColorPreset",
+          "comment": "B",
+          "colors": [
+            "#1100ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            40,
+            49
+          ],
+          "type": "ColorPreset",
+          "comment": "C",
+          "colors": [
+            "#00fff7"
+          ]
+        },
+        {
+          "dmxRange": [
+            50,
+            59
+          ],
+          "type": "ColorPreset",
+          "comment": "M",
+          "colors": [
+            "#ff00fb"
+          ]
+        },
+        {
+          "dmxRange": [
+            60,
+            69
+          ],
+          "type": "ColorPreset",
+          "comment": "Y",
+          "colors": [
+            "#fff700"
+          ]
+        },
+        {
+          "dmxRange": [
+            70,
+            79
+          ],
+          "type": "ColorPreset",
+          "comment": "W",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            80,
+            139
+          ],
+          "type": "Effect",
+          "effectName": "Single Color Chase"
+        },
+        {
+          "dmxRange": [
+            140,
+            199
+          ],
+          "type": "Effect",
+          "effectName": "Multi Color Chase"
+        },
+        {
+          "dmxRange": [
+            200,
+            224
+          ],
+          "type": "Effect",
+          "effectName": "Auto (Fast)"
+        },
+        {
+          "dmxRange": [
+            225,
+            249
+          ],
+          "type": "Effect",
+          "effectName": "Auto (Slow)"
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Control",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Chase Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Shutter": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            4
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            5,
+            254
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            255,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Control",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Rotation": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            4
+          ],
+          "type": "Effect",
+          "effectName": "RotOff"
+        },
+        {
+          "dmxRange": [
+            5,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "RotRight"
+        },
+        {
+          "dmxRange": [
+            128,
+            133
+          ],
+          "type": "Effect",
+          "effectName": "RotOff"
+        },
+        {
+          "dmxRange": [
+            134,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "RotLeft"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Color Wheel",
+        "Chase Speed",
+        "Shutter",
+        "Rotation"
+      ]
+    }
+  ]
+}

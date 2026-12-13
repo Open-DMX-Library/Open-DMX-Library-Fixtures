@@ -1,0 +1,2323 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "NUKE1",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "BeamZ"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        60,
+        110
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "tiltMax": 180
+    }
+  },
+  "availableChannels": {
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Master Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Beam Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Pixel Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Beam Strobe": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            6,
+            10
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            11,
+            250
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Beam Strobe Duration": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            6,
+            250
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "100% On"
+        }
+      ]
+    },
+    "Pixel Strobe": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            6,
+            10
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            11,
+            250
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Pixel Strobe Duration": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            6,
+            250
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "100% On"
+        }
+      ]
+    },
+    "Pixel Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Pixel Red"
+      }
+    },
+    "Pixel Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Pixel Green"
+      }
+    },
+    "Pixel Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Pixel Blue"
+      }
+    },
+    "Pixel White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Pixel White"
+      }
+    },
+    "Pixel Color Macro": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "Off"
+        },
+        {
+          "dmxRange": [
+            6,
+            12
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            13,
+            19
+          ],
+          "type": "ColorPreset",
+          "comment": "Amber",
+          "colors": [
+            "#ff7f00"
+          ]
+        },
+        {
+          "dmxRange": [
+            20,
+            26
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow Amber",
+          "colors": [
+            "#ffcd00"
+          ]
+        },
+        {
+          "dmxRange": [
+            27,
+            33
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow",
+          "colors": [
+            "#ffff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            34,
+            40
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            41,
+            47
+          ],
+          "type": "ColorPreset",
+          "comment": "Turquoise",
+          "colors": [
+            "#00ff7f"
+          ]
+        },
+        {
+          "dmxRange": [
+            48,
+            54
+          ],
+          "type": "ColorPreset",
+          "comment": "Cyan",
+          "colors": [
+            "#00ffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            55,
+            61
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            62,
+            68
+          ],
+          "type": "ColorPreset",
+          "comment": "Lavender",
+          "colors": [
+            "#b46ef0"
+          ]
+        },
+        {
+          "dmxRange": [
+            69,
+            75
+          ],
+          "type": "ColorPreset",
+          "comment": "Mauve",
+          "colors": [
+            "#be009b"
+          ]
+        },
+        {
+          "dmxRange": [
+            76,
+            82
+          ],
+          "type": "ColorPreset",
+          "comment": "Magenta",
+          "colors": [
+            "#ff00ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            83,
+            89
+          ],
+          "type": "ColorPreset",
+          "comment": "Pink",
+          "colors": [
+            "#ff0080"
+          ]
+        },
+        {
+          "dmxRange": [
+            90,
+            96
+          ],
+          "type": "ColorPreset",
+          "comment": "2700K",
+          "colors": [
+            "#ffa757"
+          ]
+        },
+        {
+          "dmxRange": [
+            97,
+            103
+          ],
+          "type": "ColorPreset",
+          "comment": "3200K",
+          "colors": [
+            "#ffb87b"
+          ]
+        },
+        {
+          "dmxRange": [
+            104,
+            110
+          ],
+          "type": "ColorPreset",
+          "comment": "4200K",
+          "colors": [
+            "#ffd3af"
+          ]
+        },
+        {
+          "dmxRange": [
+            111,
+            117
+          ],
+          "type": "ColorPreset",
+          "comment": "5600K",
+          "colors": [
+            "#ffefe1"
+          ]
+        },
+        {
+          "dmxRange": [
+            118,
+            124
+          ],
+          "type": "ColorPreset",
+          "comment": "8000K",
+          "colors": [
+            "#dde6ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            125,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Color Jumping Stop"
+        },
+        {
+          "dmxRange": [
+            128,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Color Jumping"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Fading"
+        }
+      ]
+    },
+    "Beam Strobe (2)": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            6,
+            10
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            11,
+            22
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            23,
+            33
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            34,
+            45
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            46,
+            56
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            57,
+            68
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            69,
+            79
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            80,
+            102
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            103,
+            127
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            128,
+            250
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Pixel Strobe (2)": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            6,
+            10
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            11,
+            22
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            23,
+            33
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            34,
+            45
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            46,
+            56
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            57,
+            68
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            69,
+            79
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            80,
+            102
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            103,
+            127
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            128,
+            250
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Beam FX Select": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            16,
+            21
+          ],
+          "type": "Effect",
+          "effectName": "Macro 01"
+        },
+        {
+          "dmxRange": [
+            22,
+            27
+          ],
+          "type": "Effect",
+          "effectName": "Macro 02"
+        },
+        {
+          "dmxRange": [
+            28,
+            33
+          ],
+          "type": "Effect",
+          "effectName": "Macro 03"
+        },
+        {
+          "dmxRange": [
+            34,
+            39
+          ],
+          "type": "Effect",
+          "effectName": "Macro 04"
+        },
+        {
+          "dmxRange": [
+            40,
+            45
+          ],
+          "type": "Effect",
+          "effectName": "Macro 05"
+        },
+        {
+          "dmxRange": [
+            46,
+            51
+          ],
+          "type": "Effect",
+          "effectName": "Macro 06"
+        },
+        {
+          "dmxRange": [
+            52,
+            57
+          ],
+          "type": "Effect",
+          "effectName": "Macro 07"
+        },
+        {
+          "dmxRange": [
+            58,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Macro 08"
+        },
+        {
+          "dmxRange": [
+            64,
+            69
+          ],
+          "type": "Effect",
+          "effectName": "Macro 09"
+        },
+        {
+          "dmxRange": [
+            70,
+            75
+          ],
+          "type": "Effect",
+          "effectName": "Macro 10"
+        },
+        {
+          "dmxRange": [
+            76,
+            81
+          ],
+          "type": "Effect",
+          "effectName": "Macro 11"
+        },
+        {
+          "dmxRange": [
+            82,
+            87
+          ],
+          "type": "Effect",
+          "effectName": "Macro 12"
+        },
+        {
+          "dmxRange": [
+            88,
+            93
+          ],
+          "type": "Effect",
+          "effectName": "Macro 13"
+        },
+        {
+          "dmxRange": [
+            94,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Macro 14"
+        },
+        {
+          "dmxRange": [
+            100,
+            105
+          ],
+          "type": "Effect",
+          "effectName": "Macro 15"
+        },
+        {
+          "dmxRange": [
+            106,
+            111
+          ],
+          "type": "Effect",
+          "effectName": "Macro 16"
+        },
+        {
+          "dmxRange": [
+            112,
+            117
+          ],
+          "type": "Effect",
+          "effectName": "Macro 17"
+        },
+        {
+          "dmxRange": [
+            118,
+            123
+          ],
+          "type": "Effect",
+          "effectName": "Macro 18"
+        },
+        {
+          "dmxRange": [
+            124,
+            129
+          ],
+          "type": "Effect",
+          "effectName": "Macro 19"
+        },
+        {
+          "dmxRange": [
+            130,
+            135
+          ],
+          "type": "Effect",
+          "effectName": "Macro 20"
+        },
+        {
+          "dmxRange": [
+            136,
+            141
+          ],
+          "type": "Effect",
+          "effectName": "Macro 21"
+        },
+        {
+          "dmxRange": [
+            142,
+            147
+          ],
+          "type": "Effect",
+          "effectName": "Macro 22"
+        },
+        {
+          "dmxRange": [
+            148,
+            153
+          ],
+          "type": "Effect",
+          "effectName": "Macro 23"
+        },
+        {
+          "dmxRange": [
+            154,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Macro 24"
+        },
+        {
+          "dmxRange": [
+            160,
+            165
+          ],
+          "type": "Effect",
+          "effectName": "Macro 25"
+        },
+        {
+          "dmxRange": [
+            166,
+            171
+          ],
+          "type": "Effect",
+          "effectName": "Macro 26"
+        },
+        {
+          "dmxRange": [
+            172,
+            177
+          ],
+          "type": "Effect",
+          "effectName": "Macro 27"
+        },
+        {
+          "dmxRange": [
+            178,
+            183
+          ],
+          "type": "Effect",
+          "effectName": "Macro 28"
+        },
+        {
+          "dmxRange": [
+            184,
+            189
+          ],
+          "type": "Effect",
+          "effectName": "Macro 29"
+        },
+        {
+          "dmxRange": [
+            190,
+            195
+          ],
+          "type": "Effect",
+          "effectName": "Macro 30"
+        },
+        {
+          "dmxRange": [
+            196,
+            201
+          ],
+          "type": "Effect",
+          "effectName": "Macro 31"
+        },
+        {
+          "dmxRange": [
+            202,
+            207
+          ],
+          "type": "Effect",
+          "effectName": "Macro 32"
+        },
+        {
+          "dmxRange": [
+            208,
+            213
+          ],
+          "type": "Effect",
+          "effectName": "Macro 33"
+        },
+        {
+          "dmxRange": [
+            214,
+            219
+          ],
+          "type": "Effect",
+          "effectName": "Macro 34"
+        },
+        {
+          "dmxRange": [
+            220,
+            225
+          ],
+          "type": "Effect",
+          "effectName": "Macro 35"
+        },
+        {
+          "dmxRange": [
+            226,
+            231
+          ],
+          "type": "Effect",
+          "effectName": "Macro 36"
+        },
+        {
+          "dmxRange": [
+            232,
+            237
+          ],
+          "type": "Effect",
+          "effectName": "Macro 37"
+        },
+        {
+          "dmxRange": [
+            238,
+            243
+          ],
+          "type": "Effect",
+          "effectName": "Macro 38"
+        },
+        {
+          "dmxRange": [
+            244,
+            249
+          ],
+          "type": "Effect",
+          "effectName": "Macro 39"
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Macro 40"
+        }
+      ]
+    },
+    "Beam FX Speed": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            125
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            126,
+            130
+          ],
+          "type": "Effect",
+          "effectName": "Rotation off"
+        },
+        {
+          "dmxRange": [
+            131,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        }
+      ]
+    },
+    "Pixel FX Select": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            11,
+            22
+          ],
+          "type": "Effect",
+          "effectName": "Macro 01"
+        },
+        {
+          "dmxRange": [
+            23,
+            34
+          ],
+          "type": "Effect",
+          "effectName": "Macro 02"
+        },
+        {
+          "dmxRange": [
+            35,
+            46
+          ],
+          "type": "Effect",
+          "effectName": "Macro 03"
+        },
+        {
+          "dmxRange": [
+            47,
+            58
+          ],
+          "type": "Effect",
+          "effectName": "Macro 04"
+        },
+        {
+          "dmxRange": [
+            59,
+            70
+          ],
+          "type": "Effect",
+          "effectName": "Macro 05"
+        },
+        {
+          "dmxRange": [
+            71,
+            82
+          ],
+          "type": "Effect",
+          "effectName": "Macro 06"
+        },
+        {
+          "dmxRange": [
+            83,
+            94
+          ],
+          "type": "Effect",
+          "effectName": "Macro 07"
+        },
+        {
+          "dmxRange": [
+            95,
+            106
+          ],
+          "type": "Effect",
+          "effectName": "Macro 08"
+        },
+        {
+          "dmxRange": [
+            107,
+            118
+          ],
+          "type": "Effect",
+          "effectName": "Macro 09"
+        },
+        {
+          "dmxRange": [
+            119,
+            130
+          ],
+          "type": "Effect",
+          "effectName": "Macro 10"
+        },
+        {
+          "dmxRange": [
+            131,
+            142
+          ],
+          "type": "Effect",
+          "effectName": "Macro 11"
+        },
+        {
+          "dmxRange": [
+            143,
+            154
+          ],
+          "type": "Effect",
+          "effectName": "Macro 12"
+        },
+        {
+          "dmxRange": [
+            155,
+            166
+          ],
+          "type": "Effect",
+          "effectName": "Macro 13"
+        },
+        {
+          "dmxRange": [
+            167,
+            178
+          ],
+          "type": "Effect",
+          "effectName": "Macro 14"
+        },
+        {
+          "dmxRange": [
+            179,
+            190
+          ],
+          "type": "Effect",
+          "effectName": "Macro 15"
+        },
+        {
+          "dmxRange": [
+            191,
+            202
+          ],
+          "type": "Effect",
+          "effectName": "Macro 16"
+        },
+        {
+          "dmxRange": [
+            203,
+            214
+          ],
+          "type": "Effect",
+          "effectName": "Macro 17"
+        },
+        {
+          "dmxRange": [
+            215,
+            226
+          ],
+          "type": "Effect",
+          "effectName": "Macro 18"
+        },
+        {
+          "dmxRange": [
+            227,
+            238
+          ],
+          "type": "Effect",
+          "effectName": "Macro 19"
+        },
+        {
+          "dmxRange": [
+            239,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Macro 20"
+        }
+      ]
+    },
+    "Pixel FX Speed": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            125
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            126,
+            130
+          ],
+          "type": "Effect",
+          "effectName": "Rotation off"
+        },
+        {
+          "dmxRange": [
+            131,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        }
+      ]
+    },
+    "Rainbow": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "Rainbow Off"
+        },
+        {
+          "dmxRange": [
+            11,
+            22
+          ],
+          "type": "Effect",
+          "effectName": "Rainbow 01"
+        },
+        {
+          "dmxRange": [
+            23,
+            34
+          ],
+          "type": "Effect",
+          "effectName": "Rainbow 02"
+        },
+        {
+          "dmxRange": [
+            35,
+            46
+          ],
+          "type": "Effect",
+          "effectName": "Rainbow 03"
+        },
+        {
+          "dmxRange": [
+            47,
+            58
+          ],
+          "type": "Effect",
+          "effectName": "Rainbow 04"
+        },
+        {
+          "dmxRange": [
+            59,
+            70
+          ],
+          "type": "Effect",
+          "effectName": "Rainbow 05"
+        },
+        {
+          "dmxRange": [
+            71,
+            82
+          ],
+          "type": "Effect",
+          "effectName": "Rainbow 06"
+        },
+        {
+          "dmxRange": [
+            83,
+            94
+          ],
+          "type": "Effect",
+          "effectName": "Rainbow 07"
+        },
+        {
+          "dmxRange": [
+            95,
+            106
+          ],
+          "type": "Effect",
+          "effectName": "Rainbow 08"
+        },
+        {
+          "dmxRange": [
+            107,
+            118
+          ],
+          "type": "Effect",
+          "effectName": "Rainbow 09"
+        },
+        {
+          "dmxRange": [
+            119,
+            130
+          ],
+          "type": "Effect",
+          "effectName": "Rainbow 10"
+        },
+        {
+          "dmxRange": [
+            131,
+            142
+          ],
+          "type": "Effect",
+          "effectName": "Rainbow 11"
+        },
+        {
+          "dmxRange": [
+            143,
+            154
+          ],
+          "type": "Effect",
+          "effectName": "Rainbow 12"
+        },
+        {
+          "dmxRange": [
+            155,
+            166
+          ],
+          "type": "Effect",
+          "effectName": "Rainbow 13"
+        },
+        {
+          "dmxRange": [
+            167,
+            178
+          ],
+          "type": "Effect",
+          "effectName": "Rainbow 14"
+        },
+        {
+          "dmxRange": [
+            179,
+            190
+          ],
+          "type": "Effect",
+          "effectName": "Rainbow 15"
+        },
+        {
+          "dmxRange": [
+            191,
+            202
+          ],
+          "type": "Effect",
+          "effectName": "Rainbow 16"
+        },
+        {
+          "dmxRange": [
+            203,
+            214
+          ],
+          "type": "Effect",
+          "effectName": "Rainbow 17"
+        },
+        {
+          "dmxRange": [
+            215,
+            226
+          ],
+          "type": "Effect",
+          "effectName": "Rainbow 18"
+        },
+        {
+          "dmxRange": [
+            227,
+            238
+          ],
+          "type": "Effect",
+          "effectName": "Rainbow 19"
+        },
+        {
+          "dmxRange": [
+            239,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Rainbow 20"
+        }
+      ]
+    },
+    "Pixel Background Dimmer": {
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Pixel Background Red": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Pixel Background Green": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Pixel Background Blue": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Pixel Background White": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Device Settings": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            6,
+            7
+          ],
+          "type": "Effect",
+          "effectName": "Blackout while moving"
+        },
+        {
+          "dmxRange": [
+            8,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "Blackout while moving Off"
+        },
+        {
+          "dmxRange": [
+            10,
+            39
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            40,
+            41
+          ],
+          "type": "Effect",
+          "effectName": "Invert Tilt On"
+        },
+        {
+          "dmxRange": [
+            42,
+            43
+          ],
+          "type": "Effect",
+          "effectName": "Invert Tilt Off"
+        },
+        {
+          "dmxRange": [
+            44,
+            73
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            74,
+            75
+          ],
+          "type": "Effect",
+          "effectName": "Normal Fan"
+        },
+        {
+          "dmxRange": [
+            76,
+            77
+          ],
+          "type": "Effect",
+          "effectName": "Silent Fan"
+        },
+        {
+          "dmxRange": [
+            78,
+            107
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            108,
+            109
+          ],
+          "type": "Effect",
+          "effectName": "Display On"
+        },
+        {
+          "dmxRange": [
+            110,
+            111
+          ],
+          "type": "Effect",
+          "effectName": "Display Off"
+        },
+        {
+          "dmxRange": [
+            112,
+            141
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            142,
+            143
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Curve Linear"
+        },
+        {
+          "dmxRange": [
+            144,
+            145
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Curve Square"
+        },
+        {
+          "dmxRange": [
+            146,
+            147
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Curve Inverse Square"
+        },
+        {
+          "dmxRange": [
+            148,
+            149
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Curve S-Curve"
+        },
+        {
+          "dmxRange": [
+            150,
+            151
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            152,
+            153
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Speed Mode Off"
+        },
+        {
+          "dmxRange": [
+            154,
+            155
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Speed Mode 01"
+        },
+        {
+          "dmxRange": [
+            156,
+            156
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Speed Mode 02"
+        },
+        {
+          "dmxRange": [
+            157,
+            158
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Speed Mode 03"
+        },
+        {
+          "dmxRange": [
+            159,
+            188
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            189,
+            190
+          ],
+          "type": "Effect",
+          "effectName": "LED PWM Frequency 800Hz"
+        },
+        {
+          "dmxRange": [
+            191,
+            192
+          ],
+          "type": "Effect",
+          "effectName": "LED PWM Frequency 1200Hz"
+        },
+        {
+          "dmxRange": [
+            193,
+            194
+          ],
+          "type": "Effect",
+          "effectName": "LED PWM Frequency 2000Hz"
+        },
+        {
+          "dmxRange": [
+            195,
+            196
+          ],
+          "type": "Effect",
+          "effectName": "LED PWM Frequency 3600Hz"
+        },
+        {
+          "dmxRange": [
+            197,
+            198
+          ],
+          "type": "Effect",
+          "effectName": "LED PWM Frequency 15KHz"
+        },
+        {
+          "dmxRange": [
+            199,
+            228
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            229,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Reset Tilt"
+        }
+      ]
+    },
+    "1. Beam LED White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Beam LED White"
+      }
+    },
+    "2. Beam LED White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Beam LED White"
+      }
+    },
+    "3. Beam LED White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Beam LED White"
+      }
+    },
+    "4. Beam LED White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Beam LED White"
+      }
+    },
+    "5. Beam LED White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. Beam LED White"
+      }
+    },
+    "6. Beam LED White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6. Beam LED White"
+      }
+    },
+    "7. Beam LED White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7. Beam LED White"
+      }
+    },
+    "8. Beam LED White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "8. Beam LED White"
+      }
+    },
+    "9. Beam LED White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "9. Beam LED White"
+      }
+    },
+    "10. Beam LED White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "10. Beam LED White"
+      }
+    },
+    "11. Beam LED White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "11. Beam LED White"
+      }
+    },
+    "12. Beam LED White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "12. Beam LED White"
+      }
+    },
+    "1. Pixel Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Pixel Red"
+      }
+    },
+    "1. Pixel Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Pixel Green"
+      }
+    },
+    "1. Pixel Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Pixel Blue"
+      }
+    },
+    "1. Pixel White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Pixel White"
+      }
+    },
+    "2. Pixel Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Pixel Red"
+      }
+    },
+    "2. Pixel Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Pixel Green"
+      }
+    },
+    "2. Pixel Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Pixel Blue"
+      }
+    },
+    "2. Pixel White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Pixel White"
+      }
+    },
+    "3. Pixel Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Pixel Red"
+      }
+    },
+    "3. Pixel Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Pixel Green"
+      }
+    },
+    "3. Pixel Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Pixel Blue"
+      }
+    },
+    "3. Pixel White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Pixel White"
+      }
+    },
+    "4. Pixel Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Pixel Red"
+      }
+    },
+    "4. Pixel Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Pixel Green"
+      }
+    },
+    "4. Pixel Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Pixel Blue"
+      }
+    },
+    "4. Pixel White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Pixel White"
+      }
+    },
+    "5. Pixel Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. Pixel Red"
+      }
+    },
+    "5. Pixel Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. Pixel Green"
+      }
+    },
+    "5. Pixel Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. Pixel Blue"
+      }
+    },
+    "5. Pixel White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. Pixel White"
+      }
+    },
+    "6. Pixel Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6. Pixel Red"
+      }
+    },
+    "6. Pixel Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6. Pixel Green"
+      }
+    },
+    "6. Pixel Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6. Pixel Blue"
+      }
+    },
+    "6. Pixel White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6. Pixel White"
+      }
+    },
+    "7. Pixel Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7. Pixel Red"
+      }
+    },
+    "7. Pixel Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7. Pixel Green"
+      }
+    },
+    "7. Pixel Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7. Pixel Blue"
+      }
+    },
+    "7. Pixel White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7. Pixel White"
+      }
+    },
+    "8. Pixel Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "8. Pixel Red"
+      }
+    },
+    "8. Pixel Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "8. Pixel Green"
+      }
+    },
+    "8. Pixel Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "8. Pixel Blue"
+      }
+    },
+    "8. Pixel White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "8. Pixel White"
+      }
+    },
+    "9. Pixel Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "9. Pixel Red"
+      }
+    },
+    "9. Pixel Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "9. Pixel Green"
+      }
+    },
+    "9. Pixel Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "9. Pixel Blue"
+      }
+    },
+    "9. Pixel White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "9. Pixel White"
+      }
+    },
+    "10. Pixel Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "10. Pixel Red"
+      }
+    },
+    "10. Pixel Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "10. Pixel Green"
+      }
+    },
+    "10. Pixel Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "10. Pixel Blue"
+      }
+    },
+    "10. Pixel White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "10. Pixel White"
+      }
+    },
+    "11. Pixel Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "11. Pixel Red"
+      }
+    },
+    "11. Pixel Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "11. Pixel Green"
+      }
+    },
+    "11. Pixel Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "11. Pixel Blue"
+      }
+    },
+    "11. Pixel White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "11. Pixel White"
+      }
+    },
+    "12. Pixel Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "12. Pixel Red"
+      }
+    },
+    "12. Pixel Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "12. Pixel Green"
+      }
+    },
+    "12. Pixel Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "12. Pixel Blue"
+      }
+    },
+    "12. Pixel White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "12. Pixel White"
+      }
+    },
+    "13. Pixel Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "13. Pixel Red"
+      }
+    },
+    "13. Pixel Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "13. Pixel Green"
+      }
+    },
+    "13. Pixel Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "13. Pixel Blue"
+      }
+    },
+    "13. Pixel White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "13. Pixel White"
+      }
+    },
+    "14. Pixel Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "14. Pixel Red"
+      }
+    },
+    "14. Pixel Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "14. Pixel Green"
+      }
+    },
+    "14. Pixel Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "14. Pixel Blue"
+      }
+    },
+    "14. Pixel White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "14. Pixel White"
+      }
+    },
+    "Beam LED White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Beam LED White"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "14-channel",
+      "shortName": "14ch",
+      "channels": [
+        "Tilt",
+        "Tilt fine",
+        "Master Dimmer",
+        "Beam Dimmer",
+        "Pixel Dimmer",
+        "Beam Strobe",
+        "Beam Strobe Duration",
+        "Pixel Strobe",
+        "Pixel Strobe Duration",
+        "Pixel Red",
+        "Pixel Green",
+        "Pixel Blue",
+        "Pixel White",
+        "Pixel Color Macro"
+      ]
+    },
+    {
+      "name": "25-channel",
+      "shortName": "25ch",
+      "channels": [
+        "Tilt",
+        "Tilt fine",
+        "Master Dimmer",
+        "Beam Dimmer",
+        "Pixel Dimmer",
+        "Beam Strobe (2)",
+        "Beam Strobe Duration",
+        "Pixel Strobe (2)",
+        "Pixel Strobe Duration",
+        "Beam FX Select",
+        "Beam FX Speed",
+        "Pixel Red",
+        "Pixel Green",
+        "Pixel Blue",
+        "Pixel White",
+        "Pixel Color Macro",
+        "Pixel FX Select",
+        "Pixel FX Speed",
+        "Rainbow",
+        "Pixel Background Dimmer",
+        "Pixel Background Red",
+        "Pixel Background Green",
+        "Pixel Background Blue",
+        "Pixel Background White",
+        "Device Settings"
+      ]
+    },
+    {
+      "name": "78-channel",
+      "shortName": "78ch",
+      "channels": [
+        "Tilt",
+        "Tilt fine",
+        "Master Dimmer",
+        "Beam Dimmer",
+        "Pixel Dimmer",
+        "Beam Strobe",
+        "Beam Strobe Duration",
+        "Pixel Strobe",
+        "Pixel Strobe Duration",
+        "1. Beam LED White",
+        "2. Beam LED White",
+        "3. Beam LED White",
+        "4. Beam LED White",
+        "5. Beam LED White",
+        "6. Beam LED White",
+        "7. Beam LED White",
+        "8. Beam LED White",
+        "9. Beam LED White",
+        "10. Beam LED White",
+        "11. Beam LED White",
+        "12. Beam LED White",
+        "1. Pixel Red",
+        "1. Pixel Green",
+        "1. Pixel Blue",
+        "1. Pixel White",
+        "2. Pixel Red",
+        "2. Pixel Green",
+        "2. Pixel Blue",
+        "2. Pixel White",
+        "3. Pixel Red",
+        "3. Pixel Green",
+        "3. Pixel Blue",
+        "3. Pixel White",
+        "4. Pixel Red",
+        "4. Pixel Green",
+        "4. Pixel Blue",
+        "4. Pixel White",
+        "5. Pixel Red",
+        "5. Pixel Green",
+        "5. Pixel Blue",
+        "5. Pixel White",
+        "6. Pixel Red",
+        "6. Pixel Green",
+        "6. Pixel Blue",
+        "6. Pixel White",
+        "7. Pixel Red",
+        "7. Pixel Green",
+        "7. Pixel Blue",
+        "7. Pixel White",
+        "8. Pixel Red",
+        "8. Pixel Green",
+        "8. Pixel Blue",
+        "8. Pixel White",
+        "9. Pixel Red",
+        "9. Pixel Green",
+        "9. Pixel Blue",
+        "9. Pixel White",
+        "10. Pixel Red",
+        "10. Pixel Green",
+        "10. Pixel Blue",
+        "10. Pixel White",
+        "11. Pixel Red",
+        "11. Pixel Green",
+        "11. Pixel Blue",
+        "11. Pixel White",
+        "12. Pixel Red",
+        "12. Pixel Green",
+        "12. Pixel Blue",
+        "12. Pixel White",
+        "13. Pixel Red",
+        "13. Pixel Green",
+        "13. Pixel Blue",
+        "13. Pixel White",
+        "14. Pixel Red",
+        "14. Pixel Green",
+        "14. Pixel Blue",
+        "14. Pixel White",
+        "Pixel Color Macro"
+      ]
+    },
+    {
+      "name": "94-channel",
+      "shortName": "94ch",
+      "channels": [
+        "Tilt",
+        "Tilt fine",
+        "Master Dimmer",
+        "Beam Dimmer",
+        "Pixel Dimmer",
+        "Beam Strobe (2)",
+        "Beam Strobe Duration",
+        "Pixel Strobe (2)",
+        "Pixel Strobe Duration",
+        "Beam LED White",
+        "Beam FX Select",
+        "Beam FX Speed",
+        "Pixel Red",
+        "Pixel Green",
+        "Pixel Blue",
+        "Pixel White",
+        "Pixel Color Macro",
+        "Pixel FX Select",
+        "Pixel FX Speed",
+        "Rainbow",
+        "Pixel Background Dimmer",
+        "Pixel Background Red",
+        "Pixel Background Green",
+        "Pixel Background Blue",
+        "Pixel Background White",
+        "Device Settings",
+        "1. Beam LED White",
+        "2. Beam LED White",
+        "3. Beam LED White",
+        "4. Beam LED White",
+        "5. Beam LED White",
+        "6. Beam LED White",
+        "7. Beam LED White",
+        "8. Beam LED White",
+        "9. Beam LED White",
+        "10. Beam LED White",
+        "11. Beam LED White",
+        "12. Beam LED White",
+        "1. Pixel Red",
+        "1. Pixel Green",
+        "1. Pixel Blue",
+        "1. Pixel White",
+        "2. Pixel Red",
+        "2. Pixel Green",
+        "2. Pixel Blue",
+        "2. Pixel White",
+        "3. Pixel Red",
+        "3. Pixel Green",
+        "3. Pixel Blue",
+        "3. Pixel White",
+        "4. Pixel Red",
+        "4. Pixel Green",
+        "4. Pixel Blue",
+        "4. Pixel White",
+        "5. Pixel Red",
+        "5. Pixel Green",
+        "5. Pixel Blue",
+        "5. Pixel White",
+        "6. Pixel Red",
+        "6. Pixel Green",
+        "6. Pixel Blue",
+        "6. Pixel White",
+        "7. Pixel Red",
+        "7. Pixel Green",
+        "7. Pixel Blue",
+        "7. Pixel White",
+        "8. Pixel Red",
+        "8. Pixel Green",
+        "8. Pixel Blue",
+        "8. Pixel White",
+        "9. Pixel Red",
+        "9. Pixel Green",
+        "9. Pixel Blue",
+        "9. Pixel White",
+        "10. Pixel Red",
+        "10. Pixel Green",
+        "10. Pixel Blue",
+        "10. Pixel White",
+        "11. Pixel Red",
+        "11. Pixel Green",
+        "11. Pixel Blue",
+        "11. Pixel White",
+        "12. Pixel Red",
+        "12. Pixel Green",
+        "12. Pixel Blue",
+        "12. Pixel White",
+        "13. Pixel Red",
+        "13. Pixel Green",
+        "13. Pixel Blue",
+        "13. Pixel White",
+        "14. Pixel Red",
+        "14. Pixel Green",
+        "14. Pixel Blue",
+        "14. Pixel White"
+      ]
+    },
+    {
+      "name": "9-channel",
+      "shortName": "9ch",
+      "channels": [
+        "Tilt",
+        "Tilt fine",
+        "Master Dimmer",
+        "Beam Dimmer",
+        "Pixel Dimmer",
+        "Beam Strobe",
+        "Beam Strobe Duration",
+        "Pixel Strobe",
+        "Pixel Strobe Duration"
+      ]
+    }
+  ]
+}

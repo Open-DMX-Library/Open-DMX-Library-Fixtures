@@ -1,0 +1,85 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Radius XR",
+  "categories": [
+    "Other"
+  ],
+  "meta": {
+    "authors": [
+      "Sagitter"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      350,
+      280,
+      330
+    ],
+    "power": 33,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Color Macros 1": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Color Macros"
+      }
+    },
+    "Color Macros 2": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Color Macros"
+      }
+    },
+    "Strobe (Ch2)": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Motor Rotation (Ch2)": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Motor Rotation"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Color Macros 1",
+        "Color Macros 2",
+        "Strobe (Ch2)",
+        "Motor Rotation (Ch2)"
+      ]
+    }
+  ]
+}

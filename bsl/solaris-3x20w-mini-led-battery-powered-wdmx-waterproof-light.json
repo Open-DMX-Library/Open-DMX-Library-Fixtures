@@ -1,0 +1,318 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Solaris 3x20W Mini LED Battery Powered WDMX Waterproof Light",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "BSL"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        10,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "fineChannelAliases": [
+        "Dimmer fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            3
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            4,
+            63
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            64,
+            150
+          ],
+          "type": "Effect",
+          "effectName": "Lightning Flash"
+        },
+        {
+          "dmxRange": [
+            151,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Lime": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Lime"
+      }
+    },
+    "Auto Programs": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            32
+          ],
+          "type": "Effect",
+          "effectName": "Auto 01"
+        },
+        {
+          "dmxRange": [
+            33,
+            64
+          ],
+          "type": "Effect",
+          "effectName": "Auto 02"
+        },
+        {
+          "dmxRange": [
+            65,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Auto 03"
+        },
+        {
+          "dmxRange": [
+            96,
+            128
+          ],
+          "type": "Effect",
+          "effectName": "Auto 04"
+        },
+        {
+          "dmxRange": [
+            129,
+            160
+          ],
+          "type": "Effect",
+          "effectName": "Auto 05"
+        },
+        {
+          "dmxRange": [
+            161,
+            192
+          ],
+          "type": "Effect",
+          "effectName": "Auto 06"
+        },
+        {
+          "dmxRange": [
+            193,
+            224
+          ],
+          "type": "Effect",
+          "effectName": "Audio 01"
+        },
+        {
+          "dmxRange": [
+            225,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Audio 02"
+        }
+      ]
+    },
+    "Auto Programs Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Color Macro": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            8,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Macro Color 01-15"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Temperature Selection"
+        }
+      ]
+    },
+    "Control": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            36
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            37,
+            74
+          ],
+          "type": "Effect",
+          "effectName": "Battery Full"
+        },
+        {
+          "dmxRange": [
+            75,
+            111
+          ],
+          "type": "Effect",
+          "effectName": "Battery Medium"
+        },
+        {
+          "dmxRange": [
+            112,
+            148
+          ],
+          "type": "Effect",
+          "effectName": "Battery ECO"
+        },
+        {
+          "dmxRange": [
+            149,
+            184
+          ],
+          "type": "Effect",
+          "effectName": "Unlink"
+        },
+        {
+          "dmxRange": [
+            185,
+            222
+          ],
+          "type": "Maintenance",
+          "comment": "Factory Reset"
+        },
+        {
+          "dmxRange": [
+            223,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "Lime"
+      ]
+    },
+    {
+      "name": "9-channel",
+      "shortName": "9ch",
+      "channels": [
+        "Dimmer",
+        "Strobe",
+        "Auto Programs",
+        "Auto Programs Speed",
+        "Color Macro",
+        "Red",
+        "Green",
+        "Blue",
+        "Lime"
+      ]
+    },
+    {
+      "name": "10-channel",
+      "shortName": "10ch",
+      "channels": [
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "Auto Programs",
+        "Auto Programs Speed",
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Control"
+      ]
+    }
+  ]
+}

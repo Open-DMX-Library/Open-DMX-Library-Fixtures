@@ -1,0 +1,153 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LEDPAR64_1W (6CH)",
+  "categories": [
+    "Other"
+  ],
+  "meta": {
+    "authors": [
+      "ColorKey"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      120,
+      100,
+      170
+    ],
+    "weight": 2300,
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        30,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Function": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            8,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color macro mixing (will override CH1-CH3)"
+        }
+      ]
+    },
+    "Strobe (CH1-CH4) + Speed (CH6)": {
+      "defaultValue": 136,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            16
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            17,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Color": {
+      "defaultValue": 15,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            31
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            32,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Color fading"
+        },
+        {
+          "dmxRange": [
+            96,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "RGB color jump"
+        },
+        {
+          "dmxRange": [
+            160,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "7 color jump"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound activation",
+          "soundControlled": true
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue",
+        "Function",
+        "Strobe (CH1-CH4) + Speed (CH6)",
+        "Color"
+      ]
+    }
+  ]
+}

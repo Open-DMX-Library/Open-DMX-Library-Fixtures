@@ -1,0 +1,336 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Beam 200_230 Moving Head",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "PLS"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 300,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 540,
+      "tiltMax": 270
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Pan/Tilt Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "Soft": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Wash Effect"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 253,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            2
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            3,
+            49
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            50,
+            239
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            240,
+            250
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Color Wheel": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            8,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Change the Color"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Flow"
+        }
+      ]
+    },
+    "Color Wheel Effect": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Color Wheel Effect"
+      }
+    },
+    "Gobo Wheel": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            8,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Change the Gobo"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Gobo Flow"
+        }
+      ]
+    },
+    "Gobo Shake": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Gobo Shake"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Focus": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Focus linear"
+      }
+    },
+    "Prism": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "No Prism"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Prism 8F"
+        }
+      ]
+    },
+    "Prism Rotation": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        }
+      ]
+    },
+    "Lamp": {
+      "defaultValue": 52,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            104
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            105,
+            105
+          ],
+          "type": "Effect",
+          "effectName": "Lamp Off"
+        },
+        {
+          "dmxRange": [
+            106,
+            204
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            205,
+            205
+          ],
+          "type": "Effect",
+          "effectName": "Lamp On"
+        },
+        {
+          "dmxRange": [
+            206,
+            254
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            255,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "16-channel",
+      "shortName": "16ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Soft",
+        "Strobe",
+        "Dimmer",
+        "Color Wheel",
+        "Color Wheel Effect",
+        "Gobo Wheel",
+        "Gobo Shake",
+        "Focus",
+        "Prism",
+        "Prism Rotation",
+        "Lamp"
+      ]
+    }
+  ]
+}

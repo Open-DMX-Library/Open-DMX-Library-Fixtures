@@ -1,0 +1,326 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "FLOWER SCAN RGBW",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Ghost"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      1050,
+      410,
+      350
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Motor": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "Static"
+        },
+        {
+          "dmxRange": [
+            11,
+            100
+          ],
+          "type": "Effect",
+          "effectName": "CW Rotation"
+        },
+        {
+          "dmxRange": [
+            101,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "CCW Rotation"
+        }
+      ]
+    },
+    "Color": {
+      "defaultValue": 60,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            8,
+            22
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            23,
+            37
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            38,
+            52
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            53,
+            67
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            68,
+            82
+          ],
+          "type": "Effect",
+          "effectName": "Red_Green"
+        },
+        {
+          "dmxRange": [
+            83,
+            97
+          ],
+          "type": "Effect",
+          "effectName": "Red_Blue"
+        },
+        {
+          "dmxRange": [
+            98,
+            112
+          ],
+          "type": "Effect",
+          "effectName": "Red_White"
+        },
+        {
+          "dmxRange": [
+            113,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Green_Blue"
+        },
+        {
+          "dmxRange": [
+            128,
+            142
+          ],
+          "type": "Effect",
+          "effectName": "Blue_White"
+        },
+        {
+          "dmxRange": [
+            143,
+            157
+          ],
+          "type": "Effect",
+          "effectName": "Green_White"
+        },
+        {
+          "dmxRange": [
+            158,
+            172
+          ],
+          "type": "Effect",
+          "effectName": "Red_Green_Blue"
+        },
+        {
+          "dmxRange": [
+            173,
+            187
+          ],
+          "type": "Effect",
+          "effectName": "Red_Green_White"
+        },
+        {
+          "dmxRange": [
+            188,
+            202
+          ],
+          "type": "Effect",
+          "effectName": "Red_Blue_White"
+        },
+        {
+          "dmxRange": [
+            203,
+            217
+          ],
+          "type": "Effect",
+          "effectName": "Green_Blue_White"
+        },
+        {
+          "dmxRange": [
+            218,
+            231
+          ],
+          "type": "Effect",
+          "effectName": "RGBW"
+        },
+        {
+          "dmxRange": [
+            232,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "CW Rotation"
+        }
+      ]
+    },
+    "Strobe": {
+      "defaultValue": 14,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            10,
+            19
+          ],
+          "type": "Effect",
+          "effectName": "All LEDs On"
+        },
+        {
+          "dmxRange": [
+            20,
+            209
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            210,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "All LEDs On"
+        }
+      ]
+    },
+    "Programs": {
+      "defaultValue": 130,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            11,
+            250
+          ],
+          "type": "Effect",
+          "effectName": "Mirror Motor Auto Programs"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Mirror Motor Auto Programs Sound",
+          "soundControlled": true
+        }
+      ]
+    },
+    "XY Speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "7-channel",
+      "shortName": "7ch",
+      "channels": [
+        "Pan",
+        "Tilt",
+        "Motor",
+        "Color",
+        "Strobe",
+        "Programs",
+        "XY Speed"
+      ]
+    }
+  ]
+}

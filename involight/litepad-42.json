@@ -1,0 +1,381 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LITEPAD 42",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "InvoLight"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      220,
+      340,
+      220
+    ],
+    "power": 45,
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        25,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Amber": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Amber"
+      }
+    },
+    "Color Macro": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            11,
+            30
+          ],
+          "type": "Effect",
+          "effectName": "R-100 G-Up B-0"
+        },
+        {
+          "dmxRange": [
+            31,
+            50
+          ],
+          "type": "Effect",
+          "effectName": "R-Down G-100 B-0"
+        },
+        {
+          "dmxRange": [
+            51,
+            70
+          ],
+          "type": "Effect",
+          "effectName": "R-0 G-100 B-Up"
+        },
+        {
+          "dmxRange": [
+            71,
+            90
+          ],
+          "type": "Effect",
+          "effectName": "R-0 G-Down B-100"
+        },
+        {
+          "dmxRange": [
+            91,
+            110
+          ],
+          "type": "Effect",
+          "effectName": "R-Up G-0 B-100"
+        },
+        {
+          "dmxRange": [
+            111,
+            130
+          ],
+          "type": "Effect",
+          "effectName": "R-100 G-0 B-Down"
+        },
+        {
+          "dmxRange": [
+            131,
+            150
+          ],
+          "type": "Effect",
+          "effectName": "R-100 GB-Up "
+        },
+        {
+          "dmxRange": [
+            151,
+            170
+          ],
+          "type": "Effect",
+          "effectName": "RG-Down B-100"
+        },
+        {
+          "dmxRange": [
+            171,
+            200
+          ],
+          "type": "Effect",
+          "effectName": "RGBA-100 "
+        },
+        {
+          "dmxRange": [
+            201,
+            205
+          ],
+          "type": "Effect",
+          "effectName": "Undef"
+        },
+        {
+          "dmxRange": [
+            206,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "3400K-10000K"
+        }
+      ]
+    },
+    "Strobe": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            10,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Program": {
+      "defaultValue": 11,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            23
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            24,
+            47
+          ],
+          "type": "Effect",
+          "effectName": "Auto Program 1"
+        },
+        {
+          "dmxRange": [
+            48,
+            71
+          ],
+          "type": "Effect",
+          "effectName": "Auto Program 2"
+        },
+        {
+          "dmxRange": [
+            72,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Auto Program 3"
+        },
+        {
+          "dmxRange": [
+            96,
+            119
+          ],
+          "type": "Effect",
+          "effectName": "Auto Program 4"
+        },
+        {
+          "dmxRange": [
+            120,
+            143
+          ],
+          "type": "Effect",
+          "effectName": "Auto Program 5"
+        },
+        {
+          "dmxRange": [
+            144,
+            167
+          ],
+          "type": "Effect",
+          "effectName": "Auto Program 6"
+        },
+        {
+          "dmxRange": [
+            168,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Auto Program 7"
+        },
+        {
+          "dmxRange": [
+            192,
+            215
+          ],
+          "type": "Effect",
+          "effectName": "Auto Program 8"
+        },
+        {
+          "dmxRange": [
+            216,
+            239
+          ],
+          "type": "Effect",
+          "effectName": "Auto Program 9"
+        },
+        {
+          "dmxRange": [
+            240,
+            249
+          ],
+          "type": "Effect",
+          "effectName": "Auto Program 10"
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Active",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Program Speed": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Dimmer2": {
+      "defaultValue": 127,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            250
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "Intensity"
+        }
+      ]
+    },
+    "Hue": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Hue"
+      }
+    },
+    "Saturation": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Saturation"
+      }
+    },
+    "Value": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Value"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "10-channel",
+      "shortName": "10ch",
+      "channels": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Color Macro",
+        "Strobe",
+        "Program",
+        "Program Speed",
+        "Dimmer2"
+      ]
+    },
+    {
+      "name": "5-channel",
+      "shortName": "5ch",
+      "channels": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber"
+      ]
+    },
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber"
+      ]
+    },
+    {
+      "name": "3-channel",
+      "shortName": "3ch",
+      "channels": [
+        "Hue",
+        "Saturation",
+        "Value"
+      ]
+    }
+  ]
+}

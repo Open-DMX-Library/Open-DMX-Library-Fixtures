@@ -1,0 +1,123 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Mega Beam LED",
+  "categories": [
+    "Other"
+  ],
+  "meta": {
+    "authors": [
+      "BoomToneDJ"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      280,
+      240,
+      140
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Chase": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "Lamp Off"
+        },
+        {
+          "dmxRange": [
+            1,
+            12
+          ],
+          "type": "Effect",
+          "effectName": "All chase_1-19_ cycle show"
+        },
+        {
+          "dmxRange": [
+            13,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Chase 1-19 stand alone show"
+        }
+      ]
+    },
+    "Chase Speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Shutter": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Mode": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            14
+          ],
+          "type": "Effect",
+          "effectName": "macro"
+        },
+        {
+          "dmxRange": [
+            15,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "macro2"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Chase",
+        "Chase Speed",
+        "Shutter",
+        "Mode"
+      ]
+    }
+  ]
+}

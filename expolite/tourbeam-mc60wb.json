@@ -1,0 +1,875 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "TourBeam MC60WB",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Expolite"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      250,
+      340,
+      210
+    ],
+    "power": 110,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "P/T Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Continuous Pan": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Intensity": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Hue": {
+      "fineChannelAliases": [
+        "Hue fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Effect",
+        "effectName": "Hue"
+      }
+    },
+    "Saturation": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Saturation"
+      }
+    },
+    "CCT": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            10,
+            40
+          ],
+          "type": "ColorPreset",
+          "comment": "2700K",
+          "colors": [
+            "#ffa45a"
+          ]
+        },
+        {
+          "dmxRange": [
+            41,
+            80
+          ],
+          "type": "ColorPreset",
+          "comment": "3200K",
+          "colors": [
+            "#ffb675"
+          ]
+        },
+        {
+          "dmxRange": [
+            81,
+            120
+          ],
+          "type": "ColorPreset",
+          "comment": "4200K",
+          "colors": [
+            "#ffcd9e"
+          ]
+        },
+        {
+          "dmxRange": [
+            121,
+            160
+          ],
+          "type": "ColorPreset",
+          "comment": "5600K",
+          "colors": [
+            "#fffaee"
+          ]
+        },
+        {
+          "dmxRange": [
+            161,
+            200
+          ],
+          "type": "ColorPreset",
+          "comment": "6500K",
+          "colors": [
+            "#fffbfd"
+          ]
+        },
+        {
+          "dmxRange": [
+            201,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "8000K",
+          "colors": [
+            "#edfaff"
+          ]
+        }
+      ]
+    },
+    "Shutter": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            10,
+            99
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            100,
+            109
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            110,
+            179
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            180,
+            189
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            190,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Zoom": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom linear"
+      }
+    },
+    "Control": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            10,
+            19
+          ],
+          "type": "Effect",
+          "effectName": "BlackOutMoving Activate"
+        },
+        {
+          "dmxRange": [
+            20,
+            29
+          ],
+          "type": "Effect",
+          "effectName": "BlackOutMoving Deactivate"
+        },
+        {
+          "dmxRange": [
+            30,
+            39
+          ],
+          "type": "Effect",
+          "effectName": "Fan Slow"
+        },
+        {
+          "dmxRange": [
+            40,
+            49
+          ],
+          "type": "Effect",
+          "effectName": "Fan Normal"
+        },
+        {
+          "dmxRange": [
+            50,
+            59
+          ],
+          "type": "Effect",
+          "effectName": "Fast Fast"
+        },
+        {
+          "dmxRange": [
+            60,
+            69
+          ],
+          "type": "Effect",
+          "effectName": "Fan Auto"
+        },
+        {
+          "dmxRange": [
+            70,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "Auto 1"
+        },
+        {
+          "dmxRange": [
+            80,
+            89
+          ],
+          "type": "Effect",
+          "effectName": "Auto 2"
+        },
+        {
+          "dmxRange": [
+            90,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Custom"
+        },
+        {
+          "dmxRange": [
+            100,
+            109
+          ],
+          "type": "Effect",
+          "effectName": "Test"
+        },
+        {
+          "dmxRange": [
+            110,
+            119
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        },
+        {
+          "dmxRange": [
+            120,
+            129
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            130,
+            139
+          ],
+          "type": "Effect",
+          "effectName": "Dim 0"
+        },
+        {
+          "dmxRange": [
+            140,
+            149
+          ],
+          "type": "Effect",
+          "effectName": "Dim 1"
+        },
+        {
+          "dmxRange": [
+            150,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Dim 2"
+        },
+        {
+          "dmxRange": [
+            160,
+            169
+          ],
+          "type": "Effect",
+          "effectName": "Dim 3"
+        },
+        {
+          "dmxRange": [
+            170,
+            179
+          ],
+          "type": "Effect",
+          "effectName": "Dim 4"
+        },
+        {
+          "dmxRange": [
+            180,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Red": {
+      "fineChannelAliases": [
+        "Red fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "fineChannelAliases": [
+        "Green fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "fineChannelAliases": [
+        "Blue fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "White": {
+      "fineChannelAliases": [
+        "White fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "Dimmer": {
+      "fineChannelAliases": [
+        "Dimmer fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Macros": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            10,
+            29
+          ],
+          "type": "Effect",
+          "effectName": "RGB"
+        },
+        {
+          "dmxRange": [
+            30,
+            49
+          ],
+          "type": "Effect",
+          "effectName": "RGB"
+        },
+        {
+          "dmxRange": [
+            50,
+            69
+          ],
+          "type": "Effect",
+          "effectName": "RGB"
+        },
+        {
+          "dmxRange": [
+            70,
+            89
+          ],
+          "type": "Effect",
+          "effectName": "RGB"
+        },
+        {
+          "dmxRange": [
+            90,
+            109
+          ],
+          "type": "Effect",
+          "effectName": "RGB"
+        },
+        {
+          "dmxRange": [
+            110,
+            129
+          ],
+          "type": "Effect",
+          "effectName": "RGB"
+        },
+        {
+          "dmxRange": [
+            130,
+            149
+          ],
+          "type": "Effect",
+          "effectName": "RGB"
+        },
+        {
+          "dmxRange": [
+            150,
+            169
+          ],
+          "type": "Effect",
+          "effectName": "RGB"
+        },
+        {
+          "dmxRange": [
+            170,
+            189
+          ],
+          "type": "Effect",
+          "effectName": "Full Output"
+        },
+        {
+          "dmxRange": [
+            190,
+            199
+          ],
+          "type": "ColorPreset",
+          "comment": "2700K",
+          "colors": [
+            "#ffa45a"
+          ]
+        },
+        {
+          "dmxRange": [
+            200,
+            209
+          ],
+          "type": "ColorPreset",
+          "comment": "3200K",
+          "colors": [
+            "#ffb675"
+          ]
+        },
+        {
+          "dmxRange": [
+            210,
+            219
+          ],
+          "type": "ColorPreset",
+          "comment": "4200K",
+          "colors": [
+            "#ffcd9e"
+          ]
+        },
+        {
+          "dmxRange": [
+            220,
+            229
+          ],
+          "type": "ColorPreset",
+          "comment": "5600K",
+          "colors": [
+            "#fffaee"
+          ]
+        },
+        {
+          "dmxRange": [
+            230,
+            239
+          ],
+          "type": "ColorPreset",
+          "comment": "6500K",
+          "colors": [
+            "#fffbfd"
+          ]
+        },
+        {
+          "dmxRange": [
+            240,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "8000K",
+          "colors": [
+            "#edfaff"
+          ]
+        }
+      ]
+    },
+    "Control (2)": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            10,
+            19
+          ],
+          "type": "Effect",
+          "effectName": "BlackOutMoving Activate"
+        },
+        {
+          "dmxRange": [
+            20,
+            29
+          ],
+          "type": "Effect",
+          "effectName": "BlackOutMoving Deactivate"
+        },
+        {
+          "dmxRange": [
+            30,
+            39
+          ],
+          "type": "Effect",
+          "effectName": "Fan Auto"
+        },
+        {
+          "dmxRange": [
+            40,
+            49
+          ],
+          "type": "Effect",
+          "effectName": "Fan Slow"
+        },
+        {
+          "dmxRange": [
+            50,
+            59
+          ],
+          "type": "Effect",
+          "effectName": "Fast Normal"
+        },
+        {
+          "dmxRange": [
+            60,
+            69
+          ],
+          "type": "Effect",
+          "effectName": "Fan Fast"
+        },
+        {
+          "dmxRange": [
+            70,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "Auto 1"
+        },
+        {
+          "dmxRange": [
+            80,
+            89
+          ],
+          "type": "Effect",
+          "effectName": "Auto 2"
+        },
+        {
+          "dmxRange": [
+            90,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Custom"
+        },
+        {
+          "dmxRange": [
+            100,
+            109
+          ],
+          "type": "Effect",
+          "effectName": "Test"
+        },
+        {
+          "dmxRange": [
+            110,
+            119
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        },
+        {
+          "dmxRange": [
+            120,
+            129
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            130,
+            139
+          ],
+          "type": "Effect",
+          "effectName": "Dim 0"
+        },
+        {
+          "dmxRange": [
+            140,
+            149
+          ],
+          "type": "Effect",
+          "effectName": "Dim 1"
+        },
+        {
+          "dmxRange": [
+            150,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Dim 2"
+        },
+        {
+          "dmxRange": [
+            160,
+            169
+          ],
+          "type": "Effect",
+          "effectName": "Dim 3"
+        },
+        {
+          "dmxRange": [
+            170,
+            179
+          ],
+          "type": "Effect",
+          "effectName": "Dim 4"
+        },
+        {
+          "dmxRange": [
+            180,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Cyan": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Cyan"
+      }
+    },
+    "Magenta": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Magenta"
+      }
+    },
+    "Yellow": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Yellow"
+      }
+    },
+    "Prism": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "No Prism"
+        },
+        {
+          "dmxRange": [
+            10,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Prism"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "14-channel",
+      "shortName": "14ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "P/T Speed",
+        "Continuous Pan",
+        "Intensity",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "CCT",
+        "Shutter",
+        "Zoom",
+        "Control"
+      ]
+    },
+    {
+      "name": "15-channel",
+      "shortName": "15ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "P/T Speed",
+        "Continuous Pan",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Macros",
+        "Shutter",
+        "Zoom",
+        "Control (2)"
+      ]
+    },
+    {
+      "name": "20-channel",
+      "shortName": "20ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "P/T Speed",
+        "Continuous Pan",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Dimmer",
+        "Dimmer fine",
+        "Macros",
+        "Shutter",
+        "Zoom",
+        "Control (2)"
+      ]
+    },
+    {
+      "name": "15-channel (2)",
+      "shortName": "15ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "P/T Speed",
+        "Continuous Pan",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Dimmer",
+        "Macros",
+        "Shutter",
+        "Zoom",
+        "Prism",
+        "Control (2)"
+      ]
+    }
+  ]
+}

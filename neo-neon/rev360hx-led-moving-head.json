@@ -1,0 +1,469 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "REV360HX LED MOVING HEAD",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Neo Neon"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      250,
+      350,
+      240
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Shutter": {
+      "defaultValue": 252,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            10,
+            127
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            128,
+            249
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Red Master": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red Master"
+      }
+    },
+    "Green Master": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green Master"
+      }
+    },
+    "Blue Master": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue Master"
+      }
+    },
+    "White Master": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White Master"
+      }
+    },
+    "Gobo": {
+      "defaultValue": 9,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            19
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            20,
+            39
+          ],
+          "type": "Effect",
+          "effectName": "Fire Nuke"
+        },
+        {
+          "dmxRange": [
+            40,
+            59
+          ],
+          "type": "Effect",
+          "effectName": "Rainbow 6"
+        },
+        {
+          "dmxRange": [
+            60,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "Pastel 3"
+        },
+        {
+          "dmxRange": [
+            80,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Rastamon"
+        },
+        {
+          "dmxRange": [
+            100,
+            119
+          ],
+          "type": "Effect",
+          "effectName": "Ice"
+        },
+        {
+          "dmxRange": [
+            120,
+            139
+          ],
+          "type": "Effect",
+          "effectName": "Rainbow 1"
+        },
+        {
+          "dmxRange": [
+            140,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Primary 3"
+        },
+        {
+          "dmxRange": [
+            160,
+            179
+          ],
+          "type": "Effect",
+          "effectName": "Hot Mix"
+        },
+        {
+          "dmxRange": [
+            180,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "White Wash"
+        }
+      ]
+    },
+    "Gobo rotation": {
+      "defaultValue": 128,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            124
+          ],
+          "type": "Effect",
+          "effectName": "CW Rotation S-F"
+        },
+        {
+          "dmxRange": [
+            125,
+            132
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off"
+        },
+        {
+          "dmxRange": [
+            133,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "CCW Rotation S-F"
+        }
+      ]
+    },
+    "Speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Control": {
+      "defaultValue": 40,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            79
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            80,
+            99
+          ],
+          "type": "Maintenance",
+          "comment": "Motor Reset"
+        },
+        {
+          "dmxRange": [
+            100,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Red A": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red A"
+      }
+    },
+    "Green A": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green A"
+      }
+    },
+    "Blue A": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue A"
+      }
+    },
+    "White A": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White A"
+      }
+    },
+    "Red B": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red B"
+      }
+    },
+    "Green B": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green B"
+      }
+    },
+    "Blue B": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue B"
+      }
+    },
+    "White B": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White B"
+      }
+    },
+    "Red C": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red C"
+      }
+    },
+    "Green C": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green C"
+      }
+    },
+    "Blue C": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue C"
+      }
+    },
+    "White C": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White C"
+      }
+    },
+    "Red D": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red D"
+      }
+    },
+    "Green D": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green D"
+      }
+    },
+    "Blue D": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue D"
+      }
+    },
+    "White D": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White D"
+      }
+    },
+    "Red E": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red E"
+      }
+    },
+    "Green E": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green E"
+      }
+    },
+    "Blue E": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue E"
+      }
+    },
+    "White E": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White E"
+      }
+    },
+    "Red F": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red F"
+      }
+    },
+    "Green F": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green F"
+      }
+    },
+    "Blue F": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue F"
+      }
+    },
+    "White F": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White F"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "38-channel",
+      "shortName": "38ch",
+      "channels": [
+        "Dimmer",
+        "Shutter",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "White Master",
+        "Gobo",
+        "Gobo rotation",
+        "Speed",
+        "Control",
+        "Red A",
+        "Green A",
+        "Blue A",
+        "White A",
+        "Red B",
+        "Green B",
+        "Blue B",
+        "White B",
+        "Red C",
+        "Green C",
+        "Blue C",
+        "White C",
+        "Red D",
+        "Green D",
+        "Blue D",
+        "White D",
+        "Red E",
+        "Green E",
+        "Blue E",
+        "White E",
+        "Red F",
+        "Green F",
+        "Blue F",
+        "White F"
+      ]
+    }
+  ]
+}

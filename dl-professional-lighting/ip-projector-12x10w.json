@@ -1,0 +1,170 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "IP Projector 12x10W",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "DL Professional Lighting"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      200,
+      150,
+      450
+    ],
+    "weight": 4200,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        40,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "Shutter": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Program Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Internal Programs": {
+      "defaultValue": 28,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            57
+          ],
+          "type": "Effect",
+          "effectName": "Control Channel 1-5"
+        },
+        {
+          "dmxRange": [
+            58,
+            107
+          ],
+          "type": "Effect",
+          "effectName": "Strobe Frequency Control"
+        },
+        {
+          "dmxRange": [
+            108,
+            123
+          ],
+          "type": "Effect",
+          "effectName": "Increasing Color Fade"
+        },
+        {
+          "dmxRange": [
+            124,
+            139
+          ],
+          "type": "Effect",
+          "effectName": "Decreasing Color Fade"
+        },
+        {
+          "dmxRange": [
+            140,
+            155
+          ],
+          "type": "Effect",
+          "effectName": "Color Fade"
+        },
+        {
+          "dmxRange": [
+            156,
+            205
+          ],
+          "type": "Effect",
+          "effectName": "Color Jump (7 Colors)"
+        },
+        {
+          "dmxRange": [
+            206,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Rainbow Effect"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "8-channel",
+      "shortName": "8ch",
+      "channels": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shutter",
+        "Program Speed",
+        "Internal Programs"
+      ]
+    }
+  ]
+}

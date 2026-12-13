@@ -1,0 +1,232 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Sunrise4",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "Prolights"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      290,
+      430,
+      290
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "White 1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White 1"
+      }
+    },
+    "White 2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White 2"
+      }
+    },
+    "White 3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White 3"
+      }
+    },
+    "White 4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White 4"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Shutter": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            11,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Auto Programs": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            11,
+            40
+          ],
+          "type": "Effect",
+          "effectName": "Chase 01"
+        },
+        {
+          "dmxRange": [
+            41,
+            80
+          ],
+          "type": "Effect",
+          "effectName": "Chase 02"
+        },
+        {
+          "dmxRange": [
+            81,
+            120
+          ],
+          "type": "Effect",
+          "effectName": "Chase 03"
+        },
+        {
+          "dmxRange": [
+            121,
+            170
+          ],
+          "type": "Effect",
+          "effectName": "Chase 04"
+        },
+        {
+          "dmxRange": [
+            171,
+            220
+          ],
+          "type": "Effect",
+          "effectName": "Chase 05"
+        },
+        {
+          "dmxRange": [
+            221,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Chase 06"
+        }
+      ]
+    },
+    "Auto Programs Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Dimmer Speed": {
+      "defaultValue": 25,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            51
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            52,
+            101
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            102,
+            150
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            151,
+            203
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            204,
+            255
+          ],
+          "type": "Intensity"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "White 1",
+        "White 2",
+        "White 3",
+        "White 4"
+      ]
+    },
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "Dimmer",
+        "White 1",
+        "White 2",
+        "White 3",
+        "White 4",
+        "Shutter"
+      ]
+    },
+    {
+      "name": "9-channel",
+      "shortName": "9ch",
+      "channels": [
+        "Dimmer",
+        "White 1",
+        "White 2",
+        "White 3",
+        "White 4",
+        "Shutter",
+        "Auto Programs",
+        "Auto Programs Speed",
+        "Dimmer Speed"
+      ]
+    }
+  ]
+}

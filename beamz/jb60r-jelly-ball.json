@@ -1,0 +1,112 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "JB60R Jelly Ball",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "BeamZ"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        60,
+        120
+      ]
+    }
+  },
+  "availableChannels": {
+    "Master Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Red+Yellow LED Dimming": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Red+Yellow LED Dimming"
+      }
+    },
+    "Green+Purple LED Dimming": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Green+Purple LED Dimming"
+      }
+    },
+    "White+Blue LED Dimming": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "White+Blue LED Dimming"
+      }
+    },
+    "Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Motor Rotation": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Manual Position"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Automatic Rotation"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "Master Dimmer",
+        "Red+Yellow LED Dimming",
+        "Green+Purple LED Dimming",
+        "White+Blue LED Dimming",
+        "Strobe",
+        "Motor Rotation"
+      ]
+    }
+  ]
+}

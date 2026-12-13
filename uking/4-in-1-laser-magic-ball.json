@@ -1,0 +1,214 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "4 in 1 Laser Magic Ball",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "UKing"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      350,
+      370,
+      180
+    ],
+    "power": 40,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Motor": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "No Rotation"
+        },
+        {
+          "dmxRange": [
+            10,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            10,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Red, Pink Dimmer": {
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Green Dimmer": {
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Blue, Yellow Dimmer": {
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Red Laser Dimmer": {
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Green Laser Dimmer": {
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "White Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Macro Function Control": {
+      "defaultValue": 25,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            50
+          ],
+          "type": "Effect",
+          "effectName": "Channel 1 to Channel 13 is Valid"
+        },
+        {
+          "dmxRange": [
+            51,
+            150
+          ],
+          "type": "Effect",
+          "effectName": "Auto Run"
+        },
+        {
+          "dmxRange": [
+            151,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Voice"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "14-channel",
+      "shortName": "14ch",
+      "channels": [
+        "Motor",
+        "Dimmer",
+        "Strobe",
+        "Red, Pink Dimmer",
+        "Green Dimmer",
+        "Blue, Yellow Dimmer",
+        "White",
+        "Red",
+        "Green",
+        "Blue",
+        "Red Laser Dimmer",
+        "Green Laser Dimmer",
+        "White Strobe",
+        "Macro Function Control"
+      ]
+    }
+  ]
+}

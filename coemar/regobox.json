@@ -1,0 +1,222 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "REGOBOX",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "Coemar"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      220,
+      350,
+      170
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        1,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Speed": {
+      "capability": {
+        "type": "EffectSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Proportional": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Proportional"
+      }
+    },
+    "Proportional2": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Proportional2"
+      }
+    },
+    "Shutter": {
+      "defaultValue": 33,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "no effect"
+        },
+        {
+          "dmxRange": [
+            10,
+            57
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            58,
+            59
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            60,
+            108
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            109,
+            110
+          ],
+          "type": "Effect",
+          "effectName": "Strob2Off"
+        },
+        {
+          "dmxRange": [
+            111,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Strob3"
+        },
+        {
+          "dmxRange": [
+            160,
+            161
+          ],
+          "type": "Effect",
+          "effectName": "Strob2Off"
+        },
+        {
+          "dmxRange": [
+            162,
+            207
+          ],
+          "type": "Effect",
+          "effectName": "StrobFlash"
+        },
+        {
+          "dmxRange": [
+            208,
+            209
+          ],
+          "type": "Effect",
+          "effectName": "Strob2Off"
+        },
+        {
+          "dmxRange": [
+            210,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "StrobFlash"
+        }
+      ]
+    },
+    "automated": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "no effect"
+        },
+        {
+          "dmxRange": [
+            10,
+            50
+          ],
+          "type": "Effect",
+          "effectName": "automated program 1"
+        },
+        {
+          "dmxRange": [
+            51,
+            91
+          ],
+          "type": "Effect",
+          "effectName": "automated program 2"
+        },
+        {
+          "dmxRange": [
+            92,
+            132
+          ],
+          "type": "Effect",
+          "effectName": "automated program 3"
+        },
+        {
+          "dmxRange": [
+            133,
+            173
+          ],
+          "type": "Effect",
+          "effectName": "automated program 4"
+        },
+        {
+          "dmxRange": [
+            174,
+            214
+          ],
+          "type": "Effect",
+          "effectName": "random program repea"
+        },
+        {
+          "dmxRange": [
+            215,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "repeat all programs"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "Dimmer",
+        "Speed",
+        "Proportional",
+        "Proportional2",
+        "Shutter",
+        "automated"
+      ]
+    }
+  ]
+}

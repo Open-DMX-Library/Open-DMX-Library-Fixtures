@@ -1,0 +1,144 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LED wash effect (VDPLW1252)",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "HQ Power"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      1050,
+      180,
+      120
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Auto run": {
+      "capability": {
+        "type": "Maintenance",
+        "comment": "Preset"
+      }
+    },
+    "Shutter": {
+      "defaultValue": 10,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            1,
+            19
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            20,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "RGB auto str": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "RGB auto stobe"
+      }
+    },
+    "1 comp dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "2 comp dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "3 comp dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "4 comp dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Effects": {
+      "capability": {
+        "type": "Maintenance",
+        "comment": "Preset"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "12-channel",
+      "shortName": "12ch",
+      "channels": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Auto run",
+        "Shutter",
+        "RGB auto str",
+        "1 comp dimmer",
+        "2 comp dimmer",
+        "3 comp dimmer",
+        "4 comp dimmer",
+        "Effects"
+      ]
+    }
+  ]
+}

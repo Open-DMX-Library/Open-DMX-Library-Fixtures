@@ -1,0 +1,201 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "laserworld",
+  "categories": [
+    "Color Changer"
+  ],
+  "meta": {
+    "authors": [
+      "Laserworld"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      290,
+      430,
+      290
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Control Mode": {
+      "defaultValue": 31,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Laser Off"
+        },
+        {
+          "dmxRange": [
+            64,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Sound Mode",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            128,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Automatic Mode"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "DMX Mode"
+        }
+      ]
+    },
+    "Pattern Selection": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Pattern Selection"
+      }
+    },
+    "Shutter": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "ShutterStrobe",
+        "shutterEffect": "Strobe",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Empty": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "NoFunction"
+      }
+    },
+    "Vertical Movement": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Vertical movement"
+      }
+    },
+    "Horizontal Movement": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Horizontal Movement"
+      }
+    },
+    "Size": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Size"
+      }
+    },
+    "Color Wheel": {
+      "defaultValue": 63,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "ColorPreset",
+          "comment": "Red & Green",
+          "colors": [
+            "#ff0000",
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            128,
+            191
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        }
+      ]
+    },
+    "Reset": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Maintenance",
+        "comment": "Reset abouve 200"
+      }
+    },
+    "Y Rotation": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Y Rotation"
+      }
+    },
+    "X Rotation": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "X Rotation"
+      }
+    },
+    "Z Rotation": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Z Rotation"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "12-channel",
+      "shortName": "12ch",
+      "channels": [
+        "Control Mode",
+        "Pattern Selection",
+        "Shutter",
+        "Empty",
+        "Vertical Movement",
+        "Horizontal Movement",
+        "Size",
+        "Color Wheel",
+        "Reset",
+        "Y Rotation",
+        "X Rotation",
+        "Z Rotation"
+      ]
+    }
+  ]
+}

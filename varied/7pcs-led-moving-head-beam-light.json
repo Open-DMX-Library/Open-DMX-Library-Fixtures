@@ -1,0 +1,274 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "7PCS LED Moving Head Beam Light",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "Color": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Color Change"
+      }
+    },
+    "Built-In Effect": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "DMX CH1-CH11"
+        },
+        {
+          "dmxRange": [
+            11,
+            120
+          ],
+          "type": "Effect",
+          "effectName": "Jump"
+        },
+        {
+          "dmxRange": [
+            121,
+            180
+          ],
+          "type": "Effect",
+          "effectName": "Gradual"
+        },
+        {
+          "dmxRange": [
+            181,
+            244
+          ],
+          "type": "Effect",
+          "effectName": "Mixing Effect"
+        },
+        {
+          "dmxRange": [
+            245,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Control",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Effect Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "Motor Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "Reset": {
+      "defaultValue": 32,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            64
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            65,
+            128
+          ],
+          "type": "Effect",
+          "effectName": "Auto Run"
+        },
+        {
+          "dmxRange": [
+            129,
+            192
+          ],
+          "type": "Effect",
+          "effectName": "Sound Control",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            193,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        }
+      ]
+    },
+    "Motor Turning/Reversal": {
+      "defaultValue": 32,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            64
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            65,
+            128
+          ],
+          "type": "Effect",
+          "effectName": "X Motor Reversal"
+        },
+        {
+          "dmxRange": [
+            129,
+            192
+          ],
+          "type": "Effect",
+          "effectName": "Y Motor Reversal"
+        },
+        {
+          "dmxRange": [
+            193,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "XY Motor Reversal"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "16-channel",
+      "shortName": "16ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color",
+        "Built-In Effect",
+        "Effect Speed",
+        "Motor Speed",
+        "Reset",
+        "Motor Turning/Reversal"
+      ]
+    }
+  ]
+}

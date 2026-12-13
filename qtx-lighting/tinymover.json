@@ -1,0 +1,284 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "TinyMover",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "QTX Lighting"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 40,
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 540,
+      "tiltMax": 270
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Pan/Tilt Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Master Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "LED Ball Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "LED Ball Red"
+      }
+    },
+    "LED Ball Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "LED Ball Green"
+      }
+    },
+    "LED Ball Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "LED Ball Blue"
+      }
+    },
+    "LED Ball White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "LED Ball White"
+      }
+    },
+    "PAR Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "PAR Red"
+      }
+    },
+    "PAR Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "PAR Green"
+      }
+    },
+    "PAR Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "PAR Blue"
+      }
+    },
+    "PAR White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "PAR White"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 9,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            10,
+            140
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            141,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Macro": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "Manual Dimmer"
+        },
+        {
+          "dmxRange": [
+            10,
+            199
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode"
+        },
+        {
+          "dmxRange": [
+            200,
+            209
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        },
+        {
+          "dmxRange": [
+            210,
+            239
+          ],
+          "type": "Effect",
+          "effectName": "Manual Dimmer"
+        },
+        {
+          "dmxRange": [
+            240,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Active Mode",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Color Temperature Adjust": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            35
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            36,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Temperature Adjust"
+        }
+      ]
+    },
+    "Color Selection": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            14
+          ],
+          "type": "Effect",
+          "effectName": "Manual Dimmer"
+        },
+        {
+          "dmxRange": [
+            15,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Selection"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "14-channel",
+      "shortName": "14ch",
+      "channels": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Master Dimmer",
+        "LED Ball Red",
+        "LED Ball Green",
+        "LED Ball Blue",
+        "LED Ball White",
+        "PAR Red",
+        "PAR Green",
+        "PAR Blue",
+        "PAR White",
+        "Strobe",
+        "Macro"
+      ]
+    },
+    {
+      "name": "18-channel",
+      "shortName": "18ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Master Dimmer",
+        "LED Ball Red",
+        "LED Ball Green",
+        "LED Ball Blue",
+        "LED Ball White",
+        "PAR Red",
+        "PAR Green",
+        "PAR Blue",
+        "PAR White",
+        "Color Temperature Adjust",
+        "Color Selection",
+        "Strobe",
+        "Macro"
+      ]
+    }
+  ]
+}

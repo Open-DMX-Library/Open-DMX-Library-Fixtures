@@ -1,0 +1,175 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "BPP230 PAR64 14x15W UV",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "BeamZ"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 150,
+    "bulb": {
+      "type": "led",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Auto/Sound": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            10,
+            19
+          ],
+          "type": "Effect",
+          "effectName": "UV"
+        },
+        {
+          "dmxRange": [
+            20,
+            59
+          ],
+          "type": "Effect",
+          "effectName": "Auto Program 01"
+        },
+        {
+          "dmxRange": [
+            60,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Auto Program 02"
+        },
+        {
+          "dmxRange": [
+            100,
+            139
+          ],
+          "type": "Effect",
+          "effectName": "Auto Program 03"
+        },
+        {
+          "dmxRange": [
+            140,
+            179
+          ],
+          "type": "Effect",
+          "effectName": "Sound Program 01",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            180,
+            219
+          ],
+          "type": "Effect",
+          "effectName": "Sound Program 02",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            220,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Program 03",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "UV": {
+      "capability": {
+        "type": "Generic",
+        "comment": "UV"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "1-channel",
+      "shortName": "1ch",
+      "channels": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "2-channel",
+      "shortName": "2ch",
+      "channels": [
+        "Dimmer",
+        "Auto/Sound"
+      ]
+    },
+    {
+      "name": "3-channel",
+      "shortName": "3ch",
+      "channels": [
+        "Dimmer",
+        "Strobe",
+        "Auto/Sound"
+      ]
+    },
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Dimmer",
+        "Strobe",
+        "UV",
+        "Auto/Sound"
+      ]
+    }
+  ]
+}

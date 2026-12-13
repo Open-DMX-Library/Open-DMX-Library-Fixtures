@@ -1,0 +1,530 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LEDHEADLEDMOVINGHEAD",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Mac mah"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      450,
+      730,
+      450
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "PT Speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 29,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            19
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            20,
+            39
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            40,
+            89
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            90,
+            139
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            140,
+            189
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            190,
+            239
+          ],
+          "type": "Effect",
+          "effectName": "Pulse Effect"
+        },
+        {
+          "dmxRange": [
+            240,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Shutter": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            10,
+            19
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            20,
+            29
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            30,
+            39
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            40,
+            49
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            50,
+            59
+          ],
+          "type": "Effect",
+          "effectName": "Shutter Off when PT_Color Gobo Changing"
+        },
+        {
+          "dmxRange": [
+            60,
+            229
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            230,
+            239
+          ],
+          "type": "Maintenance",
+          "comment": "Reset after 5s"
+        },
+        {
+          "dmxRange": [
+            240,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Color": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "ColorPreset",
+          "comment": "Color",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            10,
+            19
+          ],
+          "type": "Effect",
+          "effectName": "Color01"
+        },
+        {
+          "dmxRange": [
+            20,
+            29
+          ],
+          "type": "Effect",
+          "effectName": "Color02"
+        },
+        {
+          "dmxRange": [
+            30,
+            39
+          ],
+          "type": "Effect",
+          "effectName": "Color03"
+        },
+        {
+          "dmxRange": [
+            40,
+            49
+          ],
+          "type": "Effect",
+          "effectName": "Color04"
+        },
+        {
+          "dmxRange": [
+            50,
+            59
+          ],
+          "type": "Effect",
+          "effectName": "Color05"
+        },
+        {
+          "dmxRange": [
+            60,
+            69
+          ],
+          "type": "Effect",
+          "effectName": "Color06"
+        },
+        {
+          "dmxRange": [
+            70,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "Color07"
+        },
+        {
+          "dmxRange": [
+            80,
+            199
+          ],
+          "type": "Effect",
+          "effectName": "Color Mixing"
+        },
+        {
+          "dmxRange": [
+            200,
+            229
+          ],
+          "type": "Effect",
+          "effectName": "CCW Rotation S-F"
+        },
+        {
+          "dmxRange": [
+            230,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "CW Rotation S-F"
+        }
+      ]
+    },
+    "Gobo": {
+      "defaultValue": 229,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "ColorPreset",
+          "comment": "Color",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            10,
+            19
+          ],
+          "type": "Effect",
+          "effectName": "Gobo01"
+        },
+        {
+          "dmxRange": [
+            20,
+            29
+          ],
+          "type": "Effect",
+          "effectName": "Gobo02"
+        },
+        {
+          "dmxRange": [
+            30,
+            39
+          ],
+          "type": "Effect",
+          "effectName": "Gobo03"
+        },
+        {
+          "dmxRange": [
+            40,
+            49
+          ],
+          "type": "Effect",
+          "effectName": "Gobo04"
+        },
+        {
+          "dmxRange": [
+            50,
+            59
+          ],
+          "type": "Effect",
+          "effectName": "Gobo05"
+        },
+        {
+          "dmxRange": [
+            60,
+            69
+          ],
+          "type": "Effect",
+          "effectName": "Gobo06"
+        },
+        {
+          "dmxRange": [
+            70,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "Gobo07"
+        },
+        {
+          "dmxRange": [
+            80,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "S-Gobo07"
+        },
+        {
+          "dmxRange": [
+            100,
+            119
+          ],
+          "type": "Effect",
+          "effectName": "S-Gobo06"
+        },
+        {
+          "dmxRange": [
+            120,
+            139
+          ],
+          "type": "Effect",
+          "effectName": "S-Gobo05"
+        },
+        {
+          "dmxRange": [
+            140,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "S-Gobo04"
+        },
+        {
+          "dmxRange": [
+            160,
+            179
+          ],
+          "type": "Effect",
+          "effectName": "S-Gobo03"
+        },
+        {
+          "dmxRange": [
+            180,
+            199
+          ],
+          "type": "Effect",
+          "effectName": "S-Gobo02"
+        },
+        {
+          "dmxRange": [
+            200,
+            219
+          ],
+          "type": "Effect",
+          "effectName": "S-Gobo01"
+        },
+        {
+          "dmxRange": [
+            220,
+            239
+          ],
+          "type": "Effect",
+          "effectName": "S-Open"
+        },
+        {
+          "dmxRange": [
+            240,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "CW Rotation S-F"
+        }
+      ]
+    },
+    "Gobo rotation": {
+      "defaultValue": 214,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            169
+          ],
+          "type": "Effect",
+          "effectName": "Gobo Push Forward"
+        },
+        {
+          "dmxRange": [
+            170,
+            199
+          ],
+          "type": "Effect",
+          "effectName": "Gobo Shake S-F"
+        },
+        {
+          "dmxRange": [
+            200,
+            229
+          ],
+          "type": "Effect",
+          "effectName": "CCW Rotation S-F"
+        },
+        {
+          "dmxRange": [
+            230,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "CW Rotation S-F"
+        }
+      ]
+    },
+    "Prism": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Prism 3F"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "10-channel",
+      "shortName": "10ch",
+      "channels": [
+        "Pan",
+        "Tilt",
+        "PT Speed",
+        "Strobe",
+        "Dimmer",
+        "Shutter",
+        "Color",
+        "Gobo",
+        "Gobo rotation",
+        "Prism"
+      ]
+    },
+    {
+      "name": "12-channel",
+      "shortName": "12ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "PT Speed",
+        "Strobe",
+        "Dimmer",
+        "Shutter",
+        "Color",
+        "Gobo",
+        "Gobo rotation",
+        "Prism"
+      ]
+    }
+  ]
+}

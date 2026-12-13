@@ -1,0 +1,296 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "XL10",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "synchrolite"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 4000,
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        20,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 540,
+      "tiltMax": 250
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Beam": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom"
+      }
+    },
+    "1. Color": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Scroll"
+        }
+      ]
+    },
+    "Commands": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            42
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            43,
+            43
+          ],
+          "type": "Effect",
+          "effectName": "Lamp on"
+        },
+        {
+          "dmxRange": [
+            44,
+            84
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            85,
+            85
+          ],
+          "type": "Effect",
+          "effectName": "Lamp off"
+        },
+        {
+          "dmxRange": [
+            86,
+            168
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            169,
+            169
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        },
+        {
+          "dmxRange": [
+            170,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Control": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            85
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            86,
+            86
+          ],
+          "type": "Effect",
+          "effectName": "Set Up"
+        },
+        {
+          "dmxRange": [
+            87,
+            170
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            171,
+            171
+          ],
+          "type": "Effect",
+          "effectName": "Execute"
+        },
+        {
+          "dmxRange": [
+            172,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "2. Color": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Scroll"
+        }
+      ]
+    },
+    "3. Color": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Scroll"
+        }
+      ]
+    },
+    "Strobe": {
+      "defaultValue": 9,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            10,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Beam Over Drive": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            254
+          ],
+          "type": "Effect",
+          "effectName": "Off"
+        },
+        {
+          "dmxRange": [
+            255,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "On"
+        }
+      ]
+    },
+    "No Function": {
+      "capability": {
+        "type": "NoFunction"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "14-channel",
+      "shortName": "14ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Dimmer",
+        "Beam",
+        "1. Color",
+        "Commands",
+        "Control",
+        "2. Color",
+        "3. Color",
+        "Strobe",
+        "Beam Over Drive",
+        "No Function"
+      ]
+    }
+  ]
+}

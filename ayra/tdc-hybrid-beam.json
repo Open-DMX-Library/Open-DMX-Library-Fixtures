@@ -1,0 +1,152 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "TDC Hybrid Beam",
+  "categories": [
+    "Color Changer"
+  ],
+  "meta": {
+    "authors": [
+      "Ayra"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      350,
+      370,
+      180
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "GOBO Wheel 1": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Gobo01"
+      }
+    },
+    "GOBO Wheel 2": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Gobo02"
+      }
+    },
+    "Wash": {
+      "defaultValue": 15,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            31
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            32,
+            71
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0004"
+          ]
+        },
+        {
+          "dmxRange": [
+            72,
+            106
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#33ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            107,
+            143
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0011ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            144,
+            178
+          ],
+          "type": "ColorPreset",
+          "comment": "Red/Green",
+          "colors": [
+            "#ff0004",
+            "#2aff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            179,
+            215
+          ],
+          "type": "ColorPreset",
+          "comment": "Red/Blue",
+          "colors": [
+            "#ff0004",
+            "#0008ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            216,
+            250
+          ],
+          "type": "ColorPreset",
+          "comment": "Green/Blue",
+          "colors": [
+            "#2aff00",
+            "#0008ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "RGB",
+          "colors": [
+            "#ff0400",
+            "#26ff00",
+            "#000cff"
+          ]
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "3-channel",
+      "shortName": "3ch",
+      "channels": [
+        "GOBO Wheel 1",
+        "GOBO Wheel 2",
+        "Wash"
+      ]
+    }
+  ]
+}

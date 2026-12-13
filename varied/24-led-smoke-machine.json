@@ -1,0 +1,151 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "24 LED Smoke Machine",
+  "categories": [
+    "Other"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 1800,
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Smoke": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            30
+          ],
+          "type": "Effect",
+          "effectName": "Smoke off"
+        },
+        {
+          "dmxRange": [
+            31,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Smoke"
+        }
+      ]
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 30,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            30
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            31,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Light Effect Change": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            30
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            31,
+            104
+          ],
+          "type": "Effect",
+          "effectName": "Fading Light Effects"
+        },
+        {
+          "dmxRange": [
+            105,
+            179
+          ],
+          "type": "Effect",
+          "effectName": "Jumping Light Effects"
+        },
+        {
+          "dmxRange": [
+            180,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Pulsing Light Effects"
+        }
+      ]
+    },
+    "Light Effect Change Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "7-channel",
+      "shortName": "7ch",
+      "channels": [
+        "Smoke",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe",
+        "Light Effect Change",
+        "Light Effect Change Speed"
+      ]
+    }
+  ]
+}

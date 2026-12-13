@@ -1,0 +1,523 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "WashXTC",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "Litecraft"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        10,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Color Macro": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Macro"
+        }
+      ]
+    },
+    "Master Dimmer": {
+      "fineChannelAliases": [
+        "Master Dimmer fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Red": {
+      "fineChannelAliases": [
+        "Red fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "fineChannelAliases": [
+        "Green fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "fineChannelAliases": [
+        "Blue fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "White": {
+      "fineChannelAliases": [
+        "White fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "CCT Macro": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "3000K to 6400K"
+        }
+      ]
+    },
+    "Strobe": {
+      "defaultValue": 20,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            20
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            21,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Programs": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            20
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            21,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Color-Jump Programs"
+        },
+        {
+          "dmxRange": [
+            100,
+            149
+          ],
+          "type": "Effect",
+          "effectName": "Color-Fade Programs"
+        },
+        {
+          "dmxRange": [
+            150,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Programs Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Dimmer Curve": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            50
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            51,
+            75
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            76,
+            100
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            101,
+            125
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            126,
+            150
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            151,
+            255
+          ],
+          "type": "Intensity"
+        }
+      ]
+    },
+    "Dimmer Delay": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            20
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            21,
+            49
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            50,
+            99
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            100,
+            149
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            150,
+            199
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            200,
+            255
+          ],
+          "type": "Intensity"
+        }
+      ]
+    },
+    "PWM Refresh Rate": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            50
+          ],
+          "type": "Effect",
+          "effectName": "Mode Set in Display"
+        },
+        {
+          "dmxRange": [
+            51,
+            119
+          ],
+          "type": "Effect",
+          "effectName": "PWM 90 Hz - 25 KHz"
+        },
+        {
+          "dmxRange": [
+            120,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Mode Set in Display"
+        }
+      ]
+    },
+    "LED Limit": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            50
+          ],
+          "type": "Effect",
+          "effectName": "Mode Set in Display"
+        },
+        {
+          "dmxRange": [
+            51,
+            75
+          ],
+          "type": "Effect",
+          "effectName": "LED Limit 100%"
+        },
+        {
+          "dmxRange": [
+            76,
+            100
+          ],
+          "type": "Effect",
+          "effectName": "LED Limit 90%"
+        },
+        {
+          "dmxRange": [
+            101,
+            125
+          ],
+          "type": "Effect",
+          "effectName": "LED Limit 80%"
+        },
+        {
+          "dmxRange": [
+            126,
+            150
+          ],
+          "type": "Effect",
+          "effectName": "LED Limit 70%"
+        },
+        {
+          "dmxRange": [
+            151,
+            175
+          ],
+          "type": "Effect",
+          "effectName": "LED Limit 60%"
+        },
+        {
+          "dmxRange": [
+            176,
+            200
+          ],
+          "type": "Effect",
+          "effectName": "LED Limit 50%"
+        },
+        {
+          "dmxRange": [
+            201,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Mode Set in Display"
+        }
+      ]
+    },
+    "Fan Mode": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            50
+          ],
+          "type": "Effect",
+          "effectName": "Mode Set in Display"
+        },
+        {
+          "dmxRange": [
+            51,
+            75
+          ],
+          "type": "Effect",
+          "effectName": "Auto"
+        },
+        {
+          "dmxRange": [
+            76,
+            100
+          ],
+          "type": "Effect",
+          "effectName": "Silent"
+        },
+        {
+          "dmxRange": [
+            101,
+            125
+          ],
+          "type": "Effect",
+          "effectName": "High"
+        },
+        {
+          "dmxRange": [
+            126,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Mode Set in Display"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "2-channel",
+      "shortName": "2ch",
+      "channels": [
+        "Color Macro",
+        "Master Dimmer"
+      ]
+    },
+    {
+      "name": "3-channel",
+      "shortName": "3ch",
+      "channels": [
+        "Color Macro",
+        "Master Dimmer",
+        "Master Dimmer fine"
+      ]
+    },
+    {
+      "name": "3-channel (2)",
+      "shortName": "3ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "5-channel",
+      "shortName": "5ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Master Dimmer"
+      ]
+    },
+    {
+      "name": "10-channel",
+      "shortName": "10ch",
+      "channels": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Master Dimmer",
+        "Master Dimmer fine"
+      ]
+    },
+    {
+      "name": "15-channel",
+      "shortName": "15ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macro",
+        "CCT Macro",
+        "Strobe",
+        "Programs",
+        "Programs Speed",
+        "Dimmer Curve",
+        "Dimmer Delay",
+        "PWM Refresh Rate",
+        "LED Limit",
+        "Fan Mode",
+        "Master Dimmer"
+      ]
+    },
+    {
+      "name": "20-channel",
+      "shortName": "20ch",
+      "channels": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Color Macro",
+        "CCT Macro",
+        "Strobe",
+        "Programs",
+        "Programs Speed",
+        "Dimmer Curve",
+        "Dimmer Delay",
+        "PWM Refresh Rate",
+        "LED Limit",
+        "Fan Mode",
+        "Master Dimmer",
+        "Master Dimmer fine"
+      ]
+    }
+  ]
+}

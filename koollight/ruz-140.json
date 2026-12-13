@@ -1,0 +1,138 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "RUZ 140",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "Koollight"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      10,
+      10,
+      10
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Mode": {
+      "defaultValue": 25,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            50
+          ],
+          "type": "Effect",
+          "effectName": "Close"
+        },
+        {
+          "dmxRange": [
+            51,
+            100
+          ],
+          "type": "Effect",
+          "effectName": "Sound",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            101,
+            150
+          ],
+          "type": "Effect",
+          "effectName": "Auto"
+        },
+        {
+          "dmxRange": [
+            151,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "DMX"
+        }
+      ]
+    },
+    "Gobo Rotation": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Gobo Rotation"
+      }
+    },
+    "Gobo Rotation Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Color": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Laser R, G, RG"
+      }
+    },
+    "Laser Rotation Speed": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Laser Rotation Speed"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "7-channel",
+      "shortName": "7ch",
+      "channels": [
+        "Mode",
+        "Gobo Rotation",
+        "Gobo Rotation Speed",
+        "Strobe",
+        "Color",
+        "Laser Rotation Speed",
+        "Dimmer"
+      ]
+    }
+  ]
+}

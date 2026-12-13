@@ -1,0 +1,319 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Aputure Electro Storm CS15 Mode 1",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        50,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "CCT": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "2000K to 10000K"
+        }
+      ]
+    },
+    "Green/Magenta": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "Neutral/No Effect"
+        },
+        {
+          "dmxRange": [
+            11,
+            20
+          ],
+          "type": "Effect",
+          "effectName": "Full Minus Green"
+        },
+        {
+          "dmxRange": [
+            21,
+            119
+          ],
+          "type": "Effect",
+          "effectName": "-99% to -1%"
+        },
+        {
+          "dmxRange": [
+            120,
+            145
+          ],
+          "type": "Effect",
+          "effectName": "Neutral/No Effect"
+        },
+        {
+          "dmxRange": [
+            146,
+            244
+          ],
+          "type": "Effect",
+          "effectName": "1% to 99%"
+        },
+        {
+          "dmxRange": [
+            245,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Full Plus Green"
+        }
+      ]
+    },
+    "CCT to RGB": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Crossfade to Color"
+      }
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 19,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            19
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            20,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Fan Mode": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Smart"
+        },
+        {
+          "dmxRange": [
+            64,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "High"
+        },
+        {
+          "dmxRange": [
+            128,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Medium"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Silent"
+        }
+      ]
+    },
+    "Dimming Curve": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Linear"
+        },
+        {
+          "dmxRange": [
+            64,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "S-Curve"
+        },
+        {
+          "dmxRange": [
+            128,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Exp"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Log"
+        }
+      ]
+    },
+    "Zoom": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            19
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            20,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Zoom"
+        }
+      ]
+    },
+    "Pan": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "8-channel",
+      "shortName": "8ch",
+      "channels": [
+        "Dimmer",
+        "CCT",
+        "Green/Magenta",
+        "CCT to RGB",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "10-channel",
+      "shortName": "10ch",
+      "channels": [
+        "Dimmer",
+        "CCT",
+        "Green/Magenta",
+        "CCT to RGB",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe",
+        "Fan Mode",
+        "Dimming Curve"
+      ]
+    },
+    {
+      "name": "13-channel",
+      "shortName": "13ch",
+      "channels": [
+        "Dimmer",
+        "CCT",
+        "Green/Magenta",
+        "CCT to RGB",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe",
+        "Zoom",
+        "Pan",
+        "Tilt",
+        "Fan Mode",
+        "Dimming Curve"
+      ]
+    }
+  ]
+}

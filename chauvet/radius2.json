@@ -1,0 +1,184 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Radius2",
+  "categories": [
+    "Color Changer"
+  ],
+  "meta": {
+    "authors": [
+      "Chauvet"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      700,
+      30,
+      60
+    ],
+    "power": 52,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        60,
+        110
+      ]
+    }
+  },
+  "availableChannels": {
+    "Color": {
+      "defaultValue": 237,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "ColorPreset",
+          "comment": "Color",
+          "colors": [
+            "#0c0c0c"
+          ]
+        },
+        {
+          "dmxRange": [
+            10,
+            39
+          ],
+          "type": "ColorPreset",
+          "comment": "Color2",
+          "colors": [
+            "#f8020f"
+          ]
+        },
+        {
+          "dmxRange": [
+            40,
+            69
+          ],
+          "type": "ColorPreset",
+          "comment": "Color3",
+          "colors": [
+            "#33f807"
+          ]
+        },
+        {
+          "dmxRange": [
+            70,
+            99
+          ],
+          "type": "ColorPreset",
+          "comment": "Color4",
+          "colors": [
+            "#0905f8"
+          ]
+        },
+        {
+          "dmxRange": [
+            100,
+            129
+          ],
+          "type": "ColorPreset",
+          "comment": "Color5",
+          "colors": [
+            "#f8f5ee"
+          ]
+        },
+        {
+          "dmxRange": [
+            130,
+            159
+          ],
+          "type": "ColorPreset",
+          "comment": "Color6",
+          "colors": [
+            "#f8c307"
+          ]
+        },
+        {
+          "dmxRange": [
+            160,
+            219
+          ],
+          "type": "Effect",
+          "effectName": "Color Cycle Rotation"
+        },
+        {
+          "dmxRange": [
+            220,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Active",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Color Wheel Rotation": {
+      "defaultValue": 255,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off"
+        },
+        {
+          "dmxRange": [
+            10,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        }
+      ]
+    },
+    "Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            10,
+            254
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            255,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "3-channel",
+      "shortName": "3ch",
+      "channels": [
+        "Color",
+        "Color Wheel Rotation",
+        "Strobe"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "MAGNUM",
+  "categories": [
+    "Color Changer"
+  ],
+  "meta": {
+    "authors": [
+      "PSL"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Shutter": {
+      "defaultValue": 23,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "Effect",
+          "effectName": "Black"
+        },
+        {
+          "dmxRange": [
+            16,
+            31
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            32,
+            39
+          ],
+          "type": "Effect",
+          "effectName": "Black"
+        },
+        {
+          "dmxRange": [
+            40,
+            55
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            56,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Undef range 1"
+        },
+        {
+          "dmxRange": [
+            64,
+            79
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            80,
+            87
+          ],
+          "type": "Effect",
+          "effectName": "Undef range 2"
+        },
+        {
+          "dmxRange": [
+            88,
+            103
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            104,
+            111
+          ],
+          "type": "Effect",
+          "effectName": "Undef range 3"
+        },
+        {
+          "dmxRange": [
+            112,
+            127
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            128,
+            143
+          ],
+          "type": "Effect",
+          "effectName": "Undef range 4"
+        },
+        {
+          "dmxRange": [
+            144,
+            175
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            176,
+            207
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            208,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Color": {
+      "defaultValue": 63,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "ColorPreset",
+          "comment": "Color changer",
+          "colors": [
+            "#5fff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "RLoop"
+        }
+      ]
+    },
+    "Sparkling": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "Effect",
+          "effectName": "Undef range 1"
+        },
+        {
+          "dmxRange": [
+            16,
+            47
+          ],
+          "type": "Effect",
+          "effectName": "Static"
+        },
+        {
+          "dmxRange": [
+            48,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Speed adjustement"
+        }
+      ]
+    },
+    "Multicolor": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "Effect",
+          "effectName": "Undef range 1"
+        },
+        {
+          "dmxRange": [
+            16,
+            47
+          ],
+          "type": "Effect",
+          "effectName": "Static"
+        },
+        {
+          "dmxRange": [
+            48,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Speed adjustement"
+        }
+      ]
+    },
+    "Reset": {
+      "defaultValue": 119,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            239
+          ],
+          "type": "Effect",
+          "effectName": "Undef range 1"
+        },
+        {
+          "dmxRange": [
+            240,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "Dimmer",
+        "Shutter",
+        "Color",
+        "Sparkling",
+        "Multicolor",
+        "Reset"
+      ]
+    }
+  ]
+}

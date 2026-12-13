@@ -1,0 +1,2100 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "FOS Aurora",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "type": "led",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        60,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Pan/Tilt Speed": {
+      "defaultValue": 112,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            225
+          ],
+          "type": "PanTiltSpeed",
+          "speedStart": "fast",
+          "speedEnd": "slow"
+        },
+        {
+          "dmxRange": [
+            226,
+            235
+          ],
+          "type": "PanTiltSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            236,
+            255
+          ],
+          "type": "PanTiltSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Shutter": {
+      "defaultValue": 47,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            31
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            32,
+            63
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            64,
+            95
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            96,
+            127
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            128,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Pulse-Effect"
+        },
+        {
+          "dmxRange": [
+            160,
+            191
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "Zoom": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom"
+      }
+    },
+    "Virtual Color": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            13
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            14,
+            27
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            28,
+            41
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            42,
+            55
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            56,
+            69
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+White",
+          "colors": [
+            "#ff0000",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            70,
+            83
+          ],
+          "type": "ColorPreset",
+          "comment": "Green+White",
+          "colors": [
+            "#00ff00",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            84,
+            97
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue+White",
+          "colors": [
+            "#0000ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            98,
+            111
+          ],
+          "type": "ColorPreset",
+          "comment": "Green+Blue",
+          "colors": [
+            "#00ff00",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            112,
+            125
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Blue",
+          "colors": [
+            "#ff0000",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            126,
+            139
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Green",
+          "colors": [
+            "#ff0000",
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            140,
+            153
+          ],
+          "type": "ColorPreset",
+          "comment": "Green+Blue+White",
+          "colors": [
+            "#00ff00",
+            "#0000ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            154,
+            167
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Blue+White",
+          "colors": [
+            "#ff0000",
+            "#0000ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            168,
+            181
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Green+White",
+          "colors": [
+            "#ff0000",
+            "#00ff00",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            182,
+            195
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Blue+Green+White",
+          "colors": [
+            "#ff0000",
+            "#0000ff",
+            "#00ff00",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            196,
+            202
+          ],
+          "type": "ColorPreset",
+          "comment": "2700K",
+          "colors": [
+            "#ffa757"
+          ]
+        },
+        {
+          "dmxRange": [
+            203,
+            209
+          ],
+          "type": "ColorPreset",
+          "comment": "3200K",
+          "colors": [
+            "#ffb87b"
+          ]
+        },
+        {
+          "dmxRange": [
+            210,
+            216
+          ],
+          "type": "ColorPreset",
+          "comment": "3500K",
+          "colors": [
+            "#ffc18d"
+          ]
+        },
+        {
+          "dmxRange": [
+            217,
+            223
+          ],
+          "type": "ColorPreset",
+          "comment": "5000K",
+          "colors": [
+            "#ffe4ce"
+          ]
+        },
+        {
+          "dmxRange": [
+            224,
+            230
+          ],
+          "type": "ColorPreset",
+          "comment": "5500K",
+          "colors": [
+            "#ffedde"
+          ]
+        },
+        {
+          "dmxRange": [
+            231,
+            237
+          ],
+          "type": "ColorPreset",
+          "comment": "6000K",
+          "colors": [
+            "#fff6ed"
+          ]
+        },
+        {
+          "dmxRange": [
+            238,
+            244
+          ],
+          "type": "ColorPreset",
+          "comment": "6500K",
+          "colors": [
+            "#fffefa"
+          ]
+        },
+        {
+          "dmxRange": [
+            245,
+            251
+          ],
+          "type": "ColorPreset",
+          "comment": "7000K",
+          "colors": [
+            "#f3f2ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            252,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "8000K",
+          "colors": [
+            "#dde6ff"
+          ]
+        }
+      ]
+    },
+    "Color Temperature": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            16,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Temperature"
+        }
+      ]
+    },
+    "Virtual Tungsten Lamp": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            16,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Virtual Tungsten Lamp"
+        }
+      ]
+    },
+    "Foreground Virtual Color": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            13
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            14,
+            27
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            28,
+            41
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            42,
+            55
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            56,
+            69
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+White",
+          "colors": [
+            "#ff0000",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            70,
+            83
+          ],
+          "type": "ColorPreset",
+          "comment": "Green+White",
+          "colors": [
+            "#00ff00",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            84,
+            97
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue+White",
+          "colors": [
+            "#0000ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            98,
+            111
+          ],
+          "type": "ColorPreset",
+          "comment": "Green+Blue",
+          "colors": [
+            "#00ff00",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            112,
+            125
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Blue",
+          "colors": [
+            "#ff0000",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            126,
+            139
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Green",
+          "colors": [
+            "#ff0000",
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            140,
+            153
+          ],
+          "type": "ColorPreset",
+          "comment": "Green+Blue+White",
+          "colors": [
+            "#00ff00",
+            "#0000ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            154,
+            167
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Blue+White",
+          "colors": [
+            "#ff0000",
+            "#0000ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            168,
+            181
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Green+White",
+          "colors": [
+            "#ff0000",
+            "#00ff00",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            182,
+            195
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Blue+Green+White",
+          "colors": [
+            "#ff0000",
+            "#0000ff",
+            "#00ff00",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            196,
+            202
+          ],
+          "type": "ColorPreset",
+          "comment": "2700K",
+          "colors": [
+            "#ffa757"
+          ]
+        },
+        {
+          "dmxRange": [
+            203,
+            209
+          ],
+          "type": "ColorPreset",
+          "comment": "3200K",
+          "colors": [
+            "#ffb87b"
+          ]
+        },
+        {
+          "dmxRange": [
+            210,
+            216
+          ],
+          "type": "ColorPreset",
+          "comment": "3500K",
+          "colors": [
+            "#ffc18d"
+          ]
+        },
+        {
+          "dmxRange": [
+            217,
+            223
+          ],
+          "type": "ColorPreset",
+          "comment": "5000K",
+          "colors": [
+            "#ffe4ce"
+          ]
+        },
+        {
+          "dmxRange": [
+            224,
+            230
+          ],
+          "type": "ColorPreset",
+          "comment": "5500K",
+          "colors": [
+            "#ffedde"
+          ]
+        },
+        {
+          "dmxRange": [
+            231,
+            237
+          ],
+          "type": "ColorPreset",
+          "comment": "6000K",
+          "colors": [
+            "#fff6ed"
+          ]
+        },
+        {
+          "dmxRange": [
+            238,
+            244
+          ],
+          "type": "ColorPreset",
+          "comment": "6500K",
+          "colors": [
+            "#fffefa"
+          ]
+        },
+        {
+          "dmxRange": [
+            245,
+            251
+          ],
+          "type": "ColorPreset",
+          "comment": "7000K",
+          "colors": [
+            "#f3f2ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            252,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "8000K",
+          "colors": [
+            "#dde6ff"
+          ]
+        }
+      ]
+    },
+    "Foreground Dimmer": {
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Background Virtual Color": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            13
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            14,
+            27
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            28,
+            41
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            42,
+            55
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            56,
+            69
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+White",
+          "colors": [
+            "#ff0000",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            70,
+            83
+          ],
+          "type": "ColorPreset",
+          "comment": "Green+White",
+          "colors": [
+            "#00ff00",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            84,
+            97
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue+White",
+          "colors": [
+            "#0000ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            98,
+            111
+          ],
+          "type": "ColorPreset",
+          "comment": "Green+Blue",
+          "colors": [
+            "#00ff00",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            112,
+            125
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Blue",
+          "colors": [
+            "#ff0000",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            126,
+            139
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Green",
+          "colors": [
+            "#ff0000",
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            140,
+            153
+          ],
+          "type": "ColorPreset",
+          "comment": "Green+Blue+White",
+          "colors": [
+            "#00ff00",
+            "#0000ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            154,
+            167
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Blue+White",
+          "colors": [
+            "#ff0000",
+            "#0000ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            168,
+            181
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Green+White",
+          "colors": [
+            "#ff0000",
+            "#00ff00",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            182,
+            195
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Blue+Green+White",
+          "colors": [
+            "#ff0000",
+            "#0000ff",
+            "#00ff00",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            196,
+            202
+          ],
+          "type": "ColorPreset",
+          "comment": "2700K",
+          "colors": [
+            "#ffa757"
+          ]
+        },
+        {
+          "dmxRange": [
+            203,
+            209
+          ],
+          "type": "ColorPreset",
+          "comment": "3200K",
+          "colors": [
+            "#ffb87b"
+          ]
+        },
+        {
+          "dmxRange": [
+            210,
+            216
+          ],
+          "type": "ColorPreset",
+          "comment": "3500K",
+          "colors": [
+            "#ffc18d"
+          ]
+        },
+        {
+          "dmxRange": [
+            217,
+            223
+          ],
+          "type": "ColorPreset",
+          "comment": "5000K",
+          "colors": [
+            "#ffe4ce"
+          ]
+        },
+        {
+          "dmxRange": [
+            224,
+            230
+          ],
+          "type": "ColorPreset",
+          "comment": "5500K",
+          "colors": [
+            "#ffedde"
+          ]
+        },
+        {
+          "dmxRange": [
+            231,
+            237
+          ],
+          "type": "ColorPreset",
+          "comment": "6000K",
+          "colors": [
+            "#fff6ed"
+          ]
+        },
+        {
+          "dmxRange": [
+            238,
+            244
+          ],
+          "type": "ColorPreset",
+          "comment": "6500K",
+          "colors": [
+            "#fffefa"
+          ]
+        },
+        {
+          "dmxRange": [
+            245,
+            251
+          ],
+          "type": "ColorPreset",
+          "comment": "7000K",
+          "colors": [
+            "#f3f2ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            252,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "8000K",
+          "colors": [
+            "#dde6ff"
+          ]
+        }
+      ]
+    },
+    "Background Dimmer": {
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Patterns": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            16,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "Static Patterns"
+        },
+        {
+          "dmxRange": [
+            32,
+            43
+          ],
+          "type": "Effect",
+          "effectName": "Dynamic Scene 01"
+        },
+        {
+          "dmxRange": [
+            44,
+            55
+          ],
+          "type": "Effect",
+          "effectName": "Dynamic Scene 02"
+        },
+        {
+          "dmxRange": [
+            56,
+            67
+          ],
+          "type": "Effect",
+          "effectName": "Dynamic Scene 03"
+        },
+        {
+          "dmxRange": [
+            68,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "Dynamic Scene 04"
+        },
+        {
+          "dmxRange": [
+            80,
+            91
+          ],
+          "type": "Effect",
+          "effectName": "Dynamic Scene 05"
+        },
+        {
+          "dmxRange": [
+            92,
+            103
+          ],
+          "type": "Effect",
+          "effectName": "Dynamic Scene 06"
+        },
+        {
+          "dmxRange": [
+            104,
+            115
+          ],
+          "type": "Effect",
+          "effectName": "Dynamic Scene 07"
+        },
+        {
+          "dmxRange": [
+            116,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Dynamic Scene 08"
+        },
+        {
+          "dmxRange": [
+            128,
+            139
+          ],
+          "type": "Effect",
+          "effectName": "Dynamic Scene 09"
+        },
+        {
+          "dmxRange": [
+            140,
+            151
+          ],
+          "type": "Effect",
+          "effectName": "Dynamic Scene 10"
+        },
+        {
+          "dmxRange": [
+            152,
+            163
+          ],
+          "type": "Effect",
+          "effectName": "Dynamic Scene 11"
+        },
+        {
+          "dmxRange": [
+            164,
+            175
+          ],
+          "type": "Effect",
+          "effectName": "Dynamic Scene 12"
+        },
+        {
+          "dmxRange": [
+            176,
+            187
+          ],
+          "type": "Effect",
+          "effectName": "Dynamic Scene 13"
+        },
+        {
+          "dmxRange": [
+            188,
+            199
+          ],
+          "type": "Effect",
+          "effectName": "Dynamic Scene 14"
+        },
+        {
+          "dmxRange": [
+            200,
+            211
+          ],
+          "type": "Effect",
+          "effectName": "Dynamic Scene 15"
+        },
+        {
+          "dmxRange": [
+            212,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "Dynamic Scene 16"
+        },
+        {
+          "dmxRange": [
+            224,
+            235
+          ],
+          "type": "Effect",
+          "effectName": "Dynamic Scene 17"
+        },
+        {
+          "dmxRange": [
+            236,
+            247
+          ],
+          "type": "Effect",
+          "effectName": "Dynamic Scene 18"
+        },
+        {
+          "dmxRange": [
+            248,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Dynamic Scene 19"
+        }
+      ]
+    },
+    "Static Patterns or Pattern Speed": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Static Patterns or Pattern Speed"
+      }
+    },
+    "1.Pixel Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1.Pixel Red"
+      }
+    },
+    "1.Pixel Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1.Pixel Green"
+      }
+    },
+    "1.Pixel Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1.Pixel Blue"
+      }
+    },
+    "1.Pixel White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1.Pixel White"
+      }
+    },
+    "2.Pixel Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2.Pixel Red"
+      }
+    },
+    "2.Pixel Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2.Pixel Green"
+      }
+    },
+    "2.Pixel Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2.Pixel Blue"
+      }
+    },
+    "2.Pixel White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2.Pixel White"
+      }
+    },
+    "3.Pixel Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3.Pixel Red"
+      }
+    },
+    "3.Pixel Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3.Pixel Green"
+      }
+    },
+    "3.Pixel Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3.Pixel Blue"
+      }
+    },
+    "3.Pixel White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3.Pixel White"
+      }
+    },
+    "4.Pixel Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4.Pixel Red"
+      }
+    },
+    "4.Pixel Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4.Pixel Green"
+      }
+    },
+    "4.Pixel Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4.Pixel Blue"
+      }
+    },
+    "4.Pixel White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4.Pixel White"
+      }
+    },
+    "5.Pixel Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5.Pixel Red"
+      }
+    },
+    "5.Pixel Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5.Pixel Green"
+      }
+    },
+    "5.Pixel Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5.Pixel Blue"
+      }
+    },
+    "5.Pixel White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5.Pixel White"
+      }
+    },
+    "6.Pixel Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6.Pixel Red"
+      }
+    },
+    "6.Pixel Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6.Pixel Green"
+      }
+    },
+    "6.Pixel Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6.Pixel Blue"
+      }
+    },
+    "6.Pixel White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6.Pixel White"
+      }
+    },
+    "7.Pixel Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7.Pixel Red"
+      }
+    },
+    "7.Pixel Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7.Pixel Green"
+      }
+    },
+    "7.Pixel Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7.Pixel Blue"
+      }
+    },
+    "7.Pixel White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7.Pixel White"
+      }
+    },
+    "Pixel Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Pixel Red": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Pixel Green": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Pixel Blue": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Pixel Color": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            15
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            16,
+            31
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            32,
+            47
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            48,
+            63
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Blue",
+          "colors": [
+            "#ff0000",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            64,
+            79
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Green",
+          "colors": [
+            "#ff0000",
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            80,
+            95
+          ],
+          "type": "ColorPreset",
+          "comment": "Green+Blue",
+          "colors": [
+            "#00ff00",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            96,
+            111
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Blue+Green",
+          "colors": [
+            "#ff0000",
+            "#0000ff",
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            112,
+            127
+          ],
+          "type": "ColorPreset",
+          "comment": "2700K",
+          "colors": [
+            "#ffa757"
+          ]
+        },
+        {
+          "dmxRange": [
+            128,
+            143
+          ],
+          "type": "ColorPreset",
+          "comment": "3200K",
+          "colors": [
+            "#ffb87b"
+          ]
+        },
+        {
+          "dmxRange": [
+            144,
+            159
+          ],
+          "type": "ColorPreset",
+          "comment": "3500K",
+          "colors": [
+            "#ffc18d"
+          ]
+        },
+        {
+          "dmxRange": [
+            160,
+            175
+          ],
+          "type": "ColorPreset",
+          "comment": "5000K",
+          "colors": [
+            "#ffe4ce"
+          ]
+        },
+        {
+          "dmxRange": [
+            176,
+            191
+          ],
+          "type": "ColorPreset",
+          "comment": "5500K",
+          "colors": [
+            "#ffedde"
+          ]
+        },
+        {
+          "dmxRange": [
+            192,
+            207
+          ],
+          "type": "ColorPreset",
+          "comment": "6000K",
+          "colors": [
+            "#fff6ed"
+          ]
+        },
+        {
+          "dmxRange": [
+            208,
+            223
+          ],
+          "type": "ColorPreset",
+          "comment": "6500K",
+          "colors": [
+            "#fffefa"
+          ]
+        },
+        {
+          "dmxRange": [
+            224,
+            239
+          ],
+          "type": "ColorPreset",
+          "comment": "7000K",
+          "colors": [
+            "#f3f2ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            240,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "8000K",
+          "colors": [
+            "#dde6ff"
+          ]
+        }
+      ]
+    },
+    "Pixel Macro": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            16,
+            29
+          ],
+          "type": "Effect",
+          "effectName": "Pixel Dynamic Scene 01"
+        },
+        {
+          "dmxRange": [
+            30,
+            43
+          ],
+          "type": "Effect",
+          "effectName": "Pixel Dynamic Scene 02"
+        },
+        {
+          "dmxRange": [
+            44,
+            57
+          ],
+          "type": "Effect",
+          "effectName": "Pixel Dynamic Scene 03"
+        },
+        {
+          "dmxRange": [
+            58,
+            71
+          ],
+          "type": "Effect",
+          "effectName": "Pixel Dynamic Scene 04"
+        },
+        {
+          "dmxRange": [
+            72,
+            85
+          ],
+          "type": "Effect",
+          "effectName": "Pixel Dynamic Scene 05"
+        },
+        {
+          "dmxRange": [
+            86,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Pixel Dynamic Scene 06"
+        },
+        {
+          "dmxRange": [
+            100,
+            113
+          ],
+          "type": "Effect",
+          "effectName": "Pixel Dynamic Scene 07"
+        },
+        {
+          "dmxRange": [
+            114,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Pixel Dynamic Scene 08"
+        },
+        {
+          "dmxRange": [
+            128,
+            143
+          ],
+          "type": "Effect",
+          "effectName": "Pixel Dynamic Scene 09"
+        },
+        {
+          "dmxRange": [
+            144,
+            155
+          ],
+          "type": "Effect",
+          "effectName": "Pixel Dynamic Scene 10"
+        },
+        {
+          "dmxRange": [
+            156,
+            169
+          ],
+          "type": "Effect",
+          "effectName": "Pixel Dynamic Scene 11"
+        },
+        {
+          "dmxRange": [
+            170,
+            183
+          ],
+          "type": "Effect",
+          "effectName": "Pixel Dynamic Scene 12"
+        },
+        {
+          "dmxRange": [
+            184,
+            197
+          ],
+          "type": "Effect",
+          "effectName": "Pixel Dynamic Scene 13"
+        },
+        {
+          "dmxRange": [
+            198,
+            211
+          ],
+          "type": "Effect",
+          "effectName": "Pixel Dynamic Scene 14"
+        },
+        {
+          "dmxRange": [
+            212,
+            225
+          ],
+          "type": "Effect",
+          "effectName": "Pixel Dynamic Scene 15"
+        },
+        {
+          "dmxRange": [
+            226,
+            239
+          ],
+          "type": "Effect",
+          "effectName": "Pixel Dynamic Scene 16"
+        },
+        {
+          "dmxRange": [
+            240,
+            245
+          ],
+          "type": "Effect",
+          "effectName": "Macro 01"
+        },
+        {
+          "dmxRange": [
+            246,
+            250
+          ],
+          "type": "Effect",
+          "effectName": "Macro 02"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Macro 03"
+        }
+      ]
+    },
+    "Pixel Macro Speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "Pixel Total Number": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Pixel Total Number"
+      }
+    },
+    "Pixel Serial Number": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Pixel Serial Number"
+      }
+    },
+    "Special Function": {
+      "defaultValue": 9,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            19
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            20,
+            29
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            30,
+            39
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            40,
+            79
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            80,
+            89
+          ],
+          "type": "Maintenance",
+          "comment": "All Motor Reset"
+        },
+        {
+          "dmxRange": [
+            90,
+            94
+          ],
+          "type": "Maintenance",
+          "comment": "Scan Motor Reset"
+        },
+        {
+          "dmxRange": [
+            95,
+            99
+          ],
+          "type": "Maintenance",
+          "comment": "Focus Reset"
+        },
+        {
+          "dmxRange": [
+            100,
+            119
+          ],
+          "type": "Effect",
+          "effectName": "Internal Program 01"
+        },
+        {
+          "dmxRange": [
+            120,
+            139
+          ],
+          "type": "Effect",
+          "effectName": "Internal Program 02"
+        },
+        {
+          "dmxRange": [
+            140,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Internal Program 03"
+        },
+        {
+          "dmxRange": [
+            160,
+            179
+          ],
+          "type": "Effect",
+          "effectName": "Internal Program 04"
+        },
+        {
+          "dmxRange": [
+            180,
+            199
+          ],
+          "type": "Effect",
+          "effectName": "Internal Program 05"
+        },
+        {
+          "dmxRange": [
+            200,
+            219
+          ],
+          "type": "Effect",
+          "effectName": "Internal Program 06"
+        },
+        {
+          "dmxRange": [
+            220,
+            239
+          ],
+          "type": "Effect",
+          "effectName": "Internal Program 07"
+        },
+        {
+          "dmxRange": [
+            240,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Internal Sound Program",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Pixel Red (2)": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Pixel Red"
+      }
+    },
+    "Pixel Green (2)": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Pixel Green"
+      }
+    },
+    "Pixel Blue (2)": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Pixel Blue"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "59-channel",
+      "shortName": "59ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Shutter",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Zoom",
+        "Virtual Color",
+        "Color Temperature",
+        "Virtual Tungsten Lamp",
+        "Foreground Virtual Color",
+        "Foreground Dimmer",
+        "Background Virtual Color",
+        "Background Dimmer",
+        "Patterns",
+        "Static Patterns or Pattern Speed",
+        "1.Pixel Red",
+        "1.Pixel Green",
+        "1.Pixel Blue",
+        "1.Pixel White",
+        "2.Pixel Red",
+        "2.Pixel Green",
+        "2.Pixel Blue",
+        "2.Pixel White",
+        "3.Pixel Red",
+        "3.Pixel Green",
+        "3.Pixel Blue",
+        "3.Pixel White",
+        "4.Pixel Red",
+        "4.Pixel Green",
+        "4.Pixel Blue",
+        "4.Pixel White",
+        "5.Pixel Red",
+        "5.Pixel Green",
+        "5.Pixel Blue",
+        "5.Pixel White",
+        "6.Pixel Red",
+        "6.Pixel Green",
+        "6.Pixel Blue",
+        "6.Pixel White",
+        "7.Pixel Red",
+        "7.Pixel Green",
+        "7.Pixel Blue",
+        "7.Pixel White",
+        "Pixel Dimmer",
+        "Pixel Red",
+        "Pixel Green",
+        "Pixel Blue",
+        "Pixel Color",
+        "Pixel Macro",
+        "Pixel Macro Speed",
+        "Pixel Total Number",
+        "Pixel Serial Number",
+        "Special Function"
+      ]
+    },
+    {
+      "name": "31-channel",
+      "shortName": "31ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Shutter",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Zoom",
+        "Virtual Color",
+        "Color Temperature",
+        "Virtual Tungsten Lamp",
+        "Foreground Virtual Color",
+        "Foreground Dimmer",
+        "Background Virtual Color",
+        "Background Dimmer",
+        "Patterns",
+        "Static Patterns or Pattern Speed",
+        "Pixel Dimmer",
+        "Pixel Red (2)",
+        "Pixel Green (2)",
+        "Pixel Blue (2)",
+        "Pixel Color",
+        "Pixel Macro",
+        "Pixel Macro Speed",
+        "Pixel Total Number",
+        "Pixel Serial Number",
+        "Special Function"
+      ]
+    },
+    {
+      "name": "25-channel",
+      "shortName": "25ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Shutter",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Zoom",
+        "Virtual Color",
+        "Color Temperature",
+        "Virtual Tungsten Lamp",
+        "Pixel Dimmer",
+        "Pixel Red (2)",
+        "Pixel Green (2)",
+        "Pixel Blue (2)",
+        "Pixel Color",
+        "Pixel Macro",
+        "Pixel Macro Speed",
+        "Pixel Total Number",
+        "Pixel Serial Number",
+        "Special Function"
+      ]
+    }
+  ]
+}

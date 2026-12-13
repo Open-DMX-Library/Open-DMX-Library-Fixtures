@@ -1,0 +1,552 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "DEXI Moving Bee Eye 3x40W RGBW",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 140,
+    "bulb": {
+      "type": "led",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        35,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 540,
+      "tiltMax": 190
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 253,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            4
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            5,
+            250
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "Zoom": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom"
+      }
+    },
+    "Effect Lens Linear": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            100
+          ],
+          "type": "Effect",
+          "effectName": "Effect Lens Linear"
+        },
+        {
+          "dmxRange": [
+            101,
+            133
+          ],
+          "type": "Effect",
+          "effectName": "Effect Lens Shake"
+        },
+        {
+          "dmxRange": [
+            134,
+            194
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            195,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        }
+      ]
+    },
+    "Pan/Tilt Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Color Function": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            11,
+            20
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            21,
+            30
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            31,
+            40
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            41,
+            50
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            51,
+            60
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+White",
+          "colors": [
+            "#ff0000",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            61,
+            70
+          ],
+          "type": "ColorPreset",
+          "comment": "Green+White",
+          "colors": [
+            "#00ff00",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            71,
+            80
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue+White",
+          "colors": [
+            "#0000ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            81,
+            90
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Green",
+          "colors": [
+            "#ff0000",
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            91,
+            100
+          ],
+          "type": "ColorPreset",
+          "comment": "Green+Blue",
+          "colors": [
+            "#00ff00",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            101,
+            110
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Blue",
+          "colors": [
+            "#ff0000",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            111,
+            120
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Green+White",
+          "colors": [
+            "#ff0000",
+            "#00ff00",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            121,
+            130
+          ],
+          "type": "ColorPreset",
+          "comment": "Green+Blue+White",
+          "colors": [
+            "#00ff00",
+            "#0000ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            131,
+            140
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Blue+White",
+          "colors": [
+            "#ff0000",
+            "#0000ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            141,
+            150
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Green+Blue+White",
+          "colors": [
+            "#ff0000",
+            "#00ff00",
+            "#0000ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            151,
+            200
+          ],
+          "type": "Effect",
+          "effectName": "Color Step Program"
+        },
+        {
+          "dmxRange": [
+            201,
+            247
+          ],
+          "type": "Effect",
+          "effectName": "Color Fade Program"
+        },
+        {
+          "dmxRange": [
+            248,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Gobo Sound Control",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Zoom Auto Run": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            10,
+            39
+          ],
+          "type": "Effect",
+          "effectName": "Zoom Auto Run 01"
+        },
+        {
+          "dmxRange": [
+            40,
+            69
+          ],
+          "type": "Effect",
+          "effectName": "Zoom Auto Run 02"
+        },
+        {
+          "dmxRange": [
+            70,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Zoom Auto Run 03"
+        },
+        {
+          "dmxRange": [
+            100,
+            129
+          ],
+          "type": "Effect",
+          "effectName": "Zoom Auto Run 04"
+        },
+        {
+          "dmxRange": [
+            130,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Zoom Auto Run 05"
+        },
+        {
+          "dmxRange": [
+            160,
+            189
+          ],
+          "type": "Effect",
+          "effectName": "Zoom Auto Run 06"
+        },
+        {
+          "dmxRange": [
+            190,
+            219
+          ],
+          "type": "Effect",
+          "effectName": "Zoom Auto Run 07"
+        },
+        {
+          "dmxRange": [
+            220,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Zoom Auto Run 08"
+        }
+      ]
+    },
+    "Pan/Tilt Auto Run": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Function": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            50
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            51,
+            100
+          ],
+          "type": "Effect",
+          "effectName": "Fast Speed"
+        },
+        {
+          "dmxRange": [
+            101,
+            150
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            151,
+            200
+          ],
+          "type": "Effect",
+          "effectName": "Fade Speed"
+        },
+        {
+          "dmxRange": [
+            201,
+            250
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "10-channel",
+      "shortName": "10ch",
+      "channels": [
+        "Pan",
+        "Tilt",
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Zoom",
+        "Effect Lens Linear"
+      ]
+    },
+    {
+      "name": "17-channel",
+      "shortName": "17ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Zoom",
+        "Effect Lens Linear",
+        "Color Function",
+        "Zoom Auto Run",
+        "Pan/Tilt Auto Run",
+        "Function"
+      ]
+    }
+  ]
+}

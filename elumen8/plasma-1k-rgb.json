@@ -1,0 +1,309 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Plasma 1K RGB",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "eLumen8"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      500,
+      240,
+      240
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Flash": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "ShutterClose"
+        },
+        {
+          "dmxRange": [
+            6,
+            250
+          ],
+          "type": "Effect",
+          "effectName": "Flash Rate"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Blinder Effect"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            6,
+            255
+          ],
+          "type": "Intensity"
+        }
+      ]
+    },
+    "Flash Duration": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Flash Duration"
+      }
+    },
+    "Shutter": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            6,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Flash"
+        }
+      ]
+    },
+    "Special Effects": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            6,
+            50
+          ],
+          "type": "Effect",
+          "effectName": "Ramp Up"
+        },
+        {
+          "dmxRange": [
+            51,
+            100
+          ],
+          "type": "Effect",
+          "effectName": "Ramp Down"
+        },
+        {
+          "dmxRange": [
+            101,
+            150
+          ],
+          "type": "Effect",
+          "effectName": "Ramp Up-Down"
+        },
+        {
+          "dmxRange": [
+            151,
+            200
+          ],
+          "type": "Effect",
+          "effectName": "Lightning"
+        },
+        {
+          "dmxRange": [
+            201,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Random"
+        }
+      ]
+    },
+    "Red Flash Intensity": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            6,
+            255
+          ],
+          "type": "Intensity"
+        }
+      ]
+    },
+    "Green Flash Intensity": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            6,
+            255
+          ],
+          "type": "Intensity"
+        }
+      ]
+    },
+    "Blue Flash Intensity": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            6,
+            255
+          ],
+          "type": "Intensity"
+        }
+      ]
+    },
+    "RGB Flash Intensity": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            6,
+            255
+          ],
+          "type": "Intensity"
+        }
+      ]
+    },
+    "Flash Rate": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            6,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "1-channel",
+      "shortName": "1ch",
+      "channels": [
+        "Flash"
+      ]
+    },
+    {
+      "name": "2-channel",
+      "shortName": "2ch",
+      "channels": [
+        "Flash",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "3-channel",
+      "shortName": "3ch",
+      "channels": [
+        "Dimmer",
+        "Flash Duration",
+        "Shutter"
+      ]
+    },
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Dimmer",
+        "Flash Duration",
+        "Shutter",
+        "Special Effects"
+      ]
+    },
+    {
+      "name": "7-channel",
+      "shortName": "7ch",
+      "channels": [
+        "Red Flash Intensity",
+        "Green Flash Intensity",
+        "Blue Flash Intensity",
+        "RGB Flash Intensity",
+        "Flash Duration",
+        "Flash Rate",
+        "Special Effects"
+      ]
+    }
+  ]
+}

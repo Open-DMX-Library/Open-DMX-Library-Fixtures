@@ -1,0 +1,266 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "COB-100 RGB",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "Ghost"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      350,
+      370,
+      180
+    ],
+    "power": 100,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        60,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Color Mix": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Mix Slow to Fast"
+        }
+      ]
+    },
+    "Auto/Musical": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            60
+          ],
+          "type": "Effect",
+          "effectName": "Color Fade"
+        },
+        {
+          "dmxRange": [
+            61,
+            120
+          ],
+          "type": "Effect",
+          "effectName": "Color Jump"
+        },
+        {
+          "dmxRange": [
+            121,
+            180
+          ],
+          "type": "Effect",
+          "effectName": "Color Fade/Jump"
+        },
+        {
+          "dmxRange": [
+            181,
+            240
+          ],
+          "type": "Effect",
+          "effectName": "Strobe In Musical Mode"
+        },
+        {
+          "dmxRange": [
+            241,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Change in Musical Mode"
+        }
+      ]
+    },
+    "Auto/Musical Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Macro Function": {
+      "defaultValue": 10,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            20
+          ],
+          "type": "Effect",
+          "effectName": "Standard Dimmer"
+        },
+        {
+          "dmxRange": [
+            21,
+            40
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Curve 1"
+        },
+        {
+          "dmxRange": [
+            41,
+            60
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Curve 2"
+        },
+        {
+          "dmxRange": [
+            61,
+            80
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Curve 3"
+        },
+        {
+          "dmxRange": [
+            81,
+            100
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Curve 4"
+        },
+        {
+          "dmxRange": [
+            101,
+            149
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            150,
+            155
+          ],
+          "type": "Effect",
+          "effectName": "High-Temp Mode Off"
+        },
+        {
+          "dmxRange": [
+            156,
+            199
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            200,
+            205
+          ],
+          "type": "Effect",
+          "effectName": "High-Temp Mode On"
+        },
+        {
+          "dmxRange": [
+            206,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "9-channel",
+      "shortName": "9ch",
+      "channels": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe",
+        "Color Mix",
+        "Auto/Musical",
+        "Auto/Musical Speed",
+        "Macro Function"
+      ]
+    },
+    {
+      "name": "5-channel",
+      "shortName": "5ch",
+      "channels": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe"
+      ]
+    }
+  ]
+}

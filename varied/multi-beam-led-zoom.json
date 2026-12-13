@@ -1,0 +1,220 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Multi Beam LED Zoom",
+  "categories": [
+    "Color Changer"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      190,
+      280,
+      190
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Cool White": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "ColorPreset",
+        "comment": "Cool White",
+        "colors": [
+          "#e9ffee"
+        ]
+      }
+    },
+    "Warm White": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "ColorPreset",
+        "comment": "Warm White",
+        "colors": [
+          "#fff5d9"
+        ]
+      }
+    },
+    "Color Tempature": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            11,
+            50
+          ],
+          "type": "Effect",
+          "effectName": "No Function "
+        },
+        {
+          "dmxRange": [
+            51,
+            90
+          ],
+          "type": "Effect",
+          "effectName": "3200K"
+        },
+        {
+          "dmxRange": [
+            91,
+            130
+          ],
+          "type": "Effect",
+          "effectName": "4300K"
+        },
+        {
+          "dmxRange": [
+            131,
+            170
+          ],
+          "type": "Effect",
+          "effectName": "5600K"
+        },
+        {
+          "dmxRange": [
+            171,
+            210
+          ],
+          "type": "Effect",
+          "effectName": "6500K"
+        },
+        {
+          "dmxRange": [
+            211,
+            250
+          ],
+          "type": "Effect",
+          "effectName": "7200K"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Shutter": {
+      "defaultValue": 15,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "LED off"
+        },
+        {
+          "dmxRange": [
+            32,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "LED on"
+        },
+        {
+          "dmxRange": [
+            64,
+            95
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            96,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "LED on "
+        },
+        {
+          "dmxRange": [
+            128,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Pulse"
+        },
+        {
+          "dmxRange": [
+            160,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "LED on"
+        },
+        {
+          "dmxRange": [
+            192,
+            223
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "Effect",
+          "effectName": " LED on"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Zoom": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom linear"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "Cool White",
+        "Warm White",
+        "Color Tempature",
+        "Shutter",
+        "Dimmer",
+        "Zoom"
+      ]
+    }
+  ]
+}

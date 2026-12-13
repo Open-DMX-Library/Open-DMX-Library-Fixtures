@@ -1,0 +1,272 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "DROPLET_NORMAL_HSI",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Xilver"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        30,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 260
+    }
+  },
+  "availableChannels": {
+    "Reset": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            249
+          ],
+          "type": "Effect",
+          "effectName": "Reserved"
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        }
+      ]
+    },
+    "X": {
+      "fineChannelAliases": [
+        "X fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Y": {
+      "fineChannelAliases": [
+        "Y fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Speed": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "PanTilt Speed"
+      }
+    },
+    "Shutter": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            4
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            5,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Strobe Duration": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Color": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#de005a"
+          ]
+        },
+        {
+          "dmxRange": [
+            1,
+            42
+          ],
+          "type": "Effect",
+          "effectName": "Undef range 1"
+        },
+        {
+          "dmxRange": [
+            43,
+            43
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow",
+          "colors": [
+            "#e7de00"
+          ]
+        },
+        {
+          "dmxRange": [
+            44,
+            84
+          ],
+          "type": "Effect",
+          "effectName": "Undef range 2"
+        },
+        {
+          "dmxRange": [
+            85,
+            85
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#1fef1f"
+          ]
+        },
+        {
+          "dmxRange": [
+            86,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Undef range 3"
+        },
+        {
+          "dmxRange": [
+            128,
+            128
+          ],
+          "type": "ColorPreset",
+          "comment": "Cyan",
+          "colors": [
+            "#00efef"
+          ]
+        },
+        {
+          "dmxRange": [
+            129,
+            170
+          ],
+          "type": "Effect",
+          "effectName": "Undef range 4"
+        },
+        {
+          "dmxRange": [
+            171,
+            171
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0010bd"
+          ]
+        },
+        {
+          "dmxRange": [
+            172,
+            212
+          ],
+          "type": "Effect",
+          "effectName": "Undef range 5"
+        },
+        {
+          "dmxRange": [
+            213,
+            213
+          ],
+          "type": "ColorPreset",
+          "comment": "Magenta",
+          "colors": [
+            "#8f1f4f"
+          ]
+        },
+        {
+          "dmxRange": [
+            214,
+            254
+          ],
+          "type": "Effect",
+          "effectName": "Undef range 6"
+        },
+        {
+          "dmxRange": [
+            255,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "Red-1",
+          "colors": [
+            "#de005a"
+          ]
+        }
+      ]
+    },
+    "Saturation": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Saturation"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "11-channel",
+      "shortName": "11ch",
+      "channels": [
+        "Reset",
+        "X",
+        "X fine",
+        "Y",
+        "Y fine",
+        "Speed",
+        "Shutter",
+        "Strobe Duration",
+        "Color",
+        "Saturation",
+        "Dimmer"
+      ]
+    }
+  ]
+}

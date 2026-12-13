@@ -1,0 +1,920 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Binary Beam 5R",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Ross Systems"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      440,
+      580,
+      330
+    ],
+    "weight": 16500,
+    "power": 350,
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 450,
+      "tiltMax": 270
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Reset": {
+      "defaultValue": 124,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            249
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            250,
+            253
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        },
+        {
+          "dmxRange": [
+            254,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "NoFunction2"
+        }
+      ]
+    },
+    "Dimmer Spot": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Shutter": {
+      "defaultValue": 15,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            31
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            32,
+            95
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            96,
+            127
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            128,
+            158
+          ],
+          "type": "Effect",
+          "effectName": "ShutterStrobFlash"
+        },
+        {
+          "dmxRange": [
+            159,
+            191
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            192,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "ShutterStrobFlash2"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Color": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "ColorPreset",
+          "comment": "Color7",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            16,
+            31
+          ],
+          "type": "ColorPreset",
+          "comment": "Color",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            32,
+            47
+          ],
+          "type": "ColorPreset",
+          "comment": "Color2",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            48,
+            63
+          ],
+          "type": "ColorPreset",
+          "comment": "Color3",
+          "colors": [
+            "#ffff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            64,
+            79
+          ],
+          "type": "ColorPreset",
+          "comment": "Color4",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            80,
+            95
+          ],
+          "type": "ColorPreset",
+          "comment": "Color5",
+          "colors": [
+            "#ff00ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            96,
+            111
+          ],
+          "type": "ColorPreset",
+          "comment": "Color6",
+          "colors": [
+            "#ff7f00"
+          ]
+        },
+        {
+          "dmxRange": [
+            112,
+            127
+          ],
+          "type": "ColorPreset",
+          "comment": "Color8",
+          "colors": [
+            "#007fff"
+          ]
+        },
+        {
+          "dmxRange": [
+            128,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "ColorRotRight"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "ColorRotLeft"
+        }
+      ]
+    },
+    "Gobo": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "Effect",
+          "effectName": "Open"
+        },
+        {
+          "dmxRange": [
+            16,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "R-RadioActive"
+        },
+        {
+          "dmxRange": [
+            32,
+            47
+          ],
+          "type": "Effect",
+          "effectName": "R-Cone"
+        },
+        {
+          "dmxRange": [
+            48,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "R-Turbine1"
+        },
+        {
+          "dmxRange": [
+            64,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "R-Fan7"
+        },
+        {
+          "dmxRange": [
+            80,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Holes"
+        },
+        {
+          "dmxRange": [
+            96,
+            111
+          ],
+          "type": "Effect",
+          "effectName": "FanHat"
+        },
+        {
+          "dmxRange": [
+            112,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Wave"
+        },
+        {
+          "dmxRange": [
+            128,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "GoboWheelRotRight"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "GoboWheelRotLeft"
+        }
+      ]
+    },
+    "Gobo rotation": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off"
+        },
+        {
+          "dmxRange": [
+            16,
+            136
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            137,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        }
+      ]
+    },
+    "Iris": {
+      "defaultValue": 191,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Iris linear"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Iris pulse"
+        }
+      ]
+    },
+    "Focus": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Focus linear"
+      }
+    },
+    "Prism": {
+      "defaultValue": 31,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "No Prism"
+        },
+        {
+          "dmxRange": [
+            64,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "R-Prism 8F"
+        }
+      ]
+    },
+    "Prism rotation": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off"
+        },
+        {
+          "dmxRange": [
+            16,
+            136
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            137,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        }
+      ]
+    },
+    "Shutter Spot": {
+      "defaultValue": 15,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            31
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            32,
+            95
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            96,
+            127
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            128,
+            158
+          ],
+          "type": "Effect",
+          "effectName": "ShutterStrobFlash"
+        },
+        {
+          "dmxRange": [
+            159,
+            191
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            192,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "ShutterStrobFlash2"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Gobo (2)": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "Effect",
+          "effectName": "Open"
+        },
+        {
+          "dmxRange": [
+            16,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "R-RadioActive"
+        },
+        {
+          "dmxRange": [
+            32,
+            47
+          ],
+          "type": "Effect",
+          "effectName": "R-Cone"
+        },
+        {
+          "dmxRange": [
+            48,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "R-Turbine1"
+        },
+        {
+          "dmxRange": [
+            64,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "R-Fan7"
+        },
+        {
+          "dmxRange": [
+            80,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "R-Holes"
+        },
+        {
+          "dmxRange": [
+            96,
+            111
+          ],
+          "type": "Effect",
+          "effectName": "R-FanHat"
+        },
+        {
+          "dmxRange": [
+            112,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "R-Wave"
+        },
+        {
+          "dmxRange": [
+            128,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "GoboWheelRotRight"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "GoboWheelRotLeft"
+        }
+      ]
+    },
+    "Red Wash": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red Wash"
+      }
+    },
+    "Green Wash": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green Wash"
+      }
+    },
+    "Blue Wash": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue Wash"
+      }
+    },
+    "Macro Wash": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            19
+          ],
+          "type": "Effect",
+          "effectName": "macro01"
+        },
+        {
+          "dmxRange": [
+            20,
+            39
+          ],
+          "type": "Effect",
+          "effectName": "macro02"
+        },
+        {
+          "dmxRange": [
+            40,
+            59
+          ],
+          "type": "Effect",
+          "effectName": "macro03"
+        },
+        {
+          "dmxRange": [
+            60,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "macro04"
+        },
+        {
+          "dmxRange": [
+            80,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "macro05"
+        },
+        {
+          "dmxRange": [
+            100,
+            119
+          ],
+          "type": "Effect",
+          "effectName": "macro06"
+        },
+        {
+          "dmxRange": [
+            120,
+            139
+          ],
+          "type": "Effect",
+          "effectName": "macro07"
+        },
+        {
+          "dmxRange": [
+            140,
+            169
+          ],
+          "type": "Effect",
+          "effectName": "macro08"
+        },
+        {
+          "dmxRange": [
+            170,
+            199
+          ],
+          "type": "Effect",
+          "effectName": "macro09"
+        },
+        {
+          "dmxRange": [
+            200,
+            229
+          ],
+          "type": "Effect",
+          "effectName": "macro10"
+        },
+        {
+          "dmxRange": [
+            230,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "macro11"
+        }
+      ]
+    },
+    "Shutter Wash": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            8,
+            67
+          ],
+          "type": "Effect",
+          "effectName": "Flash"
+        },
+        {
+          "dmxRange": [
+            68,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Red1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red1"
+      }
+    },
+    "Green1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green1"
+      }
+    },
+    "Blue1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue1"
+      }
+    },
+    "Red2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red2"
+      }
+    },
+    "Green2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green2"
+      }
+    },
+    "Blue2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue2"
+      }
+    },
+    "Red3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red3"
+      }
+    },
+    "Green3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green3"
+      }
+    },
+    "Blue3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue3"
+      }
+    },
+    "Red4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red4"
+      }
+    },
+    "Green4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green4"
+      }
+    },
+    "Blue4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue4"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "15-channel",
+      "shortName": "15ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Speed",
+        "Reset",
+        "Dimmer Spot",
+        "Shutter",
+        "Color",
+        "Gobo",
+        "Gobo rotation",
+        "Iris",
+        "Focus",
+        "Prism",
+        "Prism rotation"
+      ]
+    },
+    {
+      "name": "20-channel",
+      "shortName": "20ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Speed",
+        "Reset",
+        "Dimmer Spot",
+        "Shutter Spot",
+        "Color",
+        "Gobo (2)",
+        "Gobo rotation",
+        "Iris",
+        "Focus",
+        "Prism",
+        "Prism rotation",
+        "Red Wash",
+        "Green Wash",
+        "Blue Wash",
+        "Macro Wash",
+        "Shutter Wash"
+      ]
+    },
+    {
+      "name": "29-channel",
+      "shortName": "29ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Speed",
+        "Reset",
+        "Dimmer Spot",
+        "Shutter Spot",
+        "Color",
+        "Gobo (2)",
+        "Gobo rotation",
+        "Iris",
+        "Focus",
+        "Prism",
+        "Prism rotation",
+        "Macro Wash",
+        "Shutter Wash",
+        "Red1",
+        "Green1",
+        "Blue1",
+        "Red2",
+        "Green2",
+        "Blue2",
+        "Red3",
+        "Green3",
+        "Blue3",
+        "Red4",
+        "Green4",
+        "Blue4"
+      ]
+    }
+  ]
+}

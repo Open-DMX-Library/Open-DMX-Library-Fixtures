@@ -1,0 +1,585 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "DS-3000RGB",
+  "categories": [
+    "Color Changer"
+  ],
+  "meta": {
+    "authors": [
+      "Laserworld"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      10,
+      10,
+      10
+    ],
+    "power": 45,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Mode Select": {
+      "defaultValue": 223,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Laser Off"
+        },
+        {
+          "dmxRange": [
+            64,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Music Mode"
+        },
+        {
+          "dmxRange": [
+            128,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode (Volumetric Effects)"
+        },
+        {
+          "dmxRange": [
+            160,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode Graphics"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "DMX Mode"
+        }
+      ]
+    },
+    "Pattern Selection": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            87
+          ],
+          "type": "Effect",
+          "effectName": "Graphic Patterns"
+        },
+        {
+          "dmxRange": [
+            88,
+            254
+          ],
+          "type": "Effect",
+          "effectName": "Volumetric Effects"
+        },
+        {
+          "dmxRange": [
+            255,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Laser Off"
+        }
+      ]
+    },
+    "Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "X Axis Movement": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "No Movement"
+        },
+        {
+          "dmxRange": [
+            1,
+            167
+          ],
+          "type": "Effect",
+          "effectName": "Manual Positioning"
+        },
+        {
+          "dmxRange": [
+            168,
+            188
+          ],
+          "type": "Effect",
+          "effectName": "Movement Left to Right (Speed Increasing)"
+        },
+        {
+          "dmxRange": [
+            189,
+            209
+          ],
+          "type": "Effect",
+          "effectName": "Movement Right to Left"
+        },
+        {
+          "dmxRange": [
+            210,
+            254
+          ],
+          "type": "Effect",
+          "effectName": "Movement Left to Right"
+        },
+        {
+          "dmxRange": [
+            255,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "No Movement"
+        }
+      ]
+    },
+    "Y Axis Movement": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "No Movement"
+        },
+        {
+          "dmxRange": [
+            1,
+            167
+          ],
+          "type": "Effect",
+          "effectName": "Manual Positioning"
+        },
+        {
+          "dmxRange": [
+            168,
+            188
+          ],
+          "type": "Effect",
+          "effectName": "Movement Top to Bottom (Speed Increasing)"
+        },
+        {
+          "dmxRange": [
+            189,
+            209
+          ],
+          "type": "Effect",
+          "effectName": "Movement Bottom to Top"
+        },
+        {
+          "dmxRange": [
+            210,
+            254
+          ],
+          "type": "Effect",
+          "effectName": "Movement Top to Bottom"
+        },
+        {
+          "dmxRange": [
+            255,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "No Movement"
+        }
+      ]
+    },
+    "Zoom": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "No Zoom"
+        },
+        {
+          "dmxRange": [
+            11,
+            104
+          ],
+          "type": "Effect",
+          "effectName": "Manual Zoom (Speed Increasing)"
+        },
+        {
+          "dmxRange": [
+            105,
+            154
+          ],
+          "type": "Effect",
+          "effectName": "Zoom Increase (Speed Increasing)"
+        },
+        {
+          "dmxRange": [
+            155,
+            204
+          ],
+          "type": "Effect",
+          "effectName": "Zoom Reduction (Speed Increasing)"
+        },
+        {
+          "dmxRange": [
+            205,
+            254
+          ],
+          "type": "Effect",
+          "effectName": "Large to Small (Speed Increasing)"
+        },
+        {
+          "dmxRange": [
+            255,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Opposite Zoom Against X/Y Axis"
+        }
+      ]
+    },
+    "X Axis Rotation": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "No Rotation"
+        },
+        {
+          "dmxRange": [
+            1,
+            150
+          ],
+          "type": "Effect",
+          "effectName": "Manual Positioning"
+        },
+        {
+          "dmxRange": [
+            151,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Rotation (Speed Increasing)"
+        }
+      ]
+    },
+    "Y Axis Rotation": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "No Rotation"
+        },
+        {
+          "dmxRange": [
+            1,
+            150
+          ],
+          "type": "Effect",
+          "effectName": "Manual Positioning"
+        },
+        {
+          "dmxRange": [
+            151,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Rotation (Speed Increasing)"
+        }
+      ]
+    },
+    "Z Axis Rotation": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "No Rotation"
+        },
+        {
+          "dmxRange": [
+            1,
+            180
+          ],
+          "type": "Effect",
+          "effectName": "Manual Positioning"
+        },
+        {
+          "dmxRange": [
+            181,
+            217
+          ],
+          "type": "Effect",
+          "effectName": "Rotation CW (Speed Increasing)"
+        },
+        {
+          "dmxRange": [
+            218,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Rotation CCW (Speed Increasing)"
+        }
+      ]
+    },
+    "Blanking": {
+      "defaultValue": 35,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            70
+          ],
+          "type": "Effect",
+          "effectName": "No Blanking"
+        },
+        {
+          "dmxRange": [
+            71,
+            140
+          ],
+          "type": "Effect",
+          "effectName": "Representation In Points (Speed Decreasing)"
+        },
+        {
+          "dmxRange": [
+            141,
+            209
+          ],
+          "type": "Effect",
+          "effectName": "Representation In Lines"
+        },
+        {
+          "dmxRange": [
+            210,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Point Selection"
+        }
+      ]
+    },
+    "Sinus Movement": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "No Movement"
+        },
+        {
+          "dmxRange": [
+            1,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Manual Positioning"
+        },
+        {
+          "dmxRange": [
+            128,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Left to Right Movement (Speed Decreasing)"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Right to Left Movement (Speed Decreasing)"
+        }
+      ]
+    },
+    "Color": {
+      "defaultValue": 9,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            18
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            19,
+            39
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            40,
+            59
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            60,
+            79
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            80,
+            99
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow",
+          "colors": [
+            "#ffff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            100,
+            119
+          ],
+          "type": "ColorPreset",
+          "comment": "Violet",
+          "colors": [
+            "#ff00ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            120,
+            138
+          ],
+          "type": "ColorPreset",
+          "comment": "Turqoise",
+          "colors": [
+            "#00ffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            139,
+            164
+          ],
+          "type": "Effect",
+          "effectName": "Multi Color Effect (Speed Decreasing)"
+        },
+        {
+          "dmxRange": [
+            165,
+            248
+          ],
+          "type": "Effect",
+          "effectName": "Changing Multi Color"
+        },
+        {
+          "dmxRange": [
+            249,
+            254
+          ],
+          "type": "Effect",
+          "effectName": "Changing Multi Color 2"
+        },
+        {
+          "dmxRange": [
+            255,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Multi Color Representation 2 (No Red)"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "12-channel",
+      "shortName": "12ch",
+      "channels": [
+        "Mode Select",
+        "Pattern Selection",
+        "Strobe",
+        "X Axis Movement",
+        "Y Axis Movement",
+        "Zoom",
+        "X Axis Rotation",
+        "Y Axis Rotation",
+        "Z Axis Rotation",
+        "Blanking",
+        "Sinus Movement",
+        "Color"
+      ]
+    }
+  ]
+}

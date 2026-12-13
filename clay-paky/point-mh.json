@@ -1,0 +1,180 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "POINT MH",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Clay Paky"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      240,
+      250,
+      250
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 208
+    }
+  },
+  "availableChannels": {
+    "Color": {
+      "defaultValue": 8,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            17
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            18,
+            35
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#de005a"
+          ]
+        },
+        {
+          "dmxRange": [
+            36,
+            53
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow",
+          "colors": [
+            "#e7de00"
+          ]
+        },
+        {
+          "dmxRange": [
+            54,
+            71
+          ],
+          "type": "ColorPreset",
+          "comment": "Purple",
+          "colors": [
+            "#cf009f"
+          ]
+        },
+        {
+          "dmxRange": [
+            72,
+            89
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00af4f"
+          ]
+        },
+        {
+          "dmxRange": [
+            90,
+            107
+          ],
+          "type": "ColorPreset",
+          "comment": "Red 2",
+          "colors": [
+            "#de005a"
+          ]
+        },
+        {
+          "dmxRange": [
+            108,
+            125
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue 1",
+          "colors": [
+            "#0000bd"
+          ]
+        },
+        {
+          "dmxRange": [
+            126,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "RLoop"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "X": {
+      "fineChannelAliases": [
+        "X fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Y": {
+      "fineChannelAliases": [
+        "Y fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Color",
+        "Dimmer",
+        "X",
+        "Y"
+      ]
+    },
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "Color",
+        "Dimmer",
+        "X",
+        "X fine",
+        "Y",
+        "Y fine"
+      ]
+    }
+  ]
+}

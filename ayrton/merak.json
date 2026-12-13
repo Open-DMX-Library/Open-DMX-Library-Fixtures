@@ -1,0 +1,877 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Merak",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Ayrton"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 400,
+    "bulb": {
+      "type": "led",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        60,
+        70
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 540,
+      "tiltMax": 263
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Pan/Tilt Speed": {
+      "defaultValue": 112,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            225
+          ],
+          "type": "PanTiltSpeed",
+          "speedStart": "fast",
+          "speedEnd": "slow"
+        },
+        {
+          "dmxRange": [
+            226,
+            235
+          ],
+          "type": "PanTiltSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            236,
+            255
+          ],
+          "type": "PanTiltSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Red": {
+      "fineChannelAliases": [
+        "Red fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "fineChannelAliases": [
+        "Green fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "fineChannelAliases": [
+        "Blue fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "White": {
+      "fineChannelAliases": [
+        "White fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "Shutter, Strobe": {
+      "defaultValue": 239,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            31
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            32,
+            63
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            64,
+            95
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            96,
+            127
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            128,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Pulse-Effect"
+        },
+        {
+          "dmxRange": [
+            160,
+            191
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            192,
+            223
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Dimmer": {
+      "fineChannelAliases": [
+        "Dimmer fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "CTO": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "8000K - 2700K"
+        }
+      ]
+    },
+    "Color Macro": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            8,
+            39
+          ],
+          "type": "ColorPreset",
+          "comment": "Red to Yellow",
+          "colors": [
+            "#ff0000",
+            "#ffff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            40,
+            71
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow to Green",
+          "colors": [
+            "#ffff00",
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            72,
+            103
+          ],
+          "type": "ColorPreset",
+          "comment": "Green to Cyan",
+          "colors": [
+            "#00ff00",
+            "#00ffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            104,
+            135
+          ],
+          "type": "ColorPreset",
+          "comment": "Cyan to Blue",
+          "colors": [
+            "#00ffff",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            136,
+            167
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue to Magenta",
+          "colors": [
+            "#0000ff",
+            "#ff00ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            168,
+            199
+          ],
+          "type": "ColorPreset",
+          "comment": "Magenta to Red",
+          "colors": [
+            "#ff00ff",
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            200,
+            231
+          ],
+          "type": "ColorPreset",
+          "comment": "Red to White",
+          "colors": [
+            "#ff0000",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            232,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Chaser Colormix 3"
+        }
+      ]
+    },
+    "Color Presets": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            4
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            5,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "White 2700K"
+        },
+        {
+          "dmxRange": [
+            10,
+            14
+          ],
+          "type": "Effect",
+          "effectName": "White 3200K"
+        },
+        {
+          "dmxRange": [
+            15,
+            19
+          ],
+          "type": "Effect",
+          "effectName": "White 4200K"
+        },
+        {
+          "dmxRange": [
+            20,
+            24
+          ],
+          "type": "Effect",
+          "effectName": "White 5600K"
+        },
+        {
+          "dmxRange": [
+            25,
+            29
+          ],
+          "type": "Effect",
+          "effectName": "White 6500K"
+        },
+        {
+          "dmxRange": [
+            30,
+            34
+          ],
+          "type": "Effect",
+          "effectName": "White 8000K"
+        },
+        {
+          "dmxRange": [
+            35,
+            39
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow",
+          "colors": [
+            "#ffff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            40,
+            44
+          ],
+          "type": "ColorPreset",
+          "comment": "Magenta",
+          "colors": [
+            "#ff00ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            45,
+            49
+          ],
+          "type": "ColorPreset",
+          "comment": "Cyan",
+          "colors": [
+            "#00ffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            50,
+            54
+          ],
+          "type": "ColorPreset",
+          "comment": "Salmon",
+          "colors": [
+            "#ff7363"
+          ]
+        },
+        {
+          "dmxRange": [
+            55,
+            59
+          ],
+          "type": "ColorPreset",
+          "comment": "Turquoise",
+          "colors": [
+            "#00ff7f"
+          ]
+        },
+        {
+          "dmxRange": [
+            60,
+            64
+          ],
+          "type": "ColorPreset",
+          "comment": "Light Green",
+          "colors": [
+            "#7fff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            65,
+            69
+          ],
+          "type": "ColorPreset",
+          "comment": "Steel Blue",
+          "colors": [
+            "#52d6ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            70,
+            74
+          ],
+          "type": "ColorPreset",
+          "comment": "Orange",
+          "colors": [
+            "#ff3f00"
+          ]
+        },
+        {
+          "dmxRange": [
+            75,
+            79
+          ],
+          "type": "ColorPreset",
+          "comment": "Straw",
+          "colors": [
+            "#f7efce"
+          ]
+        },
+        {
+          "dmxRange": [
+            80,
+            84
+          ],
+          "type": "ColorPreset",
+          "comment": "Pale Lavender",
+          "colors": [
+            "#c6a5e7"
+          ]
+        },
+        {
+          "dmxRange": [
+            85,
+            89
+          ],
+          "type": "ColorPreset",
+          "comment": "Pink",
+          "colors": [
+            "#ff0080"
+          ]
+        },
+        {
+          "dmxRange": [
+            90,
+            94
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            95,
+            99
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            100,
+            104
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            105,
+            109
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            110,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Color Presets Dimmer": {
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Zoom": {
+      "fineChannelAliases": [
+        "Zoom fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom"
+      }
+    },
+    "Beamshaper": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Open"
+        },
+        {
+          "dmxRange": [
+            64,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Beamshaper"
+        }
+      ]
+    },
+    "Beamshaper Rotation": {
+      "fineChannelAliases": [
+        "Beamshaper Rotation fine"
+      ],
+      "defaultValue": "25%",
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Index"
+        },
+        {
+          "dmxRange": [
+            128,
+            189
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            190,
+            193
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off"
+        },
+        {
+          "dmxRange": [
+            194,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        }
+      ]
+    },
+    "Beamshaper Focus": {
+      "fineChannelAliases": [
+        "Beamshaper Focus fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Effect",
+        "effectName": "Focus"
+      }
+    },
+    "Reset, Internal Programs": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "Normal"
+        },
+        {
+          "dmxRange": [
+            80,
+            83
+          ],
+          "type": "Maintenance",
+          "comment": "All Motor Reset"
+        },
+        {
+          "dmxRange": [
+            84,
+            86
+          ],
+          "type": "Maintenance",
+          "comment": "Scan Motor Reset"
+        },
+        {
+          "dmxRange": [
+            87,
+            89
+          ],
+          "type": "Maintenance",
+          "comment": "Others Motor Reset"
+        },
+        {
+          "dmxRange": [
+            90,
+            91
+          ],
+          "type": "Effect",
+          "effectName": "Red Shift 01 On"
+        },
+        {
+          "dmxRange": [
+            92,
+            93
+          ],
+          "type": "Effect",
+          "effectName": "Red Shift 02 On"
+        },
+        {
+          "dmxRange": [
+            94,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Red Shift 03 On"
+        },
+        {
+          "dmxRange": [
+            96,
+            97
+          ],
+          "type": "Effect",
+          "effectName": "Red Shift 04 On"
+        },
+        {
+          "dmxRange": [
+            98,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Red Shift Off"
+        },
+        {
+          "dmxRange": [
+            100,
+            119
+          ],
+          "type": "Effect",
+          "effectName": "Macro 01"
+        },
+        {
+          "dmxRange": [
+            120,
+            139
+          ],
+          "type": "Effect",
+          "effectName": "Macro 02"
+        },
+        {
+          "dmxRange": [
+            140,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Macro 03"
+        },
+        {
+          "dmxRange": [
+            160,
+            179
+          ],
+          "type": "Effect",
+          "effectName": "Macro 04"
+        },
+        {
+          "dmxRange": [
+            180,
+            199
+          ],
+          "type": "Effect",
+          "effectName": "Macro 05"
+        },
+        {
+          "dmxRange": [
+            200,
+            219
+          ],
+          "type": "Effect",
+          "effectName": "Macro 06"
+        },
+        {
+          "dmxRange": [
+            220,
+            239
+          ],
+          "type": "Effect",
+          "effectName": "Macro 07"
+        },
+        {
+          "dmxRange": [
+            240,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "21-channel",
+      "shortName": "21ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shutter, Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "CTO",
+        "Color Macro",
+        "Color Presets",
+        "Color Presets Dimmer",
+        "Zoom",
+        "Beamshaper",
+        "Beamshaper Rotation",
+        "Beamshaper Focus",
+        "Reset, Internal Programs"
+      ]
+    },
+    {
+      "name": "18-channel",
+      "shortName": "18ch",
+      "channels": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shutter, Strobe",
+        "Dimmer",
+        "CTO",
+        "Color Macro",
+        "Color Presets",
+        "Color Presets Dimmer",
+        "Zoom",
+        "Beamshaper",
+        "Beamshaper Rotation",
+        "Beamshaper Focus",
+        "Reset, Internal Programs"
+      ]
+    },
+    {
+      "name": "28-channel",
+      "shortName": "28ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Shutter, Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "CTO",
+        "Color Macro",
+        "Color Presets",
+        "Color Presets Dimmer",
+        "Zoom",
+        "Zoom fine",
+        "Beamshaper",
+        "Beamshaper Rotation",
+        "Beamshaper Rotation fine",
+        "Beamshaper Focus",
+        "Beamshaper Focus fine",
+        "Reset, Internal Programs"
+      ]
+    }
+  ]
+}

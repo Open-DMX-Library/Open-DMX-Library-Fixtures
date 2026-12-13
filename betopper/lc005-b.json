@@ -1,0 +1,178 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LC005-B",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "Betopper"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 200,
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "1. Warm White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Warm White"
+      }
+    },
+    "2. Warm White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Warm White"
+      }
+    },
+    "1. Cold White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Cold White"
+      }
+    },
+    "2. Cold White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Cold White"
+      }
+    },
+    "Master Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Master Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Function Select": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            30
+          ],
+          "type": "Effect",
+          "effectName": "Color Temperature"
+        },
+        {
+          "dmxRange": [
+            31,
+            62
+          ],
+          "type": "Effect",
+          "effectName": "Color Selection"
+        },
+        {
+          "dmxRange": [
+            63,
+            124
+          ],
+          "type": "Effect",
+          "effectName": "Jump Effect"
+        },
+        {
+          "dmxRange": [
+            125,
+            186
+          ],
+          "type": "Effect",
+          "effectName": "Fade Effect"
+        },
+        {
+          "dmxRange": [
+            187,
+            249
+          ],
+          "type": "Effect",
+          "effectName": "Pulse Effect"
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Activation",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Function Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "1. Warm White",
+        "2. Warm White",
+        "1. Cold White",
+        "2. Cold White"
+      ]
+    },
+    {
+      "name": "8-channel",
+      "shortName": "8ch",
+      "channels": [
+        "Master Dimmer",
+        "1. Warm White",
+        "2. Warm White",
+        "1. Cold White",
+        "2. Cold White",
+        "Master Strobe",
+        "Function Select",
+        "Function Speed"
+      ]
+    }
+  ]
+}

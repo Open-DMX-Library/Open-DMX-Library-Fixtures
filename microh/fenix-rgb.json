@@ -1,0 +1,166 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "FENIX-RGB",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Microh"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 40,
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360
+    }
+  },
+  "availableChannels": {
+    "Motor": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Master Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Macro": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            36
+          ],
+          "type": "Effect",
+          "effectName": "CH 1/2/3/4/5/6 On"
+        },
+        {
+          "dmxRange": [
+            37,
+            73
+          ],
+          "type": "Effect",
+          "effectName": "Increase/Decrease Brightness"
+        },
+        {
+          "dmxRange": [
+            74,
+            110
+          ],
+          "type": "Effect",
+          "effectName": "Color Chase"
+        },
+        {
+          "dmxRange": [
+            111,
+            147
+          ],
+          "type": "Effect",
+          "effectName": "Random Color Fade"
+        },
+        {
+          "dmxRange": [
+            148,
+            184
+          ],
+          "type": "Effect",
+          "effectName": "Random Color Chase"
+        },
+        {
+          "dmxRange": [
+            185,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Strobe"
+        }
+      ]
+    },
+    "Macro Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "8-channel",
+      "shortName": "8ch",
+      "channels": [
+        "Motor",
+        "Red",
+        "Green",
+        "Blue",
+        "Master Dimmer",
+        "Strobe",
+        "Macro",
+        "Macro Speed"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "YR 200C 15R 18 CH",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Yellow River"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      290,
+      430,
+      290
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Shutter": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            1
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            2,
+            30
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            31,
+            240
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            241,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Frost": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Frost linear"
+      }
+    },
+    "Color": {
+      "fineChannelAliases": [
+        "Color fine"
+      ],
+      "capability": {
+        "type": "ColorPreset",
+        "comment": "Color",
+        "colors": [
+          "#ffffff"
+        ]
+      }
+    },
+    "Gobo": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Open"
+      }
+    },
+    "Gobo shake": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Gobo Shake"
+      }
+    },
+    "Prism": {
+      "defaultValue": 63,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "No Prism"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Prism 3F"
+        }
+      ]
+    },
+    "Prism rotation": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Clockwise Rotation"
+      }
+    },
+    "Effect Speed": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Effect Speed"
+      }
+    },
+    "Focus": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Focus linear"
+      }
+    },
+    "Lamp": {
+      "defaultValue": 63,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Lamp Off"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Lamp On"
+        }
+      ]
+    },
+    "Reset": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            234
+          ],
+          "type": "Effect",
+          "effectName": "Undef"
+        },
+        {
+          "dmxRange": [
+            235,
+            239
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        },
+        {
+          "dmxRange": [
+            240,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Undef2"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "18-channel",
+      "shortName": "18ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Speed",
+        "Dimmer",
+        "Shutter",
+        "Frost",
+        "Color",
+        "Color fine",
+        "Gobo",
+        "Gobo shake",
+        "Prism",
+        "Prism rotation",
+        "Effect Speed",
+        "Focus",
+        "Lamp",
+        "Reset"
+      ]
+    }
+  ]
+}

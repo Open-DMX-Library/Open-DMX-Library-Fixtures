@@ -1,0 +1,836 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Saturn",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Equinox"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 90,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        3,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 630,
+      "tiltMax": 210
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "P/T Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "Dimmer - White LED": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Shutter - White LED": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            16,
+            96
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            97,
+            175
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            176,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Color Wheel": {
+      "defaultValue": 15,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            30
+          ],
+          "type": "ColorPreset",
+          "comment": "Open",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            31,
+            55
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0008"
+          ]
+        },
+        {
+          "dmxRange": [
+            56,
+            80
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#40ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            81,
+            105
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0008ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            106,
+            130
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow",
+          "colors": [
+            "#ffff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            131,
+            155
+          ],
+          "type": "ColorPreset",
+          "comment": "Orange",
+          "colors": [
+            "#ff9d00"
+          ]
+        },
+        {
+          "dmxRange": [
+            156,
+            180
+          ],
+          "type": "ColorPreset",
+          "comment": "Magenta",
+          "colors": [
+            "#fb00ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            181,
+            205
+          ],
+          "type": "ColorPreset",
+          "comment": "Light Green",
+          "colors": [
+            "#90ee90"
+          ]
+        },
+        {
+          "dmxRange": [
+            206,
+            230
+          ],
+          "type": "ColorPreset",
+          "comment": "Purple",
+          "colors": [
+            "#800080"
+          ]
+        },
+        {
+          "dmxRange": [
+            231,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "Cyan",
+          "colors": [
+            "#00ffff"
+          ]
+        }
+      ]
+    },
+    "Gobo Wheel": {
+      "defaultValue": 10,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            21
+          ],
+          "type": "Effect",
+          "effectName": "Open"
+        },
+        {
+          "dmxRange": [
+            22,
+            34
+          ],
+          "type": "Effect",
+          "effectName": "Gobo01"
+        },
+        {
+          "dmxRange": [
+            35,
+            47
+          ],
+          "type": "Effect",
+          "effectName": "Gobo02"
+        },
+        {
+          "dmxRange": [
+            48,
+            60
+          ],
+          "type": "Effect",
+          "effectName": "Gobo03"
+        },
+        {
+          "dmxRange": [
+            61,
+            73
+          ],
+          "type": "Effect",
+          "effectName": "Gobo04"
+        },
+        {
+          "dmxRange": [
+            74,
+            86
+          ],
+          "type": "Effect",
+          "effectName": "Gobo05"
+        },
+        {
+          "dmxRange": [
+            87,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Gobo06"
+        },
+        {
+          "dmxRange": [
+            100,
+            112
+          ],
+          "type": "Effect",
+          "effectName": "Gobo07"
+        },
+        {
+          "dmxRange": [
+            113,
+            125
+          ],
+          "type": "Effect",
+          "effectName": "Gobo08"
+        },
+        {
+          "dmxRange": [
+            126,
+            138
+          ],
+          "type": "Effect",
+          "effectName": "Gobo09"
+        },
+        {
+          "dmxRange": [
+            139,
+            151
+          ],
+          "type": "Effect",
+          "effectName": "Gobo01 - Shake"
+        },
+        {
+          "dmxRange": [
+            152,
+            164
+          ],
+          "type": "Effect",
+          "effectName": "Gobo02 - Shake"
+        },
+        {
+          "dmxRange": [
+            165,
+            177
+          ],
+          "type": "Effect",
+          "effectName": "Gobo03 - Shake"
+        },
+        {
+          "dmxRange": [
+            178,
+            190
+          ],
+          "type": "Effect",
+          "effectName": "Gobo04 - Shake"
+        },
+        {
+          "dmxRange": [
+            191,
+            203
+          ],
+          "type": "Effect",
+          "effectName": "Gobo05 - Shake"
+        },
+        {
+          "dmxRange": [
+            204,
+            216
+          ],
+          "type": "Effect",
+          "effectName": "Gobo06 - Shake"
+        },
+        {
+          "dmxRange": [
+            217,
+            229
+          ],
+          "type": "Effect",
+          "effectName": "Gobo07 - Shake"
+        },
+        {
+          "dmxRange": [
+            230,
+            242
+          ],
+          "type": "Effect",
+          "effectName": "Gobo08 - Shake"
+        },
+        {
+          "dmxRange": [
+            243,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Gobo09 - Shake"
+        }
+      ]
+    },
+    "Shutter - SMD Ring": {
+      "defaultValue": 14,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            29
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            30,
+            225
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            226,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Dimmer - SMD Ring": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Auto Program - SMD Ring": {
+      "defaultValue": 17,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            35
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            36,
+            40
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff000c"
+          ]
+        },
+        {
+          "dmxRange": [
+            41,
+            45
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#33ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            46,
+            50
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0011ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            51,
+            55
+          ],
+          "type": "ColorPreset",
+          "comment": "RG",
+          "colors": [
+            "#ff0004",
+            "#37ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            56,
+            60
+          ],
+          "type": "ColorPreset",
+          "comment": "RB",
+          "colors": [
+            "#ff0004",
+            "#0c00ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            61,
+            65
+          ],
+          "type": "ColorPreset",
+          "comment": "GB",
+          "colors": [
+            "#2eff00",
+            "#0c00ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            66,
+            70
+          ],
+          "type": "ColorPreset",
+          "comment": "RGB",
+          "colors": [
+            "#ff0400",
+            "#33ff00",
+            "#000cff"
+          ]
+        },
+        {
+          "dmxRange": [
+            71,
+            80
+          ],
+          "type": "Effect",
+          "effectName": "RGB Change"
+        },
+        {
+          "dmxRange": [
+            81,
+            85
+          ],
+          "type": "Effect",
+          "effectName": "Red - Chase"
+        },
+        {
+          "dmxRange": [
+            86,
+            90
+          ],
+          "type": "Effect",
+          "effectName": "Green - Chase"
+        },
+        {
+          "dmxRange": [
+            91,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Blue - Chase"
+        },
+        {
+          "dmxRange": [
+            96,
+            100
+          ],
+          "type": "Effect",
+          "effectName": "RG - Chase"
+        },
+        {
+          "dmxRange": [
+            101,
+            105
+          ],
+          "type": "Effect",
+          "effectName": "RB - Chase"
+        },
+        {
+          "dmxRange": [
+            106,
+            110
+          ],
+          "type": "Effect",
+          "effectName": "GB - Chase"
+        },
+        {
+          "dmxRange": [
+            111,
+            115
+          ],
+          "type": "Effect",
+          "effectName": "RGB - Chase"
+        },
+        {
+          "dmxRange": [
+            116,
+            120
+          ],
+          "type": "Effect",
+          "effectName": "Red - Zoom Out"
+        },
+        {
+          "dmxRange": [
+            121,
+            125
+          ],
+          "type": "Effect",
+          "effectName": "Green - Zoom Out"
+        },
+        {
+          "dmxRange": [
+            126,
+            130
+          ],
+          "type": "Effect",
+          "effectName": "Blue - Zoom Out"
+        },
+        {
+          "dmxRange": [
+            131,
+            135
+          ],
+          "type": "Effect",
+          "effectName": "RGB - Zoom Out"
+        },
+        {
+          "dmxRange": [
+            136,
+            140
+          ],
+          "type": "Effect",
+          "effectName": "Red - Zoom In"
+        },
+        {
+          "dmxRange": [
+            141,
+            145
+          ],
+          "type": "Effect",
+          "effectName": "Green - Zoom In"
+        },
+        {
+          "dmxRange": [
+            146,
+            150
+          ],
+          "type": "Effect",
+          "effectName": "Blue - Zoom In"
+        },
+        {
+          "dmxRange": [
+            151,
+            155
+          ],
+          "type": "Effect",
+          "effectName": "RGB - Zoom In"
+        },
+        {
+          "dmxRange": [
+            156,
+            160
+          ],
+          "type": "Effect",
+          "effectName": "Color Effect Switching"
+        },
+        {
+          "dmxRange": [
+            161,
+            165
+          ],
+          "type": "Effect",
+          "effectName": "Effect Switch"
+        },
+        {
+          "dmxRange": [
+            166,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Chase"
+        }
+      ]
+    },
+    "Speed - SMD Ring": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "EffectSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Reset": {
+      "defaultValue": 24,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            49
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            50,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Auto 1"
+        },
+        {
+          "dmxRange": [
+            100,
+            149
+          ],
+          "type": "Effect",
+          "effectName": "Auto 2"
+        },
+        {
+          "dmxRange": [
+            150,
+            199
+          ],
+          "type": "Effect",
+          "effectName": "Auto 3"
+        },
+        {
+          "dmxRange": [
+            200,
+            249
+          ],
+          "type": "Effect",
+          "effectName": "Sound Activated",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        }
+      ]
+    },
+    "Red - SMD Ring 1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red - SMD Ring 1"
+      }
+    },
+    "Green - SMD Ring 1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green - SMD Ring 1"
+      }
+    },
+    "Blue - SMD Ring 1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue - SMD Ring 1"
+      }
+    },
+    "Red - SMD Ring 2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red - SMD Ring 2"
+      }
+    },
+    "Green - SMD Ring 2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green - SMD Ring 2"
+      }
+    },
+    "Blue - SMD Ring 2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue - SMD Ring 2"
+      }
+    },
+    "Red - SMD Ring 3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red - SMD Ring 3"
+      }
+    },
+    "Green - SMD Ring 3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green - SMD Ring 3"
+      }
+    },
+    "Blue - SMD Ring 3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue - SMD Ring 3"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "12-channel",
+      "shortName": "12ch",
+      "channels": [
+        "Pan",
+        "Tilt",
+        "P/T Speed",
+        "Dimmer - White LED",
+        "Shutter - White LED",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Shutter - SMD Ring",
+        "Dimmer - SMD Ring",
+        "Auto Program - SMD Ring",
+        "Speed - SMD Ring",
+        "Reset"
+      ]
+    },
+    {
+      "name": "23-channel",
+      "shortName": "23ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "P/T Speed",
+        "Dimmer - White LED",
+        "Shutter - White LED",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Red - SMD Ring 1",
+        "Green - SMD Ring 1",
+        "Blue - SMD Ring 1",
+        "Red - SMD Ring 2",
+        "Green - SMD Ring 2",
+        "Blue - SMD Ring 2",
+        "Red - SMD Ring 3",
+        "Green - SMD Ring 3",
+        "Blue - SMD Ring 3",
+        "Shutter - SMD Ring",
+        "Dimmer - SMD Ring",
+        "Auto Program - SMD Ring",
+        "Speed - SMD Ring",
+        "Reset"
+      ]
+    }
+  ]
+}

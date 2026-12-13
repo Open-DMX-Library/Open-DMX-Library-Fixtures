@@ -1,0 +1,1173 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LH_A015 15R SPOT",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Alex Light"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      290,
+      430,
+      290
+    ],
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "XY Speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 232,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "Full Off"
+        },
+        {
+          "dmxRange": [
+            10,
+            49
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            50,
+            89
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            90,
+            129
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            130,
+            169
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            170,
+            209
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            210,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Full On"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Reset_Lamp": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            10,
+            19
+          ],
+          "type": "Effect",
+          "effectName": "Shutter Off XY Move"
+        },
+        {
+          "dmxRange": [
+            20,
+            29
+          ],
+          "type": "Effect",
+          "effectName": "Shutter Off Color"
+        },
+        {
+          "dmxRange": [
+            30,
+            39
+          ],
+          "type": "Effect",
+          "effectName": "Shutter Off Gobo"
+        },
+        {
+          "dmxRange": [
+            40,
+            49
+          ],
+          "type": "Effect",
+          "effectName": "Shutter Off Iris"
+        },
+        {
+          "dmxRange": [
+            50,
+            59
+          ],
+          "type": "Effect",
+          "effectName": "Shutter Off XY-Color"
+        },
+        {
+          "dmxRange": [
+            60,
+            69
+          ],
+          "type": "Effect",
+          "effectName": "Shutter Off XY-Gobo"
+        },
+        {
+          "dmxRange": [
+            70,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "Shutter Off XY-Iris"
+        },
+        {
+          "dmxRange": [
+            80,
+            89
+          ],
+          "type": "Effect",
+          "effectName": "Shutter Off Color-Gobo"
+        },
+        {
+          "dmxRange": [
+            90,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Shutter Off XY-Color-Gobo"
+        },
+        {
+          "dmxRange": [
+            100,
+            109
+          ],
+          "type": "Effect",
+          "effectName": "Lamp Off 3Sec"
+        },
+        {
+          "dmxRange": [
+            110,
+            199
+          ],
+          "type": "Effect",
+          "effectName": "No Function2"
+        },
+        {
+          "dmxRange": [
+            200,
+            209
+          ],
+          "type": "Effect",
+          "effectName": "Lamp On 3Sec"
+        },
+        {
+          "dmxRange": [
+            210,
+            239
+          ],
+          "type": "Effect",
+          "effectName": "No Function3"
+        },
+        {
+          "dmxRange": [
+            240,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Reset 3Sec"
+        }
+      ]
+    },
+    "Frost": {
+      "defaultValue": 152,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            49
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            50,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Frost"
+        }
+      ]
+    },
+    "Color": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "ColorPreset",
+          "comment": "Open",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            10,
+            19
+          ],
+          "type": "Effect",
+          "effectName": "Color01"
+        },
+        {
+          "dmxRange": [
+            20,
+            29
+          ],
+          "type": "Effect",
+          "effectName": "Color02"
+        },
+        {
+          "dmxRange": [
+            30,
+            39
+          ],
+          "type": "Effect",
+          "effectName": "Color03"
+        },
+        {
+          "dmxRange": [
+            40,
+            49
+          ],
+          "type": "Effect",
+          "effectName": "Color04"
+        },
+        {
+          "dmxRange": [
+            50,
+            59
+          ],
+          "type": "Effect",
+          "effectName": "Color05"
+        },
+        {
+          "dmxRange": [
+            60,
+            69
+          ],
+          "type": "Effect",
+          "effectName": "Color06"
+        },
+        {
+          "dmxRange": [
+            70,
+            199
+          ],
+          "type": "Effect",
+          "effectName": "Line Color Mix"
+        },
+        {
+          "dmxRange": [
+            200,
+            229
+          ],
+          "type": "Effect",
+          "effectName": "CCW Rotation"
+        },
+        {
+          "dmxRange": [
+            230,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "CW Rotation"
+        }
+      ]
+    },
+    "CMY Function": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "CMY Toning Single"
+        },
+        {
+          "dmxRange": [
+            10,
+            209
+          ],
+          "type": "Effect",
+          "effectName": "CMY Toning Together"
+        },
+        {
+          "dmxRange": [
+            210,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "CMY - Random CMY"
+        }
+      ]
+    },
+    "Cyan": {
+      "fineChannelAliases": [
+        "Cyan fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Cyan"
+      }
+    },
+    "Magenta": {
+      "fineChannelAliases": [
+        "Magenta fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Magenta"
+      }
+    },
+    "Yellow": {
+      "fineChannelAliases": [
+        "Yellow fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Yellow"
+      }
+    },
+    "Gobo": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "Open"
+        },
+        {
+          "dmxRange": [
+            10,
+            19
+          ],
+          "type": "Effect",
+          "effectName": "R-Gobo01"
+        },
+        {
+          "dmxRange": [
+            20,
+            29
+          ],
+          "type": "Effect",
+          "effectName": "R-Gobo02"
+        },
+        {
+          "dmxRange": [
+            30,
+            39
+          ],
+          "type": "Effect",
+          "effectName": "R-Gobo03"
+        },
+        {
+          "dmxRange": [
+            40,
+            49
+          ],
+          "type": "Effect",
+          "effectName": "R-Gobo04"
+        },
+        {
+          "dmxRange": [
+            50,
+            59
+          ],
+          "type": "Effect",
+          "effectName": "R-Gobo05"
+        },
+        {
+          "dmxRange": [
+            60,
+            69
+          ],
+          "type": "Effect",
+          "effectName": "R-Gobo06"
+        },
+        {
+          "dmxRange": [
+            70,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "R-Gobo07"
+        },
+        {
+          "dmxRange": [
+            80,
+            199
+          ],
+          "type": "Effect",
+          "effectName": "CCW Rotation"
+        },
+        {
+          "dmxRange": [
+            200,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "CW Rotation"
+        }
+      ]
+    },
+    "Gobo rotation": {
+      "defaultValue": 84,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            169
+          ],
+          "type": "Effect",
+          "effectName": "Gobo Index"
+        },
+        {
+          "dmxRange": [
+            170,
+            199
+          ],
+          "type": "Effect",
+          "effectName": "Gobo CCW-CW Swing S-F"
+        },
+        {
+          "dmxRange": [
+            200,
+            229
+          ],
+          "type": "Effect",
+          "effectName": "CW Rotation F-S"
+        },
+        {
+          "dmxRange": [
+            230,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "CCW Rotation S-F"
+        }
+      ]
+    },
+    "Gobo shake": {
+      "defaultValue": 99,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            199
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            200,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Gobo Shake"
+        }
+      ]
+    },
+    "Gobo2": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "Open"
+        },
+        {
+          "dmxRange": [
+            10,
+            19
+          ],
+          "type": "Effect",
+          "effectName": "Gobo01"
+        },
+        {
+          "dmxRange": [
+            20,
+            29
+          ],
+          "type": "Effect",
+          "effectName": "Gobo02"
+        },
+        {
+          "dmxRange": [
+            30,
+            39
+          ],
+          "type": "Effect",
+          "effectName": "Gobo03"
+        },
+        {
+          "dmxRange": [
+            40,
+            49
+          ],
+          "type": "Effect",
+          "effectName": "Gobo04"
+        },
+        {
+          "dmxRange": [
+            50,
+            59
+          ],
+          "type": "Effect",
+          "effectName": "Gobo05"
+        },
+        {
+          "dmxRange": [
+            60,
+            69
+          ],
+          "type": "Effect",
+          "effectName": "Gobo06"
+        },
+        {
+          "dmxRange": [
+            70,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "Gobo07"
+        },
+        {
+          "dmxRange": [
+            80,
+            89
+          ],
+          "type": "Effect",
+          "effectName": "Gobo08"
+        },
+        {
+          "dmxRange": [
+            90,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Gobo09"
+        },
+        {
+          "dmxRange": [
+            100,
+            109
+          ],
+          "type": "Effect",
+          "effectName": "Gobo10"
+        },
+        {
+          "dmxRange": [
+            110,
+            119
+          ],
+          "type": "Effect",
+          "effectName": "Gobo11"
+        },
+        {
+          "dmxRange": [
+            120,
+            129
+          ],
+          "type": "Effect",
+          "effectName": "Gobo12"
+        },
+        {
+          "dmxRange": [
+            130,
+            139
+          ],
+          "type": "Effect",
+          "effectName": "Gobo13"
+        },
+        {
+          "dmxRange": [
+            140,
+            149
+          ],
+          "type": "Effect",
+          "effectName": "Gobo14"
+        },
+        {
+          "dmxRange": [
+            150,
+            199
+          ],
+          "type": "Effect",
+          "effectName": "CCW Rotation"
+        },
+        {
+          "dmxRange": [
+            200,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "CW Rotation"
+        }
+      ]
+    },
+    "Gobo shake2": {
+      "defaultValue": 99,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            199
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            200,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Gobo Shake"
+        }
+      ]
+    },
+    "Prism": {
+      "defaultValue": 24,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            49
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            50,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Prism"
+        }
+      ]
+    },
+    "Prism rotation": {
+      "defaultValue": 84,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            169
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Index"
+        },
+        {
+          "dmxRange": [
+            170,
+            199
+          ],
+          "type": "Effect",
+          "effectName": "Prism Shake"
+        },
+        {
+          "dmxRange": [
+            200,
+            229
+          ],
+          "type": "Effect",
+          "effectName": "CCW Rotation F-S"
+        },
+        {
+          "dmxRange": [
+            230,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "CW Rotation F-S"
+        }
+      ]
+    },
+    "Prism indexation": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Rotation Index"
+      }
+    },
+    "Iris": {
+      "fineChannelAliases": [
+        "Iris fine"
+      ],
+      "capability": {
+        "type": "Effect",
+        "effectName": "Iris linear"
+      }
+    },
+    "Iris Effect": {
+      "defaultValue": 59,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            119
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            120,
+            199
+          ],
+          "type": "Effect",
+          "effectName": "Pulse Close F-S"
+        },
+        {
+          "dmxRange": [
+            200,
+            239
+          ],
+          "type": "Effect",
+          "effectName": "Pulse Open S-F"
+        },
+        {
+          "dmxRange": [
+            240,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "No Function2"
+        }
+      ]
+    },
+    "Focus": {
+      "fineChannelAliases": [
+        "Focus fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Effect",
+        "effectName": "Focus linear"
+      }
+    },
+    "Zoom": {
+      "fineChannelAliases": [
+        "Zoom fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom linear"
+      }
+    },
+    "Rotating Gobo": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "Open"
+        },
+        {
+          "dmxRange": [
+            10,
+            19
+          ],
+          "type": "Effect",
+          "effectName": "R-Gobo01"
+        },
+        {
+          "dmxRange": [
+            20,
+            29
+          ],
+          "type": "Effect",
+          "effectName": "R-Gobo02"
+        },
+        {
+          "dmxRange": [
+            30,
+            39
+          ],
+          "type": "Effect",
+          "effectName": "R-Gobo03"
+        },
+        {
+          "dmxRange": [
+            40,
+            49
+          ],
+          "type": "Effect",
+          "effectName": "R-Gobo04"
+        },
+        {
+          "dmxRange": [
+            50,
+            59
+          ],
+          "type": "Effect",
+          "effectName": "R-Gobo05"
+        },
+        {
+          "dmxRange": [
+            60,
+            69
+          ],
+          "type": "Effect",
+          "effectName": "R-Gobo06"
+        },
+        {
+          "dmxRange": [
+            70,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "R-Gobo07"
+        },
+        {
+          "dmxRange": [
+            80,
+            199
+          ],
+          "type": "Effect",
+          "effectName": "CCW Rotation"
+        },
+        {
+          "dmxRange": [
+            200,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "CW Rotation"
+        }
+      ]
+    },
+    "Fixed Gobo": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "Open"
+        },
+        {
+          "dmxRange": [
+            10,
+            19
+          ],
+          "type": "Effect",
+          "effectName": "Gobo01"
+        },
+        {
+          "dmxRange": [
+            20,
+            29
+          ],
+          "type": "Effect",
+          "effectName": "Gobo02"
+        },
+        {
+          "dmxRange": [
+            30,
+            39
+          ],
+          "type": "Effect",
+          "effectName": "Gobo03"
+        },
+        {
+          "dmxRange": [
+            40,
+            49
+          ],
+          "type": "Effect",
+          "effectName": "Gobo04"
+        },
+        {
+          "dmxRange": [
+            50,
+            59
+          ],
+          "type": "Effect",
+          "effectName": "Gobo05"
+        },
+        {
+          "dmxRange": [
+            60,
+            69
+          ],
+          "type": "Effect",
+          "effectName": "Gobo06"
+        },
+        {
+          "dmxRange": [
+            70,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "Gobo07"
+        },
+        {
+          "dmxRange": [
+            80,
+            89
+          ],
+          "type": "Effect",
+          "effectName": "Gobo08"
+        },
+        {
+          "dmxRange": [
+            90,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Gobo09"
+        },
+        {
+          "dmxRange": [
+            100,
+            109
+          ],
+          "type": "Effect",
+          "effectName": "Gobo10"
+        },
+        {
+          "dmxRange": [
+            110,
+            119
+          ],
+          "type": "Effect",
+          "effectName": "Gobo11"
+        },
+        {
+          "dmxRange": [
+            120,
+            129
+          ],
+          "type": "Effect",
+          "effectName": "Gobo12"
+        },
+        {
+          "dmxRange": [
+            130,
+            139
+          ],
+          "type": "Effect",
+          "effectName": "Gobo13"
+        },
+        {
+          "dmxRange": [
+            140,
+            149
+          ],
+          "type": "Effect",
+          "effectName": "Gobo14"
+        },
+        {
+          "dmxRange": [
+            150,
+            199
+          ],
+          "type": "Effect",
+          "effectName": "CCW Rotation"
+        },
+        {
+          "dmxRange": [
+            200,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "CW Rotation"
+        }
+      ]
+    },
+    "Fixed Gobo shake": {
+      "defaultValue": 99,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            199
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            200,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Gobo Shake"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "32-channel",
+      "shortName": "32ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "XY Speed",
+        "Strobe",
+        "Dimmer",
+        "Reset_Lamp",
+        "Frost",
+        "Color",
+        "CMY Function",
+        "Cyan",
+        "Cyan fine",
+        "Magenta",
+        "Magenta fine",
+        "Yellow",
+        "Yellow fine",
+        "Gobo",
+        "Gobo rotation",
+        "Gobo shake",
+        "Gobo2",
+        "Gobo shake2",
+        "Prism",
+        "Prism rotation",
+        "Prism indexation",
+        "Iris",
+        "Iris fine",
+        "Iris Effect",
+        "Focus",
+        "Focus fine",
+        "Zoom",
+        "Zoom fine"
+      ]
+    },
+    {
+      "name": "24-channel",
+      "shortName": "24ch",
+      "channels": [
+        "Pan",
+        "Tilt",
+        "XY Speed",
+        "Strobe",
+        "Dimmer",
+        "Reset_Lamp",
+        "Frost",
+        "Color",
+        "CMY Function",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Rotating Gobo",
+        "Gobo rotation",
+        "Gobo shake",
+        "Fixed Gobo",
+        "Fixed Gobo shake",
+        "Prism",
+        "Prism rotation",
+        "Prism indexation",
+        "Iris",
+        "Iris Effect",
+        "Focus",
+        "Zoom"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Pacific Fader4",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "Morpheus"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      220,
+      340,
+      220
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "capability": {
+        "type": "Intensity",
+        "brightnessStart": "100%",
+        "brightnessEnd": "0%"
+      }
+    },
+    "Cyan": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Cyan"
+      }
+    },
+    "Magenta": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Magenta"
+      }
+    },
+    "Yellow": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Yellow"
+      }
+    },
+    "Free": {
+      "defaultValue": 40,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            80
+          ],
+          "type": "Effect",
+          "effectName": "Idle"
+        },
+        {
+          "dmxRange": [
+            81,
+            96
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        },
+        {
+          "dmxRange": [
+            97,
+            112
+          ],
+          "type": "Effect",
+          "effectName": "Toggle LED On"
+        },
+        {
+          "dmxRange": [
+            113,
+            128
+          ],
+          "type": "Effect",
+          "effectName": "Toggle LED Off"
+        },
+        {
+          "dmxRange": [
+            129,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Undef"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "5-channel",
+      "shortName": "5ch",
+      "channels": [
+        "Dimmer",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Free"
+      ]
+    }
+  ]
+}

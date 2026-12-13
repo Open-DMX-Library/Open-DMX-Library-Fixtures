@@ -1,0 +1,285 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "V-2004",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Fine Art"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      560,
+      660,
+      460
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        22,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 300
+    }
+  },
+  "availableChannels": {
+    "Cyan": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Cyan"
+      }
+    },
+    "Magenta": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Magenta"
+      }
+    },
+    "Yellow": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Yellow"
+      }
+    },
+    "Shutter": {
+      "defaultValue": 34,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            19
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            20,
+            49
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            50,
+            207
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            208,
+            217
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        },
+        {
+          "dmxRange": [
+            218,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Lighting"
+        }
+      ]
+    },
+    "X": {
+      "fineChannelAliases": [
+        "X fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Y": {
+      "fineChannelAliases": [
+        "Y fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Color": {
+      "defaultValue": 157,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            155
+          ],
+          "type": "ColorPreset",
+          "comment": "Adjust",
+          "colors": [
+            "#00ffec"
+          ]
+        },
+        {
+          "dmxRange": [
+            156,
+            159
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            160,
+            163
+          ],
+          "type": "ColorPreset",
+          "comment": "Red308",
+          "colors": [
+            "#9f0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            164,
+            167
+          ],
+          "type": "ColorPreset",
+          "comment": "Green205",
+          "colors": [
+            "#00af4f"
+          ]
+        },
+        {
+          "dmxRange": [
+            168,
+            171
+          ],
+          "type": "ColorPreset",
+          "comment": "Orange302",
+          "colors": [
+            "#bf5f00"
+          ]
+        },
+        {
+          "dmxRange": [
+            172,
+            175
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue105",
+          "colors": [
+            "#0010bd"
+          ]
+        },
+        {
+          "dmxRange": [
+            176,
+            179
+          ],
+          "type": "ColorPreset",
+          "comment": "Pink312",
+          "colors": [
+            "#ef6faf"
+          ]
+        },
+        {
+          "dmxRange": [
+            180,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "RLoop"
+        }
+      ]
+    },
+    "CTC": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "6000K� - 2900K�"
+      }
+    },
+    "Zoom": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Beam": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Beam"
+      }
+    },
+    "Lamp": {
+      "defaultValue": 63,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "LampOff2"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "LampOn2"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "14-channel",
+      "shortName": "14ch",
+      "channels": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Shutter",
+        "X",
+        "X fine",
+        "Y",
+        "Y fine",
+        "Color",
+        "CTC",
+        "Zoom",
+        "Dimmer",
+        "Beam",
+        "Lamp"
+      ]
+    }
+  ]
+}

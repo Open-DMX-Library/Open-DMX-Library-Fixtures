@@ -1,0 +1,783 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "YR-4007B",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Yellow River"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 540,
+      "tiltMax": 205
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Pan/Tilt Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "Zoom": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom"
+      }
+    },
+    "Revolve": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Index"
+        },
+        {
+          "dmxRange": [
+            128,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        }
+      ]
+    },
+    "Dimmer": {
+      "fineChannelAliases": [
+        "Dimmer fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            3
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            4,
+            200
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            201,
+            215
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            216,
+            234
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            235,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Red": {
+      "fineChannelAliases": [
+        "Red fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "fineChannelAliases": [
+        "Green fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "fineChannelAliases": [
+        "Blue fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "White": {
+      "fineChannelAliases": [
+        "White fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "Color Temperature": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Temperature"
+        }
+      ]
+    },
+    "Dye": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Built-In Color Gradient"
+        }
+      ]
+    },
+    "Static Effect": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Effect Selection"
+        }
+      ]
+    },
+    "Dynamic Effect": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Effect Selection"
+        }
+      ]
+    },
+    "Dynamic Effect Speed": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        }
+      ]
+    },
+    "Background Color Red": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Background Color Green": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Background Color Blue": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Background Color White": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Reset": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            199
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            200,
+            205
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        },
+        {
+          "dmxRange": [
+            206,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Color Macro": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Macro"
+        }
+      ]
+    },
+    "Strobe (2)": {
+      "defaultValue": 255,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            3
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            4,
+            103
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            104,
+            107
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            108,
+            207
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            208,
+            212
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            213,
+            225
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            226,
+            238
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            239,
+            251
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            252,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Function": {
+      "capability": {
+        "type": "NoFunction"
+      }
+    },
+    "Lens Rotation": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Index"
+        },
+        {
+          "dmxRange": [
+            128,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        }
+      ]
+    },
+    "Pattern Selection": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Pattern Selection"
+      }
+    },
+    "Pattern Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Pattern Fade": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Pattern Fade"
+      }
+    },
+    "Pattern Red": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Pattern Green": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Pattern Blue": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Pattern White": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Pattern Dimming": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Background Dimming": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Pattern Transition": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Pattern Transition"
+      }
+    },
+    "Pattern Angle Adjustment": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Pattern Angle Adjustment"
+      }
+    },
+    "Prospects Flash": {
+      "defaultValue": 252,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            3
+          ],
+          "type": "Effect",
+          "effectName": "Closed"
+        },
+        {
+          "dmxRange": [
+            4,
+            103
+          ],
+          "type": "Effect",
+          "effectName": "Synchronous Strobe"
+        },
+        {
+          "dmxRange": [
+            104,
+            107
+          ],
+          "type": "Effect",
+          "effectName": "Open"
+        },
+        {
+          "dmxRange": [
+            108,
+            207
+          ],
+          "type": "Effect",
+          "effectName": "Split Strobe"
+        },
+        {
+          "dmxRange": [
+            208,
+            212
+          ],
+          "type": "Effect",
+          "effectName": "Open"
+        },
+        {
+          "dmxRange": [
+            213,
+            225
+          ],
+          "type": "Effect",
+          "effectName": "Low Random Strobe"
+        },
+        {
+          "dmxRange": [
+            226,
+            238
+          ],
+          "type": "Effect",
+          "effectName": "Medium Random Strobe"
+        },
+        {
+          "dmxRange": [
+            239,
+            251
+          ],
+          "type": "Effect",
+          "effectName": "High Random Strobe"
+        },
+        {
+          "dmxRange": [
+            252,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Open"
+        }
+      ]
+    },
+    "Background Flash": {
+      "defaultValue": 252,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            3
+          ],
+          "type": "Effect",
+          "effectName": "Closed"
+        },
+        {
+          "dmxRange": [
+            4,
+            103
+          ],
+          "type": "Effect",
+          "effectName": "Synchronous Strobe"
+        },
+        {
+          "dmxRange": [
+            104,
+            107
+          ],
+          "type": "Effect",
+          "effectName": "Open"
+        },
+        {
+          "dmxRange": [
+            108,
+            207
+          ],
+          "type": "Effect",
+          "effectName": "Split Strobe"
+        },
+        {
+          "dmxRange": [
+            208,
+            212
+          ],
+          "type": "Effect",
+          "effectName": "Open"
+        },
+        {
+          "dmxRange": [
+            213,
+            225
+          ],
+          "type": "Effect",
+          "effectName": "Low Random Strobe"
+        },
+        {
+          "dmxRange": [
+            226,
+            238
+          ],
+          "type": "Effect",
+          "effectName": "Medium Random Strobe"
+        },
+        {
+          "dmxRange": [
+            239,
+            251
+          ],
+          "type": "Effect",
+          "effectName": "High Random Strobe"
+        },
+        {
+          "dmxRange": [
+            252,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Open"
+        }
+      ]
+    },
+    "Background Selection": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Background Selection"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "23-channel",
+      "shortName": "23ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Zoom",
+        "Revolve",
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Temperature",
+        "Dye",
+        "Static Effect",
+        "Dynamic Effect",
+        "Dynamic Effect Speed",
+        "Background Color Red",
+        "Background Color Green",
+        "Background Color Blue",
+        "Background Color White",
+        "Reset"
+      ]
+    },
+    {
+      "name": "35-channel",
+      "shortName": "35ch",
+      "channels": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Color Temperature",
+        "Color Macro",
+        "Strobe (2)",
+        "Dimmer",
+        "Dimmer fine",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Zoom",
+        "Lens Rotation",
+        "Pattern Selection",
+        "Pattern Speed",
+        "Pattern Fade",
+        "Pattern Red",
+        "Pattern Green",
+        "Pattern Blue",
+        "Pattern White",
+        "Pattern Dimming",
+        "Background Dimming",
+        "Pattern Transition",
+        "Pattern Angle Adjustment",
+        "Prospects Flash",
+        "Background Flash",
+        "Background Selection"
+      ]
+    }
+  ]
+}

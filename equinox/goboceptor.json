@@ -1,0 +1,288 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Goboceptor",
+  "categories": [
+    "Other"
+  ],
+  "meta": {
+    "authors": [
+      "Equinox"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      190,
+      250,
+      230
+    ],
+    "power": 60,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Show": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            10,
+            69
+          ],
+          "type": "Effect",
+          "effectName": "Show 1 (RGBA LEDs)"
+        },
+        {
+          "dmxRange": [
+            70,
+            129
+          ],
+          "type": "Effect",
+          "effectName": "Show 2 (White LEDs)"
+        },
+        {
+          "dmxRange": [
+            130,
+            189
+          ],
+          "type": "Effect",
+          "effectName": "Show 3 (UV LEDs)"
+        },
+        {
+          "dmxRange": [
+            190,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Show 4 (Shows 1-3 Random)"
+        }
+      ]
+    },
+    "Show Speed/Sound Active": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            247
+          ],
+          "type": "EffectSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            248,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Active",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Color Selection": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "RGBA LEDs Off"
+        },
+        {
+          "dmxRange": [
+            10,
+            198
+          ],
+          "type": "Effect",
+          "effectName": "Color Selection"
+        },
+        {
+          "dmxRange": [
+            199,
+            225
+          ],
+          "type": "Effect",
+          "effectName": "Color Change Single Color (Slow to Fast)"
+        },
+        {
+          "dmxRange": [
+            226,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Change (Slow to Fast)"
+        }
+      ]
+    },
+    "Strobe RGBA": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            10,
+            244
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            245,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Gobo Positioning": {
+      "defaultValue": 63,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Gobo Positioning"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Gobo Scanning (Slow to Fast)"
+        }
+      ]
+    },
+    "White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "Strobe White": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            244
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            245,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "UV": {
+      "capability": {
+        "type": "Generic",
+        "comment": "UV"
+      }
+    },
+    "Strobe UV": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            244
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            245,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "2-channel",
+      "shortName": "2ch",
+      "channels": [
+        "Show",
+        "Show Speed/Sound Active"
+      ]
+    },
+    {
+      "name": "8-channel",
+      "shortName": "8ch",
+      "channels": [
+        "Show",
+        "Color Selection",
+        "Strobe RGBA",
+        "Gobo Positioning",
+        "White",
+        "Strobe White",
+        "UV",
+        "Strobe UV"
+      ]
+    }
+  ]
+}

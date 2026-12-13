@@ -1,0 +1,280 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "phw-250-700 wash m2",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Futurelight"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        28,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 300
+    }
+  },
+  "availableChannels": {
+    "X": {
+      "fineChannelAliases": [
+        "X fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Y": {
+      "fineChannelAliases": [
+        "Y fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "speed": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Undef"
+      }
+    },
+    "Color": {
+      "defaultValue": 64,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            128
+          ],
+          "type": "Effect",
+          "effectName": "RLoop"
+        },
+        {
+          "dmxRange": [
+            129,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "RLoop2"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "LLoop"
+        }
+      ]
+    },
+    "Cyan": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Cyan"
+      }
+    },
+    "Magenta": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Magenta"
+      }
+    },
+    "Yellow": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Yellow"
+      }
+    },
+    "effect": {
+      "defaultValue": 35,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            70
+          ],
+          "type": "Effect",
+          "effectName": "fullbeam"
+        },
+        {
+          "dmxRange": [
+            71,
+            230
+          ],
+          "type": "Effect",
+          "effectName": "beam shaper rot"
+        },
+        {
+          "dmxRange": [
+            231,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "frost"
+        }
+      ]
+    },
+    "Zoom": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom"
+      }
+    },
+    "Shutter": {
+      "defaultValue": 63,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "Black"
+        },
+        {
+          "dmxRange": [
+            32,
+            63
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            64,
+            159
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            160,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Strob"
+        },
+        {
+          "dmxRange": [
+            192,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "StrobFlash"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "StrobFlash"
+        }
+      ]
+    },
+    "Dimmer": {
+      "capability": {
+        "type": "Intensity",
+        "brightnessStart": "100%",
+        "brightnessEnd": "0%"
+      }
+    },
+    "control": {
+      "defaultValue": 31,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Undef range 1"
+        },
+        {
+          "dmxRange": [
+            64,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "LampOn2"
+        },
+        {
+          "dmxRange": [
+            80,
+            95
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        },
+        {
+          "dmxRange": [
+            96,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "Undef range 2"
+        },
+        {
+          "dmxRange": [
+            224,
+            239
+          ],
+          "type": "Effect",
+          "effectName": "LampOff2"
+        },
+        {
+          "dmxRange": [
+            240,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Undef range 3"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "14-channel",
+      "shortName": "14ch",
+      "channels": [
+        "X",
+        "X fine",
+        "Y",
+        "Y fine",
+        "speed",
+        "Color",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "effect",
+        "Zoom",
+        "Shutter",
+        "Dimmer",
+        "control"
+      ]
+    }
+  ]
+}

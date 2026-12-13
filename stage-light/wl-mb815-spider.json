@@ -1,0 +1,213 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "WL-MB815 Spider",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Stage Light"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "tiltMax": 270
+    }
+  },
+  "availableChannels": {
+    "Tilt 1": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt 2": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Shutter": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            10,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Effect": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            8,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Effect"
+        }
+      ]
+    },
+    "Effect Speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "EffectSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Reset": {
+      "defaultValue": 99,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            199
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            200,
+            249
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Red 1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red 1"
+      }
+    },
+    "Green 1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green 1"
+      }
+    },
+    "Blue 1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue 1"
+      }
+    },
+    "White 1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White 1"
+      }
+    },
+    "White 2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White 2"
+      }
+    },
+    "Blue 2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue 2"
+      }
+    },
+    "Green 2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green 2"
+      }
+    },
+    "Red 2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red 2"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "7-channel",
+      "shortName": "7ch",
+      "channels": [
+        "Tilt 1",
+        "Tilt 2",
+        "Dimmer",
+        "Shutter",
+        "Effect",
+        "Effect Speed",
+        "Reset"
+      ]
+    },
+    {
+      "name": "13-channel",
+      "shortName": "13ch",
+      "channels": [
+        "Tilt 1",
+        "Tilt 2",
+        "Dimmer",
+        "Shutter",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "White 2",
+        "Blue 2",
+        "Green 2",
+        "Red 2",
+        "Reset"
+      ]
+    }
+  ]
+}

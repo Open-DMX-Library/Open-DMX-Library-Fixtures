@@ -1,0 +1,612 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "EclProfile FS",
+  "categories": [
+    "Color Changer"
+  ],
+  "meta": {
+    "authors": [
+      "Prolights"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "fineChannelAliases": [
+        "Dimmer fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Red": {
+      "fineChannelAliases": [
+        "Red fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "fineChannelAliases": [
+        "Green fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "fineChannelAliases": [
+        "Blue fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Lime": {
+      "fineChannelAliases": [
+        "Lime fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Lime"
+      }
+    },
+    "3200K Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "5400K Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "6500K Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "CTC Preset": {
+      "fineChannelAliases": [
+        "CTC Preset fine"
+      ],
+      "capability": {
+        "type": "Effect",
+        "effectName": "2000K to 10000K"
+      }
+    },
+    "Dimmer Fade": {
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "CTC/CTC+Amber Shift": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "2000K to 10000K"
+        }
+      ]
+    },
+    "Shutter Functions": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            3
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            4,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Shutter": {
+      "defaultValue": 255,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            1
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            2,
+            62
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            63,
+            64
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            65,
+            125
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            126,
+            127
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            128,
+            188
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            189,
+            190
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            191,
+            251
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            252,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "CTC Function": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "CTC"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "CTC+Amber Shift"
+        }
+      ]
+    },
+    "Hue": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "-25"
+        },
+        {
+          "dmxRange": [
+            128,
+            128
+          ],
+          "type": "Effect",
+          "effectName": "0"
+        },
+        {
+          "dmxRange": [
+            129,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "+25"
+        }
+      ]
+    },
+    "Crossfade from White to Color": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Crossfade from White to Color"
+      }
+    },
+    "Virtual Color Function": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            16
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            17,
+            31
+          ],
+          "type": "Maintenance",
+          "comment": "White Presets Function"
+        },
+        {
+          "dmxRange": [
+            32,
+            47
+          ],
+          "type": "Effect",
+          "effectName": "Forward Spin"
+        },
+        {
+          "dmxRange": [
+            48,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Reverse Spin"
+        },
+        {
+          "dmxRange": [
+            64,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "Continuous"
+        },
+        {
+          "dmxRange": [
+            80,
+            111
+          ],
+          "type": "Effect",
+          "effectName": "Color Bounce"
+        },
+        {
+          "dmxRange": [
+            112,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Virtual Color 1": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Virtual Color 1"
+      }
+    },
+    "Virtual Color 2": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "Off"
+        },
+        {
+          "dmxRange": [
+            1,
+            1
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            2,
+            2
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            3,
+            3
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            4,
+            4
+          ],
+          "type": "ColorPreset",
+          "comment": "Lime",
+          "colors": [
+            "#7fff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            5,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "LED All"
+        },
+        {
+          "dmxRange": [
+            6,
+            66
+          ],
+          "type": "Effect",
+          "effectName": "Color Mix 01"
+        },
+        {
+          "dmxRange": [
+            67,
+            128
+          ],
+          "type": "Effect",
+          "effectName": "Color Mix 02"
+        },
+        {
+          "dmxRange": [
+            129,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Color Mix 03"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Mix 04"
+        }
+      ]
+    },
+    "CTO on Colors": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "CTO on Colors"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "5-channel",
+      "shortName": "5ch",
+      "channels": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Lime"
+      ]
+    },
+    {
+      "name": "1-channel",
+      "shortName": "1ch",
+      "channels": [
+        "3200K Dimmer"
+      ]
+    },
+    {
+      "name": "1-channel (2)",
+      "shortName": "1ch",
+      "channels": [
+        "5400K Dimmer"
+      ]
+    },
+    {
+      "name": "1-channel (3)",
+      "shortName": "1ch",
+      "channels": [
+        "6500K Dimmer"
+      ]
+    },
+    {
+      "name": "1-channel (4)",
+      "shortName": "1ch",
+      "channels": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "2-channel",
+      "shortName": "2ch",
+      "channels": [
+        "Dimmer",
+        "CTC Preset"
+      ]
+    },
+    {
+      "name": "3-channel",
+      "shortName": "3ch",
+      "channels": [
+        "Dimmer",
+        "CTC Preset",
+        "Dimmer Fade"
+      ]
+    },
+    {
+      "name": "3-channel (2)",
+      "shortName": "3ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue",
+        "Lime"
+      ]
+    },
+    {
+      "name": "5-channel (2)",
+      "shortName": "5ch",
+      "channels": [
+        "Dimmer",
+        "Dimmer fine",
+        "CTC Preset",
+        "CTC Preset fine",
+        "Dimmer Fade"
+      ]
+    },
+    {
+      "name": "8-channel",
+      "shortName": "8ch",
+      "channels": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "CTC/CTC+Amber Shift",
+        "Shutter Functions",
+        "Dimmer Fade"
+      ]
+    },
+    {
+      "name": "13-channel",
+      "shortName": "13ch",
+      "channels": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Lime",
+        "Lime fine",
+        "CTC/CTC+Amber Shift",
+        "Shutter Functions",
+        "Dimmer Fade"
+      ]
+    },
+    {
+      "name": "20-channel",
+      "shortName": "20ch",
+      "channels": [
+        "Shutter",
+        "Dimmer",
+        "Dimmer fine",
+        "Dimmer Fade",
+        "CTC Function",
+        "CTC/CTC+Amber Shift",
+        "Hue",
+        "Crossfade from White to Color",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Lime",
+        "Lime fine",
+        "Virtual Color Function",
+        "Virtual Color 1",
+        "Virtual Color 2",
+        "CTO on Colors"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "BF-750ND",
+  "categories": [
+    "Other"
+  ],
+  "meta": {
+    "authors": [
+      "Acme"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      230,
+      490,
+      240
+    ],
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Strobe Speed": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            7
+          ],
+          "type": "Effect",
+          "effectName": "Stopped"
+        },
+        {
+          "dmxRange": [
+            8,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Reflector": {
+      "defaultValue": 11,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            23
+          ],
+          "type": "Effect",
+          "effectName": "Stopped"
+        },
+        {
+          "dmxRange": [
+            24,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Loop"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "2-channel",
+      "shortName": "2ch",
+      "channels": [
+        "Strobe Speed",
+        "Reflector"
+      ]
+    }
+  ]
+}

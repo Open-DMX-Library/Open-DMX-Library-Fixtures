@@ -1,0 +1,2886 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Weywin S-1000PRO",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 740,
+    "bulb": {
+      "type": "led",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        60,
+        123
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Master Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            6,
+            50
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            51,
+            100
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            101,
+            150
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            151,
+            200
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer pulse random"
+        },
+        {
+          "dmxRange": [
+            201,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Plate Red"
+      }
+    },
+    "Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Plate Green"
+      }
+    },
+    "Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Plate Blue"
+      }
+    },
+    "Beam White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Beam White"
+      }
+    },
+    "Plate Flash Duration": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Duration"
+      }
+    },
+    "Plate Flash Rate": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            6,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Beam Flash Duration": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Duration"
+      }
+    },
+    "Beam Flash Rate": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            6,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Plate Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Beam FX": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            6,
+            50
+          ],
+          "type": "Effect",
+          "effectName": "Strobe"
+        },
+        {
+          "dmxRange": [
+            51,
+            100
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer pulse open"
+        },
+        {
+          "dmxRange": [
+            101,
+            150
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer pulse close"
+        },
+        {
+          "dmxRange": [
+            151,
+            200
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer pulse random"
+        },
+        {
+          "dmxRange": [
+            201,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Random Strobe"
+        }
+      ]
+    },
+    "Control": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            6,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "Off (Dimmer Mode)"
+        },
+        {
+          "dmxRange": [
+            11,
+            15
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer 01 (Dimmer Mode)"
+        },
+        {
+          "dmxRange": [
+            16,
+            20
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer 02 (Dimmer Mode)"
+        },
+        {
+          "dmxRange": [
+            21,
+            25
+          ],
+          "type": "Effect",
+          "effectName": "16K"
+        },
+        {
+          "dmxRange": [
+            26,
+            30
+          ],
+          "type": "Effect",
+          "effectName": "250Hz"
+        },
+        {
+          "dmxRange": [
+            31,
+            35
+          ],
+          "type": "Effect",
+          "effectName": "Auto (Fan Mode)"
+        },
+        {
+          "dmxRange": [
+            36,
+            40
+          ],
+          "type": "Effect",
+          "effectName": "On (Fan Mode)"
+        },
+        {
+          "dmxRange": [
+            41,
+            45
+          ],
+          "type": "Maintenance",
+          "comment": "Tilt Reset"
+        },
+        {
+          "dmxRange": [
+            46,
+            50
+          ],
+          "type": "Effect",
+          "effectName": "Plate 1 Invert Off"
+        },
+        {
+          "dmxRange": [
+            51,
+            55
+          ],
+          "type": "Effect",
+          "effectName": "Plate 1 Invert On"
+        },
+        {
+          "dmxRange": [
+            56,
+            60
+          ],
+          "type": "Effect",
+          "effectName": "Plate 2 Invert Off"
+        },
+        {
+          "dmxRange": [
+            61,
+            65
+          ],
+          "type": "Effect",
+          "effectName": "Plate 2 Invert On"
+        },
+        {
+          "dmxRange": [
+            66,
+            70
+          ],
+          "type": "Effect",
+          "effectName": "Beam 1 Invert Off"
+        },
+        {
+          "dmxRange": [
+            71,
+            75
+          ],
+          "type": "Effect",
+          "effectName": "Beam 1 Invert On"
+        },
+        {
+          "dmxRange": [
+            76,
+            80
+          ],
+          "type": "Effect",
+          "effectName": "Beam 2 Invert Off"
+        },
+        {
+          "dmxRange": [
+            81,
+            85
+          ],
+          "type": "Effect",
+          "effectName": "Beam 2 Invert On"
+        },
+        {
+          "dmxRange": [
+            86,
+            90
+          ],
+          "type": "Effect",
+          "effectName": "Plate Swap On"
+        },
+        {
+          "dmxRange": [
+            91,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Plate Swap Off"
+        },
+        {
+          "dmxRange": [
+            96,
+            100
+          ],
+          "type": "Effect",
+          "effectName": "Beam Swap On"
+        },
+        {
+          "dmxRange": [
+            101,
+            105
+          ],
+          "type": "Effect",
+          "effectName": "Beam Swap Off"
+        },
+        {
+          "dmxRange": [
+            106,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Plates Foreground": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            2
+          ],
+          "type": "Effect",
+          "effectName": "White (2700K)"
+        },
+        {
+          "dmxRange": [
+            3,
+            4
+          ],
+          "type": "Effect",
+          "effectName": "White (3200K)"
+        },
+        {
+          "dmxRange": [
+            5,
+            6
+          ],
+          "type": "Effect",
+          "effectName": "White (4200K)"
+        },
+        {
+          "dmxRange": [
+            7,
+            8
+          ],
+          "type": "Effect",
+          "effectName": "White (5600K)"
+        },
+        {
+          "dmxRange": [
+            9,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "White (8000K)"
+        },
+        {
+          "dmxRange": [
+            11,
+            11
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            12,
+            48
+          ],
+          "type": "Effect",
+          "effectName": "Green +/Blue"
+        },
+        {
+          "dmxRange": [
+            49,
+            49
+          ],
+          "type": "ColorPreset",
+          "comment": "Cyan",
+          "colors": [
+            "#00ffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            50,
+            86
+          ],
+          "type": "Effect",
+          "effectName": "Green/Blue -"
+        },
+        {
+          "dmxRange": [
+            87,
+            87
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            88,
+            124
+          ],
+          "type": "Effect",
+          "effectName": "Red +/Green"
+        },
+        {
+          "dmxRange": [
+            125,
+            129
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow",
+          "colors": [
+            "#ffff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            130,
+            162
+          ],
+          "type": "Effect",
+          "effectName": "Red/Green -"
+        },
+        {
+          "dmxRange": [
+            163,
+            163
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            164,
+            200
+          ],
+          "type": "Effect",
+          "effectName": "Red/Blue +"
+        },
+        {
+          "dmxRange": [
+            201,
+            201
+          ],
+          "type": "ColorPreset",
+          "comment": "Magenta",
+          "colors": [
+            "#ff00ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            202,
+            238
+          ],
+          "type": "Effect",
+          "effectName": "Red -/Blue"
+        },
+        {
+          "dmxRange": [
+            239,
+            239
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            240,
+            247
+          ],
+          "type": "Effect",
+          "effectName": "Color Index"
+        },
+        {
+          "dmxRange": [
+            248,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Snap"
+        }
+      ]
+    },
+    "Plates Foreground Dimmer": {
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Plates Background": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            2
+          ],
+          "type": "Effect",
+          "effectName": "White (2700K)"
+        },
+        {
+          "dmxRange": [
+            3,
+            4
+          ],
+          "type": "Effect",
+          "effectName": "White (3200K)"
+        },
+        {
+          "dmxRange": [
+            5,
+            6
+          ],
+          "type": "Effect",
+          "effectName": "White (4200K)"
+        },
+        {
+          "dmxRange": [
+            7,
+            8
+          ],
+          "type": "Effect",
+          "effectName": "White (5600K)"
+        },
+        {
+          "dmxRange": [
+            9,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "White (8000K)"
+        },
+        {
+          "dmxRange": [
+            11,
+            11
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            12,
+            48
+          ],
+          "type": "Effect",
+          "effectName": "Green +/Blue"
+        },
+        {
+          "dmxRange": [
+            49,
+            49
+          ],
+          "type": "ColorPreset",
+          "comment": "Cyan",
+          "colors": [
+            "#00ffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            50,
+            86
+          ],
+          "type": "Effect",
+          "effectName": "Green/Blue -"
+        },
+        {
+          "dmxRange": [
+            87,
+            87
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            88,
+            124
+          ],
+          "type": "Effect",
+          "effectName": "Red +/Green"
+        },
+        {
+          "dmxRange": [
+            125,
+            129
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow",
+          "colors": [
+            "#ffff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            130,
+            162
+          ],
+          "type": "Effect",
+          "effectName": "Red/Green -"
+        },
+        {
+          "dmxRange": [
+            163,
+            163
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            164,
+            200
+          ],
+          "type": "Effect",
+          "effectName": "Red/Blue +"
+        },
+        {
+          "dmxRange": [
+            201,
+            201
+          ],
+          "type": "ColorPreset",
+          "comment": "Magenta",
+          "colors": [
+            "#ff00ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            202,
+            238
+          ],
+          "type": "Effect",
+          "effectName": "Red -/Blue"
+        },
+        {
+          "dmxRange": [
+            239,
+            239
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            240,
+            247
+          ],
+          "type": "Effect",
+          "effectName": "Color Index"
+        },
+        {
+          "dmxRange": [
+            248,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Snap"
+        }
+      ]
+    },
+    "Plates Background Dimmer": {
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Plate 1&2 FX Select": {
+      "defaultValue": 1,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "Plate FX All Select"
+        },
+        {
+          "dmxRange": [
+            6,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Plate FX Pattern Select"
+        }
+      ]
+    },
+    "Plate 1&2 FX Movement": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Left to Right"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Right to Left"
+        }
+      ]
+    },
+    "Plate 1&2 FX Crossfade": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Fade Duration"
+      }
+    },
+    "Beam 1&2 FX Select": {
+      "defaultValue": 1,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "Beam FX All Select"
+        },
+        {
+          "dmxRange": [
+            6,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Beam FX Pattern Select"
+        }
+      ]
+    },
+    "Beam 1&2 FX Movement": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Left to Right"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Right to Left"
+        }
+      ]
+    },
+    "Beam 1&2 FX Crossfade": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Fade Duration"
+      }
+    },
+    "Plate 1 FX Select": {
+      "defaultValue": 1,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "Plate FX All Select"
+        },
+        {
+          "dmxRange": [
+            6,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Plate FX Pattern Select"
+        }
+      ]
+    },
+    "Plate 1 FX Movement": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Left to Right"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Right to Left"
+        }
+      ]
+    },
+    "Plate 1 FX Crossfade": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Fade Duration"
+      }
+    },
+    "Plate 2 FX Select": {
+      "defaultValue": 1,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "Plate FX All Select"
+        },
+        {
+          "dmxRange": [
+            6,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Plate FX Pattern Select"
+        }
+      ]
+    },
+    "Plate 2 FX Movement": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Left to Right"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Right to Left"
+        }
+      ]
+    },
+    "Plate 2 FX Crossfade": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Fade Duration"
+      }
+    },
+    "Beam 1 FX Select": {
+      "defaultValue": 1,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "Beam FX All Select"
+        },
+        {
+          "dmxRange": [
+            6,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Beam FX Pattern Select"
+        }
+      ]
+    },
+    "Beam 1 FX Movement": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Left to Right"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Right to Left"
+        }
+      ]
+    },
+    "Beam 1 FX Crossfade": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Fade Duration"
+      }
+    },
+    "Beam 2 FX Select": {
+      "defaultValue": 1,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "Beam FX All Select"
+        },
+        {
+          "dmxRange": [
+            6,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Beam FX Pattern Select"
+        }
+      ]
+    },
+    "Beam 2 FX Movement": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Left to Right"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Right to Left"
+        }
+      ]
+    },
+    "Beam 2 FX Crossfade": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Fade Duration"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "1. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Plate Red"
+      }
+    },
+    "1. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Plate Green"
+      }
+    },
+    "1. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Plate Blue"
+      }
+    },
+    "2. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Plate Red"
+      }
+    },
+    "2. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Plate Green"
+      }
+    },
+    "2. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Plate Blue"
+      }
+    },
+    "3. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Plate Red"
+      }
+    },
+    "3. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Plate Green"
+      }
+    },
+    "3. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Plate Blue"
+      }
+    },
+    "4. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Plate Red"
+      }
+    },
+    "4. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Plate Green"
+      }
+    },
+    "4. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Plate Blue"
+      }
+    },
+    "5. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. Plate Red"
+      }
+    },
+    "5. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. Plate Green"
+      }
+    },
+    "5. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. Plate Blue"
+      }
+    },
+    "6. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6. Plate Red"
+      }
+    },
+    "6. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6. Plate Green"
+      }
+    },
+    "6. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6. Plate Blue"
+      }
+    },
+    "7. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7. Plate Red"
+      }
+    },
+    "7. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7. Plate Green"
+      }
+    },
+    "7. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7. Plate Blue"
+      }
+    },
+    "8. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "8. Plate Red"
+      }
+    },
+    "8. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "8. Plate Green"
+      }
+    },
+    "8. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "8. Plate Blue"
+      }
+    },
+    "9. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "9. Plate Red"
+      }
+    },
+    "9. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "9. Plate Green"
+      }
+    },
+    "9. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "9. Plate Blue"
+      }
+    },
+    "10. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "10. Plate Red"
+      }
+    },
+    "10. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "10. Plate Green"
+      }
+    },
+    "10. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "10. Plate Blue"
+      }
+    },
+    "11. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "11. Plate Red"
+      }
+    },
+    "11. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "11. Plate Green"
+      }
+    },
+    "11. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "11. Plate Blue"
+      }
+    },
+    "12. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "12. Plate Red"
+      }
+    },
+    "12. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "12. Plate Green"
+      }
+    },
+    "12. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "12. Plate Blue"
+      }
+    },
+    "13. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "13. Plate Red"
+      }
+    },
+    "13. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "13. Plate Green"
+      }
+    },
+    "13. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "13. Plate Blue"
+      }
+    },
+    "14. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "14. Plate Red"
+      }
+    },
+    "14. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "14. Plate Green"
+      }
+    },
+    "14. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "14. Plate Blue"
+      }
+    },
+    "1. Beam White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Beam White"
+      }
+    },
+    "2. Beam White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Beam White"
+      }
+    },
+    "3. Beam White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Beam White"
+      }
+    },
+    "4. Beam White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Beam White"
+      }
+    },
+    "5. Beam White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. Beam White"
+      }
+    },
+    "6. Beam White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6. Beam White"
+      }
+    },
+    "7. Beam White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7. Beam White"
+      }
+    },
+    "8. Beam White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "8. Beam White"
+      }
+    },
+    "9. Beam White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "9. Beam White"
+      }
+    },
+    "10. Beam White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "10. Beam White"
+      }
+    },
+    "11. Beam White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "11. Beam White"
+      }
+    },
+    "12. Beam White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "12. Beam White"
+      }
+    },
+    "13. Beam White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "13. Beam White"
+      }
+    },
+    "14. Beam White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "14. Beam White"
+      }
+    },
+    "15. Beam White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "15. Beam White"
+      }
+    },
+    "16. Beam White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "16. Beam White"
+      }
+    },
+    "17. Beam White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "17. Beam White"
+      }
+    },
+    "18. Beam White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "18. Beam White"
+      }
+    },
+    "19. Beam White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "19. Beam White"
+      }
+    },
+    "20. Beam White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "20. Beam White"
+      }
+    },
+    "21. Beam White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "21. Beam White"
+      }
+    },
+    "22. Beam White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "22. Beam White"
+      }
+    },
+    "23. Beam White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "23. Beam White"
+      }
+    },
+    "24. Beam White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "24. Beam White"
+      }
+    },
+    "25. Beam White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "25. Beam White"
+      }
+    },
+    "26. Beam White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "26. Beam White"
+      }
+    },
+    "27. Beam White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "27. Beam White"
+      }
+    },
+    "28. Beam White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "28. Beam White"
+      }
+    },
+    "Beam Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Plate Invert": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            20
+          ],
+          "type": "Effect",
+          "effectName": "Normal Arrangement"
+        },
+        {
+          "dmxRange": [
+            21,
+            40
+          ],
+          "type": "Effect",
+          "effectName": "Reverse: 1Board, 2Board"
+        },
+        {
+          "dmxRange": [
+            41,
+            60
+          ],
+          "type": "Effect",
+          "effectName": "Reverse: 1Plate, 2Plate(No)"
+        },
+        {
+          "dmxRange": [
+            61,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Reverse: 2Plate, 1Plate(No)"
+        }
+      ]
+    },
+    "Beam Invert": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            20
+          ],
+          "type": "Effect",
+          "effectName": "Normal Arrangement"
+        },
+        {
+          "dmxRange": [
+            21,
+            40
+          ],
+          "type": "Effect",
+          "effectName": "Reverse: 1Board, 2Board"
+        },
+        {
+          "dmxRange": [
+            41,
+            60
+          ],
+          "type": "Effect",
+          "effectName": "Reverse: 1Plate, 2Plate(No)"
+        },
+        {
+          "dmxRange": [
+            61,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Reverse: 2Plate, 1Plate(No)"
+        }
+      ]
+    },
+    "1.Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1.Plate Red"
+      }
+    },
+    "1.Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1.Plate Green"
+      }
+    },
+    "1.Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1.Plate Blue"
+      }
+    },
+    "2.Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2.Plate Red"
+      }
+    },
+    "2.Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2.Plate Green"
+      }
+    },
+    "2.Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2.Plate Blue"
+      }
+    },
+    "3.Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3.Plate Red"
+      }
+    },
+    "3.Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3.Plate Green"
+      }
+    },
+    "3.Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3.Plate Blue"
+      }
+    },
+    "4.Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4.Plate Red"
+      }
+    },
+    "4.Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4.Plate Green"
+      }
+    },
+    "4.Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4.Plate Blue"
+      }
+    },
+    "5.Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5.Plate Red"
+      }
+    },
+    "5.Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5.Plate Green"
+      }
+    },
+    "5.Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5.Plate Blue"
+      }
+    },
+    "6.Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6.Plate Red"
+      }
+    },
+    "6.Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6.Plate Green"
+      }
+    },
+    "6.Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6.Plate Blue"
+      }
+    },
+    "7.Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7.Plate Red"
+      }
+    },
+    "7.Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7.Plate Green"
+      }
+    },
+    "7.Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7.Plate Blue"
+      }
+    },
+    "Control (2)": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            6,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "Off (Dimmer Mode)"
+        },
+        {
+          "dmxRange": [
+            11,
+            15
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer 01 (Dimmer Mode)"
+        },
+        {
+          "dmxRange": [
+            16,
+            20
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer 02 (Dimmer Mode)"
+        },
+        {
+          "dmxRange": [
+            21,
+            25
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer 03 (Dimmer Mode)"
+        },
+        {
+          "dmxRange": [
+            26,
+            30
+          ],
+          "type": "Effect",
+          "effectName": "600 Hz"
+        },
+        {
+          "dmxRange": [
+            31,
+            35
+          ],
+          "type": "Effect",
+          "effectName": "1200 Hz"
+        },
+        {
+          "dmxRange": [
+            36,
+            40
+          ],
+          "type": "Effect",
+          "effectName": "2000 Hz"
+        },
+        {
+          "dmxRange": [
+            41,
+            45
+          ],
+          "type": "Effect",
+          "effectName": "4000 Hz"
+        },
+        {
+          "dmxRange": [
+            46,
+            50
+          ],
+          "type": "Effect",
+          "effectName": "6000 Hz"
+        },
+        {
+          "dmxRange": [
+            51,
+            55
+          ],
+          "type": "Effect",
+          "effectName": "25 kHz"
+        },
+        {
+          "dmxRange": [
+            56,
+            60
+          ],
+          "type": "Effect",
+          "effectName": "Auto (Fan Mode)"
+        },
+        {
+          "dmxRange": [
+            61,
+            65
+          ],
+          "type": "Effect",
+          "effectName": "On (Fan Mode)"
+        },
+        {
+          "dmxRange": [
+            66,
+            70
+          ],
+          "type": "Maintenance",
+          "comment": "Tilt Reset"
+        },
+        {
+          "dmxRange": [
+            71,
+            75
+          ],
+          "type": "Effect",
+          "effectName": "Plate 1 Invert Off"
+        },
+        {
+          "dmxRange": [
+            76,
+            80
+          ],
+          "type": "Effect",
+          "effectName": "Plate 1 Invert On"
+        },
+        {
+          "dmxRange": [
+            81,
+            85
+          ],
+          "type": "Effect",
+          "effectName": "Plate 2 Invert Off"
+        },
+        {
+          "dmxRange": [
+            86,
+            90
+          ],
+          "type": "Effect",
+          "effectName": "Plate 2 Invert On"
+        },
+        {
+          "dmxRange": [
+            91,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Beam 1 Invert Off"
+        },
+        {
+          "dmxRange": [
+            96,
+            100
+          ],
+          "type": "Effect",
+          "effectName": "Beam 1 Invert On"
+        },
+        {
+          "dmxRange": [
+            101,
+            105
+          ],
+          "type": "Effect",
+          "effectName": "Beam 2 Invert Off"
+        },
+        {
+          "dmxRange": [
+            106,
+            110
+          ],
+          "type": "Effect",
+          "effectName": "Beam 2 Invert On"
+        },
+        {
+          "dmxRange": [
+            111,
+            115
+          ],
+          "type": "Effect",
+          "effectName": "Plate Swap On"
+        },
+        {
+          "dmxRange": [
+            116,
+            120
+          ],
+          "type": "Effect",
+          "effectName": "Plate Swap Off"
+        },
+        {
+          "dmxRange": [
+            121,
+            125
+          ],
+          "type": "Effect",
+          "effectName": "Beam Swap On"
+        },
+        {
+          "dmxRange": [
+            126,
+            130
+          ],
+          "type": "Effect",
+          "effectName": "Beam Swap Off"
+        },
+        {
+          "dmxRange": [
+            131,
+            140
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            141,
+            150
+          ],
+          "type": "Effect",
+          "effectName": "FX Pattern Priority"
+        },
+        {
+          "dmxRange": [
+            151,
+            155
+          ],
+          "type": "Effect",
+          "effectName": "Color Mix HTP On"
+        },
+        {
+          "dmxRange": [
+            156,
+            160
+          ],
+          "type": "Effect",
+          "effectName": "Color Mix HTP Off"
+        },
+        {
+          "dmxRange": [
+            161,
+            170
+          ],
+          "type": "Effect",
+          "effectName": "Color Priority"
+        },
+        {
+          "dmxRange": [
+            171,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Beam Shutter": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            6,
+            50
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            51,
+            100
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            101,
+            150
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            151,
+            200
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer pulse random"
+        },
+        {
+          "dmxRange": [
+            201,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Plate Shutter": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            6,
+            50
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            51,
+            100
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            101,
+            150
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            151,
+            200
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer pulse random"
+        },
+        {
+          "dmxRange": [
+            201,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Plate Red (2)": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Plate Green (2)": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Plate Blue (2)": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Beam and Plate FX Crossfade": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Fade Duration"
+      }
+    },
+    "Plate FX Movement": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Left to Right"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Right to Left"
+        }
+      ]
+    },
+    "Plate FX Select": {
+      "defaultValue": 1,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "Plate FX All Select"
+        },
+        {
+          "dmxRange": [
+            6,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Plate FX Pattern Select"
+        }
+      ]
+    },
+    "Beam FX Movement": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Left to Right"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Right to Left"
+        }
+      ]
+    },
+    "Beam FX Select": {
+      "defaultValue": 1,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "Beam FX All Select"
+        },
+        {
+          "dmxRange": [
+            6,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Beam FX Pattern Select"
+        }
+      ]
+    },
+    "1/2. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1/2. Plate Red"
+      }
+    },
+    "1/2. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1/2. Plate Green"
+      }
+    },
+    "1/2. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1/2. Plate Blue"
+      }
+    },
+    "8/9. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "8/9. Plate Red"
+      }
+    },
+    "8/9. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "8/9. Plate Green"
+      }
+    },
+    "8/9. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "8/9. Plate Blue"
+      }
+    },
+    "Plate Perform Switching": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            128
+          ],
+          "type": "Effect",
+          "effectName": "Execution effect/color"
+        },
+        {
+          "dmxRange": [
+            129,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Execute point control"
+        }
+      ]
+    },
+    "Beam Perform Switching": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            128
+          ],
+          "type": "Effect",
+          "effectName": "Execution effect/color"
+        },
+        {
+          "dmxRange": [
+            129,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Execute point control"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "8-channel",
+      "shortName": "8ch",
+      "channels": [
+        "Tilt",
+        "Tilt fine",
+        "Master Dimmer",
+        "Strobe",
+        "Plate Red",
+        "Plate Green",
+        "Plate Blue",
+        "Beam White"
+      ]
+    },
+    {
+      "name": "11-channel",
+      "shortName": "11ch",
+      "channels": [
+        "Tilt",
+        "Tilt fine",
+        "Master Dimmer",
+        "Plate Flash Duration",
+        "Plate Flash Rate",
+        "Beam Flash Duration",
+        "Beam Flash Rate",
+        "Plate Red",
+        "Plate Green",
+        "Plate Blue",
+        "Beam White"
+      ]
+    },
+    {
+      "name": "13-channel",
+      "shortName": "13ch",
+      "channels": [
+        "Tilt",
+        "Tilt fine",
+        "Plate Dimmer",
+        "Beam White",
+        "Plate Flash Duration",
+        "Plate Flash Rate",
+        "Beam Flash Duration",
+        "Beam Flash Rate",
+        "Plate Red",
+        "Plate Green",
+        "Plate Blue",
+        "Beam FX",
+        "Control"
+      ]
+    },
+    {
+      "name": "24-channel",
+      "shortName": "24ch",
+      "channels": [
+        "Tilt",
+        "Tilt fine",
+        "Master Dimmer",
+        "Plate Dimmer",
+        "Beam White",
+        "Plate Flash Duration",
+        "Plate Flash Rate",
+        "Beam Flash Duration",
+        "Beam Flash Rate",
+        "Plate Red",
+        "Plate Green",
+        "Plate Blue",
+        "Beam FX",
+        "Plates Foreground",
+        "Plates Foreground Dimmer",
+        "Plates Background",
+        "Plates Background Dimmer",
+        "Plate 1&2 FX Select",
+        "Plate 1&2 FX Movement",
+        "Plate 1&2 FX Crossfade",
+        "Beam 1&2 FX Select",
+        "Beam 1&2 FX Movement",
+        "Beam 1&2 FX Crossfade",
+        "Control"
+      ]
+    },
+    {
+      "name": "30-channel",
+      "shortName": "30ch",
+      "channels": [
+        "Tilt",
+        "Tilt fine",
+        "Master Dimmer",
+        "Plate Dimmer",
+        "Beam White",
+        "Plate Flash Duration",
+        "Plate Flash Rate",
+        "Beam Flash Duration",
+        "Beam Flash Rate",
+        "Plate Red",
+        "Plate Green",
+        "Plate Blue",
+        "Beam FX",
+        "Plates Foreground",
+        "Plates Foreground Dimmer",
+        "Plates Background",
+        "Plates Background Dimmer",
+        "Plate 1 FX Select",
+        "Plate 1 FX Movement",
+        "Plate 1 FX Crossfade",
+        "Plate 2 FX Select",
+        "Plate 2 FX Movement",
+        "Plate 2 FX Crossfade",
+        "Beam 1 FX Select",
+        "Beam 1 FX Movement",
+        "Beam 1 FX Crossfade",
+        "Beam 2 FX Select",
+        "Beam 2 FX Movement",
+        "Beam 2 FX Crossfade",
+        "Control"
+      ]
+    },
+    {
+      "name": "74-channel",
+      "shortName": "74ch",
+      "channels": [
+        "Tilt",
+        "Tilt fine",
+        "Dimmer",
+        "Strobe",
+        "1. Plate Red",
+        "1. Plate Green",
+        "1. Plate Blue",
+        "2. Plate Red",
+        "2. Plate Green",
+        "2. Plate Blue",
+        "3. Plate Red",
+        "3. Plate Green",
+        "3. Plate Blue",
+        "4. Plate Red",
+        "4. Plate Green",
+        "4. Plate Blue",
+        "5. Plate Red",
+        "5. Plate Green",
+        "5. Plate Blue",
+        "6. Plate Red",
+        "6. Plate Green",
+        "6. Plate Blue",
+        "7. Plate Red",
+        "7. Plate Green",
+        "7. Plate Blue",
+        "8. Plate Red",
+        "8. Plate Green",
+        "8. Plate Blue",
+        "9. Plate Red",
+        "9. Plate Green",
+        "9. Plate Blue",
+        "10. Plate Red",
+        "10. Plate Green",
+        "10. Plate Blue",
+        "11. Plate Red",
+        "11. Plate Green",
+        "11. Plate Blue",
+        "12. Plate Red",
+        "12. Plate Green",
+        "12. Plate Blue",
+        "13. Plate Red",
+        "13. Plate Green",
+        "13. Plate Blue",
+        "14. Plate Red",
+        "14. Plate Green",
+        "14. Plate Blue",
+        "1. Beam White",
+        "2. Beam White",
+        "3. Beam White",
+        "4. Beam White",
+        "5. Beam White",
+        "6. Beam White",
+        "7. Beam White",
+        "8. Beam White",
+        "9. Beam White",
+        "10. Beam White",
+        "11. Beam White",
+        "12. Beam White",
+        "13. Beam White",
+        "14. Beam White",
+        "15. Beam White",
+        "16. Beam White",
+        "17. Beam White",
+        "18. Beam White",
+        "19. Beam White",
+        "20. Beam White",
+        "21. Beam White",
+        "22. Beam White",
+        "23. Beam White",
+        "24. Beam White",
+        "25. Beam White",
+        "26. Beam White",
+        "27. Beam White",
+        "28. Beam White"
+      ]
+    },
+    {
+      "name": "97-channel",
+      "shortName": "97ch",
+      "channels": [
+        "Tilt",
+        "Tilt fine",
+        "Master Dimmer",
+        "Plate Dimmer",
+        "Beam Dimmer",
+        "Plate Flash Duration",
+        "Plate Flash Rate",
+        "Beam Flash Duration",
+        "Beam Flash Rate",
+        "1. Plate Red",
+        "1. Plate Green",
+        "1. Plate Blue",
+        "2. Plate Red",
+        "2. Plate Green",
+        "2. Plate Blue",
+        "3. Plate Red",
+        "3. Plate Green",
+        "3. Plate Blue",
+        "4. Plate Red",
+        "4. Plate Green",
+        "4. Plate Blue",
+        "5. Plate Red",
+        "5. Plate Green",
+        "5. Plate Blue",
+        "6. Plate Red",
+        "6. Plate Green",
+        "6. Plate Blue",
+        "7. Plate Red",
+        "7. Plate Green",
+        "7. Plate Blue",
+        "8. Plate Red",
+        "8. Plate Green",
+        "8. Plate Blue",
+        "9. Plate Red",
+        "9. Plate Green",
+        "9. Plate Blue",
+        "10. Plate Red",
+        "10. Plate Green",
+        "10. Plate Blue",
+        "11. Plate Red",
+        "11. Plate Green",
+        "11. Plate Blue",
+        "12. Plate Red",
+        "12. Plate Green",
+        "12. Plate Blue",
+        "13. Plate Red",
+        "13. Plate Green",
+        "13. Plate Blue",
+        "14. Plate Red",
+        "14. Plate Green",
+        "14. Plate Blue",
+        "1. Beam White",
+        "2. Beam White",
+        "3. Beam White",
+        "4. Beam White",
+        "5. Beam White",
+        "6. Beam White",
+        "7. Beam White",
+        "8. Beam White",
+        "9. Beam White",
+        "10. Beam White",
+        "11. Beam White",
+        "12. Beam White",
+        "13. Beam White",
+        "14. Beam White",
+        "15. Beam White",
+        "16. Beam White",
+        "17. Beam White",
+        "18. Beam White",
+        "19. Beam White",
+        "20. Beam White",
+        "21. Beam White",
+        "22. Beam White",
+        "23. Beam White",
+        "24. Beam White",
+        "25. Beam White",
+        "26. Beam White",
+        "27. Beam White",
+        "28. Beam White",
+        "Beam FX",
+        "Plates Foreground",
+        "Plates Foreground Dimmer",
+        "Plates Background",
+        "Plates Background Dimmer",
+        "Plate 1 FX Select",
+        "Plate 1 FX Movement",
+        "Plate 1 FX Crossfade",
+        "Plate 2 FX Select",
+        "Plate 2 FX Movement",
+        "Plate 2 FX Crossfade",
+        "Beam 1 FX Select",
+        "Beam 1 FX Movement",
+        "Beam 1 FX Crossfade",
+        "Beam 2 FX Select",
+        "Beam 2 FX Movement",
+        "Beam 2 FX Crossfade",
+        "Control"
+      ]
+    },
+    {
+      "name": "47-channel",
+      "shortName": "47ch",
+      "channels": [
+        "Tilt",
+        "Tilt fine",
+        "Master Dimmer",
+        "Plate Dimmer",
+        "Beam Dimmer",
+        "Plate Flash Duration",
+        "Plate Flash Rate",
+        "Beam Flash Duration",
+        "Beam Flash Rate",
+        "Plate Invert",
+        "Beam Invert",
+        "1.Plate Red",
+        "1.Plate Green",
+        "1.Plate Blue",
+        "2.Plate Red",
+        "2.Plate Green",
+        "2.Plate Blue",
+        "3.Plate Red",
+        "3.Plate Green",
+        "3.Plate Blue",
+        "4.Plate Red",
+        "4.Plate Green",
+        "4.Plate Blue",
+        "5.Plate Red",
+        "5.Plate Green",
+        "5.Plate Blue",
+        "6.Plate Red",
+        "6.Plate Green",
+        "6.Plate Blue",
+        "7.Plate Red",
+        "7.Plate Green",
+        "7.Plate Blue",
+        "1. Beam White",
+        "2. Beam White",
+        "3. Beam White",
+        "4. Beam White",
+        "5. Beam White",
+        "6. Beam White",
+        "7. Beam White",
+        "8. Beam White",
+        "9. Beam White",
+        "10. Beam White",
+        "11. Beam White",
+        "12. Beam White",
+        "13. Beam White",
+        "14. Beam White",
+        "Control (2)"
+      ]
+    },
+    {
+      "name": "68-channel",
+      "shortName": "68ch",
+      "channels": [
+        "Tilt",
+        "Tilt fine",
+        "Beam Dimmer",
+        "Beam Flash Duration",
+        "Beam Flash Rate",
+        "Beam Shutter",
+        "Control",
+        "Plate Dimmer",
+        "Plate Flash Duration",
+        "Plate Flash Rate",
+        "Plate Shutter",
+        "Plate Red (2)",
+        "Plate Green (2)",
+        "Plate Blue (2)",
+        "Beam and Plate FX Crossfade",
+        "Plate FX Movement",
+        "Plate FX Select",
+        "Beam FX Movement",
+        "Beam FX Select",
+        "Master Dimmer",
+        "1/2. Plate Red",
+        "1/2. Plate Green",
+        "1/2. Plate Blue",
+        "3. Plate Red",
+        "3. Plate Green",
+        "3. Plate Blue",
+        "4. Plate Red",
+        "4. Plate Green",
+        "4. Plate Blue",
+        "5. Plate Red",
+        "5. Plate Green",
+        "5. Plate Blue",
+        "6. Plate Red",
+        "6. Plate Green",
+        "6. Plate Blue",
+        "7. Plate Red",
+        "7. Plate Green",
+        "7. Plate Blue",
+        "8/9. Plate Red",
+        "8/9. Plate Green",
+        "8/9. Plate Blue",
+        "10. Plate Red",
+        "10. Plate Green",
+        "10. Plate Blue",
+        "11. Plate Red",
+        "11. Plate Green",
+        "11. Plate Blue",
+        "12. Plate Red",
+        "12. Plate Green",
+        "12. Plate Blue",
+        "13. Plate Red",
+        "13. Plate Green",
+        "13. Plate Blue",
+        "14. Plate Red",
+        "14. Plate Green",
+        "14. Plate Blue",
+        "1. Beam White",
+        "2. Beam White",
+        "3. Beam White",
+        "4. Beam White",
+        "5. Beam White",
+        "6. Beam White",
+        "7. Beam White",
+        "8. Beam White",
+        "9. Beam White",
+        "10. Beam White",
+        "11. Beam White",
+        "12. Beam White"
+      ]
+    },
+    {
+      "name": "96-channel",
+      "shortName": "96ch",
+      "channels": [
+        "Tilt",
+        "Tilt fine",
+        "Master Dimmer",
+        "Plate Dimmer",
+        "Beam Dimmer",
+        "Plate Flash Duration",
+        "Plate Flash Rate",
+        "Beam Flash Duration",
+        "Beam Flash Rate",
+        "Plate Red (2)",
+        "Plate Green (2)",
+        "Plate Blue (2)",
+        "Beam FX",
+        "Plates Foreground",
+        "Plates Foreground Dimmer",
+        "Plates Background",
+        "Plates Background Dimmer",
+        "Plate 1&2 FX Select",
+        "Plate 1&2 FX Movement",
+        "Plate 1&2 FX Crossfade",
+        "Beam 1&2 FX Select",
+        "Beam 1&2 FX Movement",
+        "Beam 1&2 FX Crossfade",
+        "Control",
+        "Plate Perform Switching",
+        "Beam Perform Switching",
+        "1. Plate Red",
+        "1. Plate Green",
+        "1. Plate Blue",
+        "2. Plate Red",
+        "2. Plate Green",
+        "2. Plate Blue",
+        "3. Plate Red",
+        "3. Plate Green",
+        "3. Plate Blue",
+        "4. Plate Red",
+        "4. Plate Green",
+        "4. Plate Blue",
+        "5. Plate Red",
+        "5. Plate Green",
+        "5. Plate Blue",
+        "6. Plate Red",
+        "6. Plate Green",
+        "6. Plate Blue",
+        "7. Plate Red",
+        "7. Plate Green",
+        "7. Plate Blue",
+        "8. Plate Red",
+        "8. Plate Green",
+        "8. Plate Blue",
+        "9. Plate Red",
+        "9. Plate Green",
+        "9. Plate Blue",
+        "10. Plate Red",
+        "10. Plate Green",
+        "10. Plate Blue",
+        "11. Plate Red",
+        "11. Plate Green",
+        "11. Plate Blue",
+        "12. Plate Red",
+        "12. Plate Green",
+        "12. Plate Blue",
+        "13. Plate Red",
+        "13. Plate Green",
+        "13. Plate Blue",
+        "14. Plate Red",
+        "14. Plate Green",
+        "14. Plate Blue",
+        "1. Beam White",
+        "2. Beam White",
+        "3. Beam White",
+        "4. Beam White",
+        "5. Beam White",
+        "6. Beam White",
+        "7. Beam White",
+        "8. Beam White",
+        "9. Beam White",
+        "10. Beam White",
+        "11. Beam White",
+        "12. Beam White",
+        "13. Beam White",
+        "14. Beam White",
+        "15. Beam White",
+        "16. Beam White",
+        "17. Beam White",
+        "18. Beam White",
+        "19. Beam White",
+        "20. Beam White",
+        "21. Beam White",
+        "22. Beam White",
+        "23. Beam White",
+        "24. Beam White",
+        "25. Beam White",
+        "26. Beam White",
+        "27. Beam White",
+        "28. Beam White"
+      ]
+    }
+  ]
+}

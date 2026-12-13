@@ -1,0 +1,503 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "BEAM620",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Ablelite"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 206,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        3,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 630,
+      "tiltMax": 265
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt1": {
+      "fineChannelAliases": [
+        "Tilt1 fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt2": {
+      "fineChannelAliases": [
+        "Tilt2 fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Movement Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "Movement Function": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "Effect",
+          "effectName": "Normal"
+        },
+        {
+          "dmxRange": [
+            16,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "Blackout while moving"
+        },
+        {
+          "dmxRange": [
+            32,
+            47
+          ],
+          "type": "Effect",
+          "effectName": "All Tilt Movement"
+        },
+        {
+          "dmxRange": [
+            48,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Shutter Function": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "Effect",
+          "effectName": "Normal Shutter Functions"
+        },
+        {
+          "dmxRange": [
+            16,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "Pulse-Effect Forward"
+        },
+        {
+          "dmxRange": [
+            32,
+            47
+          ],
+          "type": "Effect",
+          "effectName": "Pulse-Effect Reverse"
+        },
+        {
+          "dmxRange": [
+            48,
+            63
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            64,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Effect"
+        },
+        {
+          "dmxRange": [
+            96,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Shutter": {
+      "defaultValue": 239,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            31
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            32,
+            223
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "White1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White1"
+      }
+    },
+    "White2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White2"
+      }
+    },
+    "White3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White3"
+      }
+    },
+    "White4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White4"
+      }
+    },
+    "White5": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White5"
+      }
+    },
+    "White6": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White6"
+      }
+    },
+    "Control": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "Effect",
+          "effectName": "Normal"
+        },
+        {
+          "dmxRange": [
+            8,
+            15
+          ],
+          "type": "Maintenance",
+          "comment": "Reset All"
+        },
+        {
+          "dmxRange": [
+            16,
+            23
+          ],
+          "type": "Maintenance",
+          "comment": "Pan/Tilt Reset"
+        },
+        {
+          "dmxRange": [
+            24,
+            55
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            56,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Display Off"
+        },
+        {
+          "dmxRange": [
+            64,
+            71
+          ],
+          "type": "Effect",
+          "effectName": "Display On"
+        },
+        {
+          "dmxRange": [
+            72,
+            87
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            88,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Hibernation"
+        },
+        {
+          "dmxRange": [
+            96,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Shutter (2)": {
+      "defaultValue": 239,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            31
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            32,
+            47
+          ],
+          "type": "Effect",
+          "effectName": "Effect 1"
+        },
+        {
+          "dmxRange": [
+            48,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Effect 2"
+        },
+        {
+          "dmxRange": [
+            64,
+            95
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            96,
+            111
+          ],
+          "type": "Effect",
+          "effectName": "Effect 3"
+        },
+        {
+          "dmxRange": [
+            112,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Effect 4"
+        },
+        {
+          "dmxRange": [
+            128,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Pulse-Effect"
+        },
+        {
+          "dmxRange": [
+            160,
+            175
+          ],
+          "type": "Effect",
+          "effectName": "Effect 5"
+        },
+        {
+          "dmxRange": [
+            176,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Effect 6"
+        },
+        {
+          "dmxRange": [
+            192,
+            223
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "15-channel",
+      "shortName": "15ch",
+      "channels": [
+        "Pan",
+        "Tilt1",
+        "Tilt2",
+        "Movement Speed",
+        "Movement Function",
+        "Shutter Function",
+        "Shutter",
+        "Dimmer",
+        "White1",
+        "White2",
+        "White3",
+        "White4",
+        "White5",
+        "White6",
+        "Control"
+      ]
+    },
+    {
+      "name": "18-channel",
+      "shortName": "18ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt1",
+        "Tilt1 fine",
+        "Tilt2",
+        "Tilt2 fine",
+        "Movement Speed",
+        "Movement Function",
+        "Shutter Function",
+        "Shutter",
+        "Dimmer",
+        "White1",
+        "White2",
+        "White3",
+        "White4",
+        "White5",
+        "White6",
+        "Control"
+      ]
+    },
+    {
+      "name": "14-channel",
+      "shortName": "14ch",
+      "channels": [
+        "Pan",
+        "Tilt1",
+        "Tilt2",
+        "Movement Speed",
+        "Movement Function",
+        "Shutter (2)",
+        "Dimmer",
+        "White1",
+        "White2",
+        "White3",
+        "White4",
+        "White5",
+        "White6",
+        "Control"
+      ]
+    },
+    {
+      "name": "17-channel",
+      "shortName": "17ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt1",
+        "Tilt1 fine",
+        "Tilt2",
+        "Tilt2 fine",
+        "Movement Speed",
+        "Movement Function",
+        "Shutter (2)",
+        "Dimmer",
+        "White1",
+        "White2",
+        "White3",
+        "White4",
+        "White5",
+        "White6",
+        "Control"
+      ]
+    }
+  ]
+}

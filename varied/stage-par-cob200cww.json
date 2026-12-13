@@ -1,0 +1,133 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Stage PAR COB200CWW",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 200,
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Macro": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "Dimming Mode"
+        },
+        {
+          "dmxRange": [
+            6,
+            180
+          ],
+          "type": "Effect",
+          "effectName": "Auto Start Macros 01-07"
+        },
+        {
+          "dmxRange": [
+            181,
+            205
+          ],
+          "type": "Effect",
+          "effectName": "Sound Mode 01",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            206,
+            230
+          ],
+          "type": "Effect",
+          "effectName": "Sound Mode 02",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            231,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Mode 03",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Dimmer/Speed/Sensitivity": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Cold White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Cold White"
+      }
+    },
+    "Warm White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Warm White"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "5-channel",
+      "shortName": "5ch",
+      "channels": [
+        "Macro",
+        "Dimmer/Speed/Sensitivity",
+        "Strobe",
+        "Cold White",
+        "Warm White"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Dynamo",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "JB Systems"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      170,
+      120,
+      380
+    ],
+    "power": 100,
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        11,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 180,
+      "tiltMax": 110
+    }
+  },
+  "availableChannels": {
+    "X (Pan)": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Y (Tilt)": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Shutter": {
+      "defaultValue": 11,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            8,
+            15
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            16,
+            131
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            132,
+            247
+          ],
+          "type": "Effect",
+          "effectName": "Gobo Shake"
+        },
+        {
+          "dmxRange": [
+            248,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Gobo": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            11
+          ],
+          "type": "Effect",
+          "effectName": "Open"
+        },
+        {
+          "dmxRange": [
+            12,
+            23
+          ],
+          "type": "Effect",
+          "effectName": "S-Star6"
+        },
+        {
+          "dmxRange": [
+            24,
+            34
+          ],
+          "type": "Effect",
+          "effectName": "S-Wossit"
+        },
+        {
+          "dmxRange": [
+            35,
+            46
+          ],
+          "type": "Effect",
+          "effectName": "S-COMSCGB05"
+        },
+        {
+          "dmxRange": [
+            47,
+            58
+          ],
+          "type": "Effect",
+          "effectName": "S-Petals2"
+        },
+        {
+          "dmxRange": [
+            59,
+            69
+          ],
+          "type": "Effect",
+          "effectName": "S-DJ_010"
+        },
+        {
+          "dmxRange": [
+            70,
+            81
+          ],
+          "type": "Effect",
+          "effectName": "S-4BeamColor"
+        },
+        {
+          "dmxRange": [
+            82,
+            93
+          ],
+          "type": "Effect",
+          "effectName": "S-Holes2"
+        },
+        {
+          "dmxRange": [
+            94,
+            104
+          ],
+          "type": "Effect",
+          "effectName": "S-Star9"
+        },
+        {
+          "dmxRange": [
+            105,
+            116
+          ],
+          "type": "Effect",
+          "effectName": "S-COMSCGB08"
+        },
+        {
+          "dmxRange": [
+            117,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "S-DJSCEXGB04"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "RLoop"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "X (Pan)",
+        "Y (Tilt)",
+        "Shutter",
+        "Gobo"
+      ]
+    }
+  ]
+}

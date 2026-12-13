@@ -1,0 +1,417 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Halo - 25Ch",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 540,
+      "tiltMax": 270
+    }
+  },
+  "availableChannels": {
+    "Shutter": {
+      "defaultValue": 1,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            2
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            3,
+            128
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            129,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Zoom": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom linear"
+      }
+    },
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Reset": {
+      "defaultValue": 24,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            49
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            50,
+            70
+          ],
+          "type": "Maintenance",
+          "comment": "Reset Pan"
+        },
+        {
+          "dmxRange": [
+            71,
+            90
+          ],
+          "type": "Maintenance",
+          "comment": "Reset Tilt"
+        },
+        {
+          "dmxRange": [
+            91,
+            110
+          ],
+          "type": "Maintenance",
+          "comment": "Reset Zoom"
+        },
+        {
+          "dmxRange": [
+            111,
+            199
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            200,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Reset System"
+        }
+      ]
+    },
+    "LED Function": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            11,
+            80
+          ],
+          "type": "Effect",
+          "effectName": "Color Change"
+        },
+        {
+          "dmxRange": [
+            81,
+            123
+          ],
+          "type": "Effect",
+          "effectName": "Color Effect 01"
+        },
+        {
+          "dmxRange": [
+            124,
+            166
+          ],
+          "type": "Effect",
+          "effectName": "Color Effect 02"
+        },
+        {
+          "dmxRange": [
+            167,
+            209
+          ],
+          "type": "Effect",
+          "effectName": "Color Effect 03"
+        },
+        {
+          "dmxRange": [
+            210,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Effect 04"
+        }
+      ]
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "Color Mix": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Color Mix"
+      }
+    },
+    "LED Dark Time": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "LED Dark Time"
+      }
+    },
+    "LED Dark to Bright Time": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "LED Dark to Bright Time"
+      }
+    },
+    "LED Bright to Dark Time": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "LED Bright to Dark Time"
+      }
+    },
+    "LED Bright Time": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "LED Bright Time"
+      }
+    },
+    "P/T Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "Backlight Shutter": {
+      "defaultValue": 1,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            2
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            3,
+            128
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            129,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Backlight Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Backlight LED Function": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            11,
+            80
+          ],
+          "type": "Effect",
+          "effectName": "Color Change"
+        },
+        {
+          "dmxRange": [
+            81,
+            123
+          ],
+          "type": "Effect",
+          "effectName": "Color Effect 01"
+        },
+        {
+          "dmxRange": [
+            124,
+            166
+          ],
+          "type": "Effect",
+          "effectName": "Color Effect 02"
+        },
+        {
+          "dmxRange": [
+            167,
+            209
+          ],
+          "type": "Effect",
+          "effectName": "Color Effect 03"
+        },
+        {
+          "dmxRange": [
+            210,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Effect 04"
+        }
+      ]
+    },
+    "Backlight Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Backlight Red"
+      }
+    },
+    "Backlight Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Backlight Green"
+      }
+    },
+    "Backlight Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Backlight Blue"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "25-channel",
+      "shortName": "25ch",
+      "channels": [
+        "Shutter",
+        "Dimmer",
+        "Zoom",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Reset",
+        "LED Function",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Mix",
+        "LED Dark Time",
+        "LED Dark to Bright Time",
+        "LED Bright to Dark Time",
+        "LED Bright Time",
+        "P/T Speed",
+        "Backlight Shutter",
+        "Backlight Dimmer",
+        "Backlight LED Function",
+        "Backlight Red",
+        "Backlight Green",
+        "Backlight Blue"
+      ]
+    }
+  ]
+}

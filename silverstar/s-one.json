@@ -1,0 +1,779 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "S-ONE",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "SilverStar"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 635,
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Dimmer": {
+      "fineChannelAliases": [
+        "Dimmer fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Red": {
+      "fineChannelAliases": [
+        "Red fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "fineChannelAliases": [
+        "Green fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "fineChannelAliases": [
+        "Blue fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Amber": {
+      "fineChannelAliases": [
+        "Amber fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Amber"
+      }
+    },
+    "Lime": {
+      "fineChannelAliases": [
+        "Lime fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Lime"
+      }
+    },
+    "Cyan": {
+      "fineChannelAliases": [
+        "Cyan fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Cyan"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 9,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            10,
+            99
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            100,
+            109
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            110,
+            179
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            180,
+            189
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            190,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Barndoor Top": {
+      "fineChannelAliases": [
+        "Barndoor Top fine"
+      ],
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Barndoor Top"
+        }
+      ]
+    },
+    "Barndoor Bottom": {
+      "fineChannelAliases": [
+        "Barndoor Bottom fine"
+      ],
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Barndoor Bottom"
+        }
+      ]
+    },
+    "Tilt Movement Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "Preset Color": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            11,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Preset Color"
+        }
+      ]
+    },
+    "CCT": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            10,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "1800K to 10000K"
+        }
+      ]
+    },
+    "GN Saturation": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            11,
+            29
+          ],
+          "type": "Effect",
+          "effectName": "Full Minus Green"
+        },
+        {
+          "dmxRange": [
+            30,
+            69
+          ],
+          "type": "Effect",
+          "effectName": "-99% to -1%"
+        },
+        {
+          "dmxRange": [
+            70,
+            129
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            130,
+            189
+          ],
+          "type": "Effect",
+          "effectName": "1% to 99%"
+        },
+        {
+          "dmxRange": [
+            190,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Full Plus Green"
+        }
+      ]
+    },
+    "Auto": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            40
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            41,
+            50
+          ],
+          "type": "Effect",
+          "effectName": "Auto 01"
+        },
+        {
+          "dmxRange": [
+            51,
+            60
+          ],
+          "type": "Effect",
+          "effectName": "Auto 02"
+        },
+        {
+          "dmxRange": [
+            61,
+            70
+          ],
+          "type": "Effect",
+          "effectName": "Auto 03"
+        },
+        {
+          "dmxRange": [
+            71,
+            80
+          ],
+          "type": "Effect",
+          "effectName": "Auto 04"
+        },
+        {
+          "dmxRange": [
+            81,
+            90
+          ],
+          "type": "Effect",
+          "effectName": "Auto 05"
+        },
+        {
+          "dmxRange": [
+            91,
+            100
+          ],
+          "type": "Effect",
+          "effectName": "Auto 06"
+        },
+        {
+          "dmxRange": [
+            101,
+            110
+          ],
+          "type": "Effect",
+          "effectName": "Auto 07"
+        },
+        {
+          "dmxRange": [
+            111,
+            120
+          ],
+          "type": "Effect",
+          "effectName": "Auto 08"
+        },
+        {
+          "dmxRange": [
+            121,
+            130
+          ],
+          "type": "Effect",
+          "effectName": "Auto 09"
+        },
+        {
+          "dmxRange": [
+            131,
+            140
+          ],
+          "type": "Effect",
+          "effectName": "Auto 10"
+        },
+        {
+          "dmxRange": [
+            141,
+            150
+          ],
+          "type": "Effect",
+          "effectName": "Custom 01"
+        },
+        {
+          "dmxRange": [
+            151,
+            160
+          ],
+          "type": "Effect",
+          "effectName": "Custom 02"
+        },
+        {
+          "dmxRange": [
+            161,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Auto Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Control": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            11,
+            20
+          ],
+          "type": "Effect",
+          "effectName": "Blackout while moving"
+        },
+        {
+          "dmxRange": [
+            21,
+            30
+          ],
+          "type": "Effect",
+          "effectName": "Blackout while moving Off"
+        },
+        {
+          "dmxRange": [
+            31,
+            40
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            41,
+            50
+          ],
+          "type": "Effect",
+          "effectName": "Tilt Invert On"
+        },
+        {
+          "dmxRange": [
+            51,
+            60
+          ],
+          "type": "Effect",
+          "effectName": "Tilt Invert Off"
+        },
+        {
+          "dmxRange": [
+            61,
+            70
+          ],
+          "type": "Effect",
+          "effectName": "Studio"
+        },
+        {
+          "dmxRange": [
+            71,
+            80
+          ],
+          "type": "Effect",
+          "effectName": "Power"
+        },
+        {
+          "dmxRange": [
+            81,
+            90
+          ],
+          "type": "Effect",
+          "effectName": "Live"
+        },
+        {
+          "dmxRange": [
+            91,
+            100
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Speed Off"
+        },
+        {
+          "dmxRange": [
+            101,
+            110
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Speed Halogen"
+        },
+        {
+          "dmxRange": [
+            111,
+            120
+          ],
+          "type": "Effect",
+          "effectName": "Linear"
+        },
+        {
+          "dmxRange": [
+            121,
+            130
+          ],
+          "type": "Effect",
+          "effectName": "Square Law"
+        },
+        {
+          "dmxRange": [
+            131,
+            140
+          ],
+          "type": "Effect",
+          "effectName": "Inverse Square Law"
+        },
+        {
+          "dmxRange": [
+            141,
+            150
+          ],
+          "type": "Effect",
+          "effectName": "S-Curve"
+        },
+        {
+          "dmxRange": [
+            151,
+            160
+          ],
+          "type": "Effect",
+          "effectName": "1200Hz"
+        },
+        {
+          "dmxRange": [
+            161,
+            170
+          ],
+          "type": "Effect",
+          "effectName": "2400Hz"
+        },
+        {
+          "dmxRange": [
+            171,
+            180
+          ],
+          "type": "Effect",
+          "effectName": "4000Hz"
+        },
+        {
+          "dmxRange": [
+            181,
+            190
+          ],
+          "type": "Effect",
+          "effectName": "6000Hz"
+        },
+        {
+          "dmxRange": [
+            191,
+            200
+          ],
+          "type": "Effect",
+          "effectName": "25000Hz"
+        },
+        {
+          "dmxRange": [
+            201,
+            210
+          ],
+          "type": "Maintenance",
+          "comment": "All Reset"
+        },
+        {
+          "dmxRange": [
+            211,
+            220
+          ],
+          "type": "Maintenance",
+          "comment": "Motor Reset"
+        },
+        {
+          "dmxRange": [
+            221,
+            230
+          ],
+          "type": "Maintenance",
+          "comment": "Power On Motor Reset"
+        },
+        {
+          "dmxRange": [
+            231,
+            240
+          ],
+          "type": "Maintenance",
+          "comment": "Power Off Motor Reset"
+        },
+        {
+          "dmxRange": [
+            241,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Hue": {
+      "fineChannelAliases": [
+        "Hue fine"
+      ],
+      "capability": {
+        "type": "Effect",
+        "effectName": "Hue"
+      }
+    },
+    "Saturation": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Saturation"
+      }
+    },
+    "Magenta": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Magenta"
+      }
+    },
+    "Yellow": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Yellow"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "11-channel",
+      "shortName": "11ch",
+      "channels": [
+        "Tilt",
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime",
+        "Cyan",
+        "Strobe",
+        "Barndoor Top",
+        "Barndoor Bottom"
+      ]
+    },
+    {
+      "name": "20-channel",
+      "shortName": "20ch",
+      "channels": [
+        "Tilt",
+        "Tilt fine",
+        "Tilt Movement Speed",
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime",
+        "Cyan",
+        "Preset Color",
+        "CCT",
+        "GN Saturation",
+        "Auto",
+        "Auto Speed",
+        "Strobe",
+        "Barndoor Top",
+        "Barndoor Bottom",
+        "Control"
+      ]
+    },
+    {
+      "name": "28-channel",
+      "shortName": "28ch",
+      "channels": [
+        "Tilt",
+        "Tilt fine",
+        "Tilt Movement Speed",
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Amber",
+        "Amber fine",
+        "Lime",
+        "Lime fine",
+        "Cyan",
+        "Cyan fine",
+        "Preset Color",
+        "CCT",
+        "GN Saturation",
+        "Auto",
+        "Auto Speed",
+        "Strobe",
+        "Barndoor Top",
+        "Barndoor Top fine",
+        "Barndoor Bottom",
+        "Barndoor Bottom fine",
+        "Control"
+      ]
+    },
+    {
+      "name": "14-channel",
+      "shortName": "14ch",
+      "channels": [
+        "Tilt",
+        "Tilt fine",
+        "Tilt Movement Speed",
+        "Dimmer",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "Preset Color",
+        "CCT",
+        "GN Saturation",
+        "Strobe",
+        "Barndoor Top",
+        "Barndoor Bottom",
+        "Control"
+      ]
+    },
+    {
+      "name": "16-channel",
+      "shortName": "16ch",
+      "channels": [
+        "Tilt",
+        "Tilt fine",
+        "Tilt Movement Speed",
+        "Dimmer",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Preset Color",
+        "CCT",
+        "GN Saturation",
+        "Auto",
+        "Auto Speed",
+        "Strobe",
+        "Barndoor Top",
+        "Barndoor Bottom",
+        "Control"
+      ]
+    }
+  ]
+}

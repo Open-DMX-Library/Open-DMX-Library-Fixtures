@@ -1,0 +1,267 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LED Beam 4x25 Moving Head Light",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 150,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 540,
+      "tiltMax": 190
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Pan/Tilt Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "White 1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White 1"
+      }
+    },
+    "White 2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White 2"
+      }
+    },
+    "White 3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White 3"
+      }
+    },
+    "White 4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White 4"
+      }
+    },
+    "Dial Control Speed": {
+      "defaultValue": 65,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            130
+          ],
+          "type": "Effect",
+          "effectName": "Manual"
+        },
+        {
+          "dmxRange": [
+            131,
+            190
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            191,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        }
+      ]
+    },
+    "Color Wheel Control Speed": {
+      "defaultValue": 65,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            130
+          ],
+          "type": "Effect",
+          "effectName": "Manual"
+        },
+        {
+          "dmxRange": [
+            131,
+            190
+          ],
+          "type": "Effect",
+          "effectName": "Automatic"
+        },
+        {
+          "dmxRange": [
+            191,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Reset": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        }
+      ]
+    },
+    "Auto/Voice": {
+      "defaultValue": 65,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            130
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode"
+        },
+        {
+          "dmxRange": [
+            131,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Voice Mode"
+        }
+      ]
+    },
+    "Auto/Voice Speed/Sensitivity": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "14-channel",
+      "shortName": "14ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "White 1",
+        "White 2",
+        "White 3",
+        "White 4",
+        "Dial Control Speed",
+        "Color Wheel Control Speed",
+        "Reset"
+      ]
+    },
+    {
+      "name": "16-channel",
+      "shortName": "16ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "White 1",
+        "White 2",
+        "White 3",
+        "White 4",
+        "Color Wheel Control Speed",
+        "Dial Control Speed",
+        "Auto/Voice",
+        "Auto/Voice Speed/Sensitivity",
+        "Reset"
+      ]
+    }
+  ]
+}

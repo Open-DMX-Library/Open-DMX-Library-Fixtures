@@ -1,0 +1,619 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Beam 230 FYI Light",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 230,
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Pan/Tilt Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "Frost": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Frost"
+        }
+      ]
+    },
+    "Shutter": {
+      "defaultValue": 255,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            1,
+            50
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            51,
+            240
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            241,
+            249
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            250,
+            252
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            253,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Color Wheel": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            8,
+            15
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            16,
+            23
+          ],
+          "type": "ColorPreset",
+          "comment": "Orange",
+          "colors": [
+            "#ff3f00"
+          ]
+        },
+        {
+          "dmxRange": [
+            24,
+            31
+          ],
+          "type": "ColorPreset",
+          "comment": "Light Green",
+          "colors": [
+            "#00ff7f"
+          ]
+        },
+        {
+          "dmxRange": [
+            32,
+            39
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            40,
+            47
+          ],
+          "type": "ColorPreset",
+          "comment": "Very Light Blue",
+          "colors": [
+            "#00ffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            48,
+            55
+          ],
+          "type": "ColorPreset",
+          "comment": "Light Blue",
+          "colors": [
+            "#007fff"
+          ]
+        },
+        {
+          "dmxRange": [
+            56,
+            63
+          ],
+          "type": "ColorPreset",
+          "comment": "Pink",
+          "colors": [
+            "#ff0080"
+          ]
+        },
+        {
+          "dmxRange": [
+            64,
+            71
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow",
+          "colors": [
+            "#ffff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            72,
+            79
+          ],
+          "type": "ColorPreset",
+          "comment": "Magenta",
+          "colors": [
+            "#ff00ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            80,
+            87
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            88,
+            95
+          ],
+          "type": "ColorPreset",
+          "comment": "CTO 3000K",
+          "colors": [
+            "#ffb16e"
+          ]
+        },
+        {
+          "dmxRange": [
+            96,
+            103
+          ],
+          "type": "ColorPreset",
+          "comment": "CTO 2300K",
+          "colors": [
+            "#ff9732"
+          ]
+        },
+        {
+          "dmxRange": [
+            104,
+            111
+          ],
+          "type": "ColorPreset",
+          "comment": "CTB",
+          "colors": [
+            "#dde6ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            112,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        }
+      ]
+    },
+    "Empty": {
+      "capability": {
+        "type": "NoFunction"
+      }
+    },
+    "Gobo Wheel": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            6
+          ],
+          "type": "Effect",
+          "effectName": "GOpen"
+        },
+        {
+          "dmxRange": [
+            7,
+            13
+          ],
+          "type": "Effect",
+          "effectName": "GOpen7"
+        },
+        {
+          "dmxRange": [
+            14,
+            20
+          ],
+          "type": "Effect",
+          "effectName": "GOpen6"
+        },
+        {
+          "dmxRange": [
+            21,
+            27
+          ],
+          "type": "Effect",
+          "effectName": "GOpen5"
+        },
+        {
+          "dmxRange": [
+            28,
+            34
+          ],
+          "type": "Effect",
+          "effectName": "GOpen4"
+        },
+        {
+          "dmxRange": [
+            35,
+            41
+          ],
+          "type": "Effect",
+          "effectName": "GOpen3"
+        },
+        {
+          "dmxRange": [
+            42,
+            48
+          ],
+          "type": "Effect",
+          "effectName": "GOpen2"
+        },
+        {
+          "dmxRange": [
+            49,
+            55
+          ],
+          "type": "Effect",
+          "effectName": "GFanBar"
+        },
+        {
+          "dmxRange": [
+            56,
+            62
+          ],
+          "type": "Effect",
+          "effectName": "GTriangle4"
+        },
+        {
+          "dmxRange": [
+            63,
+            69
+          ],
+          "type": "Effect",
+          "effectName": "GCross"
+        },
+        {
+          "dmxRange": [
+            70,
+            76
+          ],
+          "type": "Effect",
+          "effectName": "GPS700GB02W3"
+        },
+        {
+          "dmxRange": [
+            77,
+            83
+          ],
+          "type": "Effect",
+          "effectName": "GWorms"
+        },
+        {
+          "dmxRange": [
+            84,
+            90
+          ],
+          "type": "Effect",
+          "effectName": "GSun5"
+        },
+        {
+          "dmxRange": [
+            91,
+            97
+          ],
+          "type": "Effect",
+          "effectName": "GSplat"
+        },
+        {
+          "dmxRange": [
+            98,
+            104
+          ],
+          "type": "Effect",
+          "effectName": "GHoles4"
+        },
+        {
+          "dmxRange": [
+            105,
+            111
+          ],
+          "type": "Effect",
+          "effectName": "GHoles2"
+        },
+        {
+          "dmxRange": [
+            112,
+            118
+          ],
+          "type": "Effect",
+          "effectName": "GBarVertical"
+        },
+        {
+          "dmxRange": [
+            119,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "GBarHorizontal"
+        },
+        {
+          "dmxRange": [
+            128,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        }
+      ]
+    },
+    "Focus": {
+      "defaultValue": 128,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Focus"
+      }
+    },
+    "Prism": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "No prism"
+        },
+        {
+          "dmxRange": [
+            32,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Prism 8F"
+        }
+      ]
+    },
+    "Prism Rotation": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Index"
+        },
+        {
+          "dmxRange": [
+            128,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        }
+      ]
+    },
+    "Lamp": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            101
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            102,
+            102
+          ],
+          "type": "Effect",
+          "effectName": "Lamp off"
+        },
+        {
+          "dmxRange": [
+            103,
+            152
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            153,
+            153
+          ],
+          "type": "Effect",
+          "effectName": "Lamp on"
+        },
+        {
+          "dmxRange": [
+            154,
+            254
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            255,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "16-channel",
+      "shortName": "16ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Frost",
+        "Shutter",
+        "Dimmer",
+        "Color Wheel",
+        "Empty",
+        "Gobo Wheel",
+        "Empty",
+        "Focus",
+        "Prism",
+        "Prism Rotation",
+        "Lamp"
+      ]
+    }
+  ]
+}

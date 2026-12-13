@@ -1,0 +1,926 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "VEGA-800",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "ELAN"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        38,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Pan/Tilt Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Dimmer": {
+      "fineChannelAliases": [
+        "Dimmer fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Hue": {
+      "fineChannelAliases": [
+        "Hue fine"
+      ],
+      "capability": {
+        "type": "Effect",
+        "effectName": "Hue"
+      }
+    },
+    "Saturation": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Saturation"
+      }
+    },
+    "CCT": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            10,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "1800K - 10000K"
+        }
+      ]
+    },
+    "Strobe": {
+      "defaultValue": 9,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            10,
+            99
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            100,
+            109
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            110,
+            179
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            180,
+            189
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            190,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Zoom": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom"
+      }
+    },
+    "Ring Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Ring Red"
+      }
+    },
+    "Ring Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Ring Green"
+      }
+    },
+    "Ring Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Ring Blue"
+      }
+    },
+    "Ring Color Presets": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            10,
+            174
+          ],
+          "type": "Effect",
+          "effectName": "Color Selection"
+        },
+        {
+          "dmxRange": [
+            175,
+            179
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            180,
+            248
+          ],
+          "type": "Effect",
+          "effectName": "Stop Color FX"
+        },
+        {
+          "dmxRange": [
+            249,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Ring Color FX": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            10,
+            23
+          ],
+          "type": "Effect",
+          "effectName": "Macro 01"
+        },
+        {
+          "dmxRange": [
+            24,
+            37
+          ],
+          "type": "Effect",
+          "effectName": "Macro 02"
+        },
+        {
+          "dmxRange": [
+            38,
+            51
+          ],
+          "type": "Effect",
+          "effectName": "Macro 03"
+        },
+        {
+          "dmxRange": [
+            52,
+            65
+          ],
+          "type": "Effect",
+          "effectName": "Macro 04"
+        },
+        {
+          "dmxRange": [
+            66,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "Macro 05"
+        },
+        {
+          "dmxRange": [
+            80,
+            93
+          ],
+          "type": "Effect",
+          "effectName": "Macro 06"
+        },
+        {
+          "dmxRange": [
+            94,
+            107
+          ],
+          "type": "Effect",
+          "effectName": "Macro 07"
+        },
+        {
+          "dmxRange": [
+            108,
+            121
+          ],
+          "type": "Effect",
+          "effectName": "Macro 08"
+        },
+        {
+          "dmxRange": [
+            122,
+            135
+          ],
+          "type": "Effect",
+          "effectName": "Macro 09"
+        },
+        {
+          "dmxRange": [
+            136,
+            149
+          ],
+          "type": "Effect",
+          "effectName": "Macro 10"
+        },
+        {
+          "dmxRange": [
+            150,
+            163
+          ],
+          "type": "Effect",
+          "effectName": "Macro 11"
+        },
+        {
+          "dmxRange": [
+            164,
+            177
+          ],
+          "type": "Effect",
+          "effectName": "Macro 12"
+        },
+        {
+          "dmxRange": [
+            178,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Macro 13"
+        },
+        {
+          "dmxRange": [
+            192,
+            205
+          ],
+          "type": "Effect",
+          "effectName": "Macro 14"
+        },
+        {
+          "dmxRange": [
+            206,
+            219
+          ],
+          "type": "Effect",
+          "effectName": "Macro 15"
+        },
+        {
+          "dmxRange": [
+            220,
+            233
+          ],
+          "type": "Effect",
+          "effectName": "Macro 16"
+        },
+        {
+          "dmxRange": [
+            234,
+            247
+          ],
+          "type": "Effect",
+          "effectName": "Macro 17"
+        },
+        {
+          "dmxRange": [
+            248,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Ring Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Ring Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Control": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            11,
+            20
+          ],
+          "type": "Effect",
+          "effectName": "Blackout while moving"
+        },
+        {
+          "dmxRange": [
+            21,
+            30
+          ],
+          "type": "Effect",
+          "effectName": "Blackout while moving Off"
+        },
+        {
+          "dmxRange": [
+            31,
+            40
+          ],
+          "type": "Effect",
+          "effectName": "Pan Invert"
+        },
+        {
+          "dmxRange": [
+            41,
+            50
+          ],
+          "type": "Effect",
+          "effectName": "Tilt Invert"
+        },
+        {
+          "dmxRange": [
+            51,
+            60
+          ],
+          "type": "Effect",
+          "effectName": "Pan/Tilt Off"
+        },
+        {
+          "dmxRange": [
+            61,
+            70
+          ],
+          "type": "Effect",
+          "effectName": "Live"
+        },
+        {
+          "dmxRange": [
+            71,
+            80
+          ],
+          "type": "Effect",
+          "effectName": "Studio"
+        },
+        {
+          "dmxRange": [
+            81,
+            90
+          ],
+          "type": "Effect",
+          "effectName": "Power"
+        },
+        {
+          "dmxRange": [
+            91,
+            100
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            101,
+            110
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Off"
+        },
+        {
+          "dmxRange": [
+            111,
+            120
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer DIM4"
+        },
+        {
+          "dmxRange": [
+            121,
+            150
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            151,
+            160
+          ],
+          "type": "Effect",
+          "effectName": "1200Hz"
+        },
+        {
+          "dmxRange": [
+            161,
+            170
+          ],
+          "type": "Effect",
+          "effectName": "2400Hz"
+        },
+        {
+          "dmxRange": [
+            171,
+            180
+          ],
+          "type": "Effect",
+          "effectName": "4000Hz"
+        },
+        {
+          "dmxRange": [
+            181,
+            190
+          ],
+          "type": "Effect",
+          "effectName": "6000Hz"
+        },
+        {
+          "dmxRange": [
+            191,
+            200
+          ],
+          "type": "Effect",
+          "effectName": "25000Hz"
+        },
+        {
+          "dmxRange": [
+            201,
+            210
+          ],
+          "type": "Maintenance",
+          "comment": "All Reset"
+        },
+        {
+          "dmxRange": [
+            211,
+            220
+          ],
+          "type": "Maintenance",
+          "comment": "Pan/Tilt Reset"
+        },
+        {
+          "dmxRange": [
+            221,
+            230
+          ],
+          "type": "Maintenance",
+          "comment": "Zoom Reset"
+        },
+        {
+          "dmxRange": [
+            231,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Red": {
+      "fineChannelAliases": [
+        "Red fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "fineChannelAliases": [
+        "Green fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "fineChannelAliases": [
+        "Blue fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Lime": {
+      "fineChannelAliases": [
+        "Lime fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Lime"
+      }
+    },
+    "Preset Color": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            11,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Preset Color"
+        }
+      ]
+    },
+    "Effect": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            11,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Effect Selection"
+        }
+      ]
+    },
+    "Auto Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Cyan": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Cyan"
+      }
+    },
+    "Magenta": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Magenta"
+      }
+    },
+    "Yellow": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Yellow"
+      }
+    },
+    "1. Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Red"
+      }
+    },
+    "1. Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Green"
+      }
+    },
+    "1. Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Blue"
+      }
+    },
+    "1. Lime": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Lime"
+      }
+    },
+    "2. Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Red"
+      }
+    },
+    "2. Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Green"
+      }
+    },
+    "2. Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Blue"
+      }
+    },
+    "2. Lime": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Lime"
+      }
+    },
+    "3. Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Red"
+      }
+    },
+    "3. Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Green"
+      }
+    },
+    "3. Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Blue"
+      }
+    },
+    "3. Lime": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Lime"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "20-channel",
+      "shortName": "20ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "CCT",
+        "Strobe",
+        "Zoom",
+        "Ring Red",
+        "Ring Green",
+        "Ring Blue",
+        "Ring Color Presets",
+        "Ring Color FX",
+        "Ring Speed",
+        "Ring Dimmer",
+        "Control"
+      ]
+    },
+    {
+      "name": "18-channel",
+      "shortName": "18ch",
+      "channels": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Dimmer",
+        "Strobe",
+        "Zoom",
+        "Ring Red",
+        "Ring Green",
+        "Ring Blue",
+        "Ring Color Presets",
+        "Ring Color FX",
+        "Ring Speed",
+        "Ring Dimmer",
+        "Control"
+      ]
+    },
+    {
+      "name": "22-channel",
+      "shortName": "22ch",
+      "channels": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Dimmer",
+        "Strobe",
+        "Preset Color",
+        "CCT",
+        "Effect",
+        "Auto Speed",
+        "Zoom",
+        "Ring Red",
+        "Ring Green",
+        "Ring Blue",
+        "Ring Color Presets",
+        "Ring Color FX",
+        "Ring Speed",
+        "Ring Dimmer",
+        "Control"
+      ]
+    },
+    {
+      "name": "29-channel",
+      "shortName": "29ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Lime",
+        "Lime fine",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "Preset Color",
+        "CCT",
+        "Effect",
+        "Auto Speed",
+        "Zoom",
+        "Ring Red",
+        "Ring Green",
+        "Ring Blue",
+        "Ring Color Presets",
+        "Ring Color FX",
+        "Ring Speed",
+        "Ring Dimmer",
+        "Control"
+      ]
+    },
+    {
+      "name": "23-channel",
+      "shortName": "23ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Dimmer",
+        "Strobe",
+        "Preset Color",
+        "CCT",
+        "Effect",
+        "Auto Speed",
+        "Zoom",
+        "Ring Red",
+        "Ring Green",
+        "Ring Blue",
+        "Ring Color Presets",
+        "Ring Color FX",
+        "Ring Speed",
+        "Ring Dimmer",
+        "Control"
+      ]
+    },
+    {
+      "name": "28-channel",
+      "shortName": "28ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Zoom",
+        "Ring Red",
+        "Ring Green",
+        "Ring Blue",
+        "Ring Color Presets",
+        "Ring Color FX",
+        "Ring Speed",
+        "Ring Dimmer",
+        "Control",
+        "Dimmer",
+        "Strobe",
+        "1. Red",
+        "1. Green",
+        "1. Blue",
+        "1. Lime",
+        "2. Red",
+        "2. Green",
+        "2. Blue",
+        "2. Lime",
+        "3. Red",
+        "3. Green",
+        "3. Blue",
+        "3. Lime"
+      ]
+    }
+  ]
+}

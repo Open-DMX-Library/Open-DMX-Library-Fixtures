@@ -1,0 +1,162 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "PARC-100E_WWS",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "IMG Stage Line"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      350,
+      370,
+      180
+    ],
+    "power": 100,
+    "bulb": {
+      "type": "led",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        60,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "LED Response Time": {
+      "defaultValue": 10,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            20
+          ],
+          "type": "Effect",
+          "effectName": "DR-0"
+        },
+        {
+          "dmxRange": [
+            21,
+            40
+          ],
+          "type": "Effect",
+          "effectName": "DR-1"
+        },
+        {
+          "dmxRange": [
+            41,
+            60
+          ],
+          "type": "Effect",
+          "effectName": "DR-2"
+        },
+        {
+          "dmxRange": [
+            61,
+            80
+          ],
+          "type": "Effect",
+          "effectName": "DR-3"
+        },
+        {
+          "dmxRange": [
+            81,
+            100
+          ],
+          "type": "Effect",
+          "effectName": "DR-4"
+        },
+        {
+          "dmxRange": [
+            101,
+            149
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            150,
+            155
+          ],
+          "type": "Effect",
+          "effectName": "Power Limitation Off"
+        },
+        {
+          "dmxRange": [
+            156,
+            199
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            200,
+            205
+          ],
+          "type": "Effect",
+          "effectName": "Power Limitation On"
+        },
+        {
+          "dmxRange": [
+            206,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "1-channel",
+      "shortName": "1ch",
+      "channels": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "3-channel",
+      "shortName": "3ch",
+      "channels": [
+        "Dimmer",
+        "Strobe",
+        "LED Response Time"
+      ]
+    }
+  ]
+}

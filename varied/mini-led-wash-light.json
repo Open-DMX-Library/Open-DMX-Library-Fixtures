@@ -1,0 +1,391 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Mini LED Wash Light",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "type": "led",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 540,
+      "tiltMax": 180
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Pan/Tilt Speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Shutter & Strobe": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            10,
+            249
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "Motor Auto/Sound": {
+      "defaultValue": 14,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            28
+          ],
+          "type": "Effect",
+          "effectName": "Use in Other Channel"
+        },
+        {
+          "dmxRange": [
+            29,
+            57
+          ],
+          "type": "Effect",
+          "effectName": "Motor Auto SH 3"
+        },
+        {
+          "dmxRange": [
+            58,
+            86
+          ],
+          "type": "Effect",
+          "effectName": "Motor Auto SH 2"
+        },
+        {
+          "dmxRange": [
+            87,
+            115
+          ],
+          "type": "Effect",
+          "effectName": "Motor Auto SH 1"
+        },
+        {
+          "dmxRange": [
+            116,
+            144
+          ],
+          "type": "Effect",
+          "effectName": "Motor Auto SH 0"
+        },
+        {
+          "dmxRange": [
+            145,
+            173
+          ],
+          "type": "Effect",
+          "effectName": "Motor Sound SH 3",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            174,
+            202
+          ],
+          "type": "Effect",
+          "effectName": "Motor Sound SH 2",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            203,
+            231
+          ],
+          "type": "Effect",
+          "effectName": "Motor Sound SH 1",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            232,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Motor Sound SH 0",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Motor Sound Sensitivity": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Sound Sensitivity",
+        "soundControlled": true
+      }
+    },
+    "LED Auto/Sound": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "Use in Other Channel"
+        },
+        {
+          "dmxRange": [
+            1,
+            7
+          ],
+          "type": "Effect",
+          "effectName": "LED Gradual Change"
+        },
+        {
+          "dmxRange": [
+            8,
+            39
+          ],
+          "type": "Effect",
+          "effectName": "LED Auto Effect 01"
+        },
+        {
+          "dmxRange": [
+            40,
+            74
+          ],
+          "type": "Effect",
+          "effectName": "LED Auto Effect 02"
+        },
+        {
+          "dmxRange": [
+            75,
+            108
+          ],
+          "type": "Effect",
+          "effectName": "LED Auto Effect 03"
+        },
+        {
+          "dmxRange": [
+            109,
+            140
+          ],
+          "type": "Effect",
+          "effectName": "LED Auto Effect 04"
+        },
+        {
+          "dmxRange": [
+            141,
+            168
+          ],
+          "type": "Effect",
+          "effectName": "LED Sound Effect 01",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            169,
+            197
+          ],
+          "type": "Effect",
+          "effectName": "LED Sound Effect 02",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            198,
+            226
+          ],
+          "type": "Effect",
+          "effectName": "LED Sound Effect 03",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            227,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "LED Sound Effect 04",
+          "soundControlled": true
+        }
+      ]
+    },
+    "LED Sound Sensitivity": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Sound Sensitivity",
+        "soundControlled": true
+      }
+    },
+    "Reset": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        }
+      ]
+    },
+    "Amber": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Amber"
+      }
+    },
+    "UV": {
+      "capability": {
+        "type": "Generic",
+        "comment": "UV"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "16-channel",
+      "shortName": "16ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Shutter & Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Motor Auto/Sound",
+        "Motor Sound Sensitivity",
+        "LED Auto/Sound",
+        "LED Sound Sensitivity",
+        "Reset"
+      ]
+    },
+    {
+      "name": "18-channel",
+      "shortName": "18ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Shutter & Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Motor Auto/Sound",
+        "Motor Sound Sensitivity",
+        "LED Auto/Sound",
+        "LED Sound Sensitivity",
+        "Reset"
+      ]
+    }
+  ]
+}

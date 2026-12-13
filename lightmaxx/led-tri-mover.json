@@ -1,0 +1,104 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LED Tri Mover",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "Lightmaxx"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      220,
+      340,
+      220
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Color Selection": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Color Selection"
+      }
+    },
+    "Color wheel rotation": {
+      "defaultValue": 65,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "No Rotation"
+        },
+        {
+          "dmxRange": [
+            10,
+            120
+          ],
+          "type": "Effect",
+          "effectName": "CW Rotation F-S"
+        },
+        {
+          "dmxRange": [
+            121,
+            134
+          ],
+          "type": "Effect",
+          "effectName": "No Rotation"
+        },
+        {
+          "dmxRange": [
+            135,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "CCW Rotation S-F"
+        }
+      ]
+    },
+    "Strobe": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "ShutterStrobe",
+        "shutterEffect": "Strobe",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Color Selection",
+        "Color wheel rotation",
+        "Strobe",
+        "Dimmer"
+      ]
+    }
+  ]
+}

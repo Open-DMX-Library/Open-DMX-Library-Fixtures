@@ -1,0 +1,948 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Eminere",
+  "categories": [
+    "Color Changer"
+  ],
+  "meta": {
+    "authors": [
+      "Anolis"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 85,
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        60,
+        100
+      ]
+    }
+  },
+  "availableChannels": {
+    "Red": {
+      "fineChannelAliases": [
+        "Red fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "fineChannelAliases": [
+        "Green fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "fineChannelAliases": [
+        "Blue fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "White": {
+      "fineChannelAliases": [
+        "White fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "Green Correction": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "Uncorrected White"
+        },
+        {
+          "dmxRange": [
+            1,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Minus Green to Uncorrected White"
+        },
+        {
+          "dmxRange": [
+            128,
+            128
+          ],
+          "type": "Effect",
+          "effectName": "Uncorrected White"
+        },
+        {
+          "dmxRange": [
+            129,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Uncorrected White to Plus Green"
+        }
+      ]
+    },
+    "Color Temperature Correction (CTC)": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "2700K"
+        },
+        {
+          "dmxRange": [
+            11,
+            20
+          ],
+          "type": "Effect",
+          "effectName": "3200K"
+        },
+        {
+          "dmxRange": [
+            21,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "1800K - 6500K"
+        }
+      ]
+    },
+    "Dimmer": {
+      "fineChannelAliases": [
+        "Dimmer fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Spcial Functions": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            2
+          ],
+          "type": "Effect",
+          "effectName": "Save Current DMX Values"
+        },
+        {
+          "dmxRange": [
+            3,
+            4
+          ],
+          "type": "Effect",
+          "effectName": "Show Saved Initial DMX Values"
+        },
+        {
+          "dmxRange": [
+            5,
+            6
+          ],
+          "type": "Effect",
+          "effectName": "Run Factory Demo Sequences"
+        },
+        {
+          "dmxRange": [
+            7,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Virtual Color Wheel": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            2
+          ],
+          "type": "Effect",
+          "effectName": "1800K"
+        },
+        {
+          "dmxRange": [
+            3,
+            4
+          ],
+          "type": "Effect",
+          "effectName": "2700K"
+        },
+        {
+          "dmxRange": [
+            5,
+            6
+          ],
+          "type": "Effect",
+          "effectName": "3200K"
+        },
+        {
+          "dmxRange": [
+            7,
+            8
+          ],
+          "type": "Effect",
+          "effectName": "4200K"
+        },
+        {
+          "dmxRange": [
+            9,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "5600K"
+        },
+        {
+          "dmxRange": [
+            11,
+            12
+          ],
+          "type": "Effect",
+          "effectName": "6500K"
+        },
+        {
+          "dmxRange": [
+            13,
+            13
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            14,
+            23
+          ],
+          "type": "Effect",
+          "effectName": "Color 01"
+        },
+        {
+          "dmxRange": [
+            24,
+            24
+          ],
+          "type": "ColorPreset",
+          "comment": "Cyan",
+          "colors": [
+            "#00ffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            25,
+            34
+          ],
+          "type": "Effect",
+          "effectName": "Color 02"
+        },
+        {
+          "dmxRange": [
+            35,
+            35
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            36,
+            45
+          ],
+          "type": "Effect",
+          "effectName": "Color 03"
+        },
+        {
+          "dmxRange": [
+            46,
+            46
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow",
+          "colors": [
+            "#ffff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            47,
+            56
+          ],
+          "type": "Effect",
+          "effectName": "Color 04"
+        },
+        {
+          "dmxRange": [
+            57,
+            57
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            58,
+            67
+          ],
+          "type": "Effect",
+          "effectName": "Color 05"
+        },
+        {
+          "dmxRange": [
+            68,
+            68
+          ],
+          "type": "ColorPreset",
+          "comment": "Magenta",
+          "colors": [
+            "#ff00ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            69,
+            78
+          ],
+          "type": "Effect",
+          "effectName": "Color 06"
+        },
+        {
+          "dmxRange": [
+            79,
+            79
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            80,
+            87
+          ],
+          "type": "Effect",
+          "effectName": "Rainbow Effect (with Fade Time)"
+        },
+        {
+          "dmxRange": [
+            88,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Rainbow Effect (without Fade Time)"
+        },
+        {
+          "dmxRange": [
+            96,
+            239
+          ],
+          "type": "Effect",
+          "effectName": "Color Effects"
+        },
+        {
+          "dmxRange": [
+            240,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Shutter/Strobe": {
+      "defaultValue": 240,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            31
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            32,
+            63
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            64,
+            95
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            96,
+            127
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            128,
+            159
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            160,
+            191
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            192,
+            223
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Reserved": {
+      "capability": {
+        "type": "NoFunction"
+      }
+    },
+    "White Color Selection": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "2700K - 6500K"
+        }
+      ]
+    },
+    "Warm White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Warm White"
+      }
+    },
+    "Cold White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Cold White"
+      }
+    },
+    "1. Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Red"
+      }
+    },
+    "1. Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Green"
+      }
+    },
+    "1. Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Blue"
+      }
+    },
+    "1. White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. White"
+      }
+    },
+    "2. Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Red"
+      }
+    },
+    "2. Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Green"
+      }
+    },
+    "2. Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Blue"
+      }
+    },
+    "2. White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. White"
+      }
+    },
+    "3. Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Red"
+      }
+    },
+    "3. Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Green"
+      }
+    },
+    "3. Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Blue"
+      }
+    },
+    "3. White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. White"
+      }
+    },
+    "4. Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Red"
+      }
+    },
+    "4. Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Green"
+      }
+    },
+    "4. Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Blue"
+      }
+    },
+    "4. White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. White"
+      }
+    },
+    "1. Warm White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Warm White"
+      }
+    },
+    "1. Cold White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Cold White"
+      }
+    },
+    "2. Warm White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Warm White"
+      }
+    },
+    "2. Cold White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Cold White"
+      }
+    },
+    "3. Warm White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Warm White"
+      }
+    },
+    "3. Cold White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Cold White"
+      }
+    },
+    "4. Warm White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Warm White"
+      }
+    },
+    "4. Cold White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Cold White"
+      }
+    },
+    "1. Dimmer": {
+      "fineChannelAliases": [
+        "1. Dimmer fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "2. Dimmer": {
+      "fineChannelAliases": [
+        "2. Dimmer fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "3. Dimmer": {
+      "fineChannelAliases": [
+        "3. Dimmer fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "4. Dimmer": {
+      "fineChannelAliases": [
+        "4. Dimmer fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Intensity"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "3-channel",
+      "shortName": "3ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "12-channel",
+      "shortName": "12ch",
+      "channels": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Green Correction",
+        "Color Temperature Correction (CTC)",
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    },
+    {
+      "name": "3-channel (2)",
+      "shortName": "3ch",
+      "channels": [
+        "Green Correction",
+        "Color Temperature Correction (CTC)",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    },
+    {
+      "name": "8-channel",
+      "shortName": "8ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Green Correction",
+        "Color Temperature Correction (CTC)",
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    },
+    {
+      "name": "15-channel",
+      "shortName": "15ch",
+      "channels": [
+        "Spcial Functions",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Green Correction",
+        "Color Temperature Correction (CTC)",
+        "Virtual Color Wheel",
+        "Shutter/Strobe",
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    },
+    {
+      "name": "1-channel",
+      "shortName": "1ch",
+      "channels": [
+        "Reserved"
+      ]
+    },
+    {
+      "name": "1-channel (2)",
+      "shortName": "1ch",
+      "channels": [
+        "Reserved"
+      ]
+    },
+    {
+      "name": "1-channel (3)",
+      "shortName": "1ch",
+      "channels": [
+        "Reserved"
+      ]
+    },
+    {
+      "name": "3-channel (3)",
+      "shortName": "3ch",
+      "channels": [
+        "White Color Selection",
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    },
+    {
+      "name": "4-channel (2)",
+      "shortName": "4ch",
+      "channels": [
+        "Warm White",
+        "Cold White",
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    },
+    {
+      "name": "2-channel",
+      "shortName": "2ch",
+      "channels": [
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    },
+    {
+      "name": "1-channel (4)",
+      "shortName": "1ch",
+      "channels": [
+        "Reserved"
+      ]
+    },
+    {
+      "name": "1-channel (5)",
+      "shortName": "1ch",
+      "channels": [
+        "Reserved"
+      ]
+    },
+    {
+      "name": "1-channel (6)",
+      "shortName": "1ch",
+      "channels": [
+        "Reserved"
+      ]
+    },
+    {
+      "name": "16-channel",
+      "shortName": "16ch",
+      "channels": [
+        "1. Red",
+        "1. Green",
+        "1. Blue",
+        "1. White",
+        "2. Red",
+        "2. Green",
+        "2. Blue",
+        "2. White",
+        "3. Red",
+        "3. Green",
+        "3. Blue",
+        "3. White",
+        "4. Red",
+        "4. Green",
+        "4. Blue",
+        "4. White"
+      ]
+    },
+    {
+      "name": "12-channel (2)",
+      "shortName": "12ch",
+      "channels": [
+        "1. Red",
+        "1. Green",
+        "1. Blue",
+        "2. Red",
+        "2. Green",
+        "2. Blue",
+        "3. Red",
+        "3. Green",
+        "3. Blue",
+        "4. Red",
+        "4. Green",
+        "4. Blue"
+      ]
+    },
+    {
+      "name": "8-channel (2)",
+      "shortName": "8ch",
+      "channels": [
+        "1. Warm White",
+        "1. Cold White",
+        "2. Warm White",
+        "2. Cold White",
+        "3. Warm White",
+        "3. Cold White",
+        "4. Warm White",
+        "4. Cold White"
+      ]
+    },
+    {
+      "name": "8-channel (3)",
+      "shortName": "8ch",
+      "channels": [
+        "1. Dimmer",
+        "1. Dimmer fine",
+        "2. Dimmer",
+        "2. Dimmer fine",
+        "3. Dimmer",
+        "3. Dimmer fine",
+        "4. Dimmer",
+        "4. Dimmer fine"
+      ]
+    },
+    {
+      "name": "1-channel (7)",
+      "shortName": "1ch",
+      "channels": [
+        "Reserved"
+      ]
+    },
+    {
+      "name": "1-channel (8)",
+      "shortName": "1ch",
+      "channels": [
+        "Reserved"
+      ]
+    },
+    {
+      "name": "1-channel (9)",
+      "shortName": "1ch",
+      "channels": [
+        "Reserved"
+      ]
+    }
+  ]
+}

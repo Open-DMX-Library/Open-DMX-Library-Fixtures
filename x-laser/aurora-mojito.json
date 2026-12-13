@@ -1,0 +1,251 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Aurora Mojito",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "X-Laser"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360
+    }
+  },
+  "availableChannels": {
+    "Mode": {
+      "defaultValue": 24,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            49
+          ],
+          "type": "Effect",
+          "effectName": "Laser Off"
+        },
+        {
+          "dmxRange": [
+            50,
+            100
+          ],
+          "type": "Effect",
+          "effectName": "Test Mode"
+        },
+        {
+          "dmxRange": [
+            101,
+            150
+          ],
+          "type": "Effect",
+          "effectName": "Sound Active Mode",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            151,
+            200
+          ],
+          "type": "Effect",
+          "effectName": "Manual DMX A"
+        },
+        {
+          "dmxRange": [
+            201,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Manual DMX B"
+        }
+      ]
+    },
+    "Pattern Selection": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Pattern Selection"
+      }
+    },
+    "Dynamic Rotation": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dynamic Rotation"
+      }
+    },
+    "Scan Rate": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Position Pan": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Scale": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            1
+          ],
+          "type": "Maintenance",
+          "comment": "Pattern Preset"
+        },
+        {
+          "dmxRange": [
+            2,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Small to Large with Steps"
+        },
+        {
+          "dmxRange": [
+            64,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Small to Large Animated"
+        },
+        {
+          "dmxRange": [
+            96,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Large to Small Animated"
+        },
+        {
+          "dmxRange": [
+            128,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Shrinking and Growing Animated"
+        },
+        {
+          "dmxRange": [
+            160,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Size Static at Last Position"
+        }
+      ]
+    },
+    "Strobe": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            11,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Rotation": {
+      "defaultValue": 63,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Static Rotation"
+        },
+        {
+          "dmxRange": [
+            128,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "Dynamic Rotation"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off"
+        }
+      ]
+    },
+    "Aperture Selection": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            90
+          ],
+          "type": "Effect",
+          "effectName": "Static Aperture Selection"
+        },
+        {
+          "dmxRange": [
+            91,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Dynamic Aperture Selection"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "9-channel",
+      "shortName": "9ch",
+      "channels": [
+        "Mode",
+        "Pattern Selection",
+        "Dynamic Rotation",
+        "Scan Rate",
+        "Position Pan",
+        "Scale",
+        "Strobe",
+        "Rotation",
+        "Aperture Selection"
+      ]
+    }
+  ]
+}

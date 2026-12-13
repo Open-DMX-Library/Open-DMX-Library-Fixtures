@@ -1,0 +1,126 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "X2 Wave Flamer",
+  "categories": [
+    "Other"
+  ],
+  "meta": {
+    "authors": [
+      "Le Maitre"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      200,
+      210,
+      460
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Angle": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Angle"
+      }
+    },
+    "Speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "EffectSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Ignition": {
+      "defaultValue": 126,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            253
+          ],
+          "type": "Effect",
+          "effectName": "Off"
+        },
+        {
+          "dmxRange": [
+            254,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "On"
+        }
+      ]
+    },
+    "Opening Time": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Opening Time"
+      }
+    },
+    "Program": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Program"
+      }
+    },
+    "Mode": {
+      "defaultValue": 24,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            49
+          ],
+          "type": "Effect",
+          "effectName": "Test Mode"
+        },
+        {
+          "dmxRange": [
+            50,
+            200
+          ],
+          "type": "Effect",
+          "effectName": "Armed Mode"
+        },
+        {
+          "dmxRange": [
+            201,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Test Mode"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "Angle",
+        "Speed",
+        "Ignition",
+        "Opening Time",
+        "Program",
+        "Mode"
+      ]
+    }
+  ]
+}

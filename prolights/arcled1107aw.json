@@ -1,0 +1,148 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "ARCLED1107AW",
+  "categories": [
+    "Color Changer"
+  ],
+  "meta": {
+    "authors": [
+      "Prolights"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      290,
+      430,
+      290
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Warm white": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "ColorPreset",
+        "comment": "Warm white",
+        "colors": [
+          "#fff6b8"
+        ]
+      }
+    },
+    "Cool white": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "ColorPreset",
+        "comment": "Cool white",
+        "colors": [
+          "#dce5ff"
+        ]
+      }
+    },
+    "White macro": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            11,
+            50
+          ],
+          "type": "Effect",
+          "effectName": "White1 3200K"
+        },
+        {
+          "dmxRange": [
+            51,
+            80
+          ],
+          "type": "Effect",
+          "effectName": "White2 3400K"
+        },
+        {
+          "dmxRange": [
+            81,
+            110
+          ],
+          "type": "Effect",
+          "effectName": "White3 4200K"
+        },
+        {
+          "dmxRange": [
+            111,
+            140
+          ],
+          "type": "Effect",
+          "effectName": "White4 4900K"
+        },
+        {
+          "dmxRange": [
+            141,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "White5 5600K"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Dimmer",
+        "Warm white",
+        "Cool white",
+        "White macro"
+      ]
+    },
+    {
+      "name": "2-channel",
+      "shortName": "2ch",
+      "channels": [
+        "Warm white",
+        "Cool white"
+      ]
+    },
+    {
+      "name": "3-channel",
+      "shortName": "3ch",
+      "channels": [
+        "Dimmer",
+        "Warm white",
+        "Cool white"
+      ]
+    },
+    {
+      "name": "2-channel (2)",
+      "shortName": "2ch",
+      "channels": [
+        "Dimmer",
+        "White macro"
+      ]
+    }
+  ]
+}

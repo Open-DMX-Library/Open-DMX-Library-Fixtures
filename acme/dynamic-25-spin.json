@@ -1,0 +1,220 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Dynamic 25 Spin",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "Acme"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      350,
+      370,
+      180
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Strobe": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            14
+          ],
+          "type": "Effect",
+          "effectName": "Stop"
+        },
+        {
+          "dmxRange": [
+            15,
+            137
+          ],
+          "type": "Effect",
+          "effectName": "Gobo Shaking"
+        },
+        {
+          "dmxRange": [
+            138,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "GOBO Wheel": {
+      "defaultValue": 14,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "Effect",
+          "effectName": "Blackout"
+        },
+        {
+          "dmxRange": [
+            8,
+            21
+          ],
+          "type": "Effect",
+          "effectName": "Open"
+        },
+        {
+          "dmxRange": [
+            22,
+            34
+          ],
+          "type": "Effect",
+          "effectName": "COMSCGB01"
+        },
+        {
+          "dmxRange": [
+            35,
+            47
+          ],
+          "type": "Effect",
+          "effectName": "COMSCGB02"
+        },
+        {
+          "dmxRange": [
+            48,
+            61
+          ],
+          "type": "Effect",
+          "effectName": "COMSCGB03"
+        },
+        {
+          "dmxRange": [
+            62,
+            74
+          ],
+          "type": "Effect",
+          "effectName": "COMSCGB04"
+        },
+        {
+          "dmxRange": [
+            75,
+            87
+          ],
+          "type": "Effect",
+          "effectName": "COMSCGB05"
+        },
+        {
+          "dmxRange": [
+            88,
+            101
+          ],
+          "type": "Effect",
+          "effectName": "COMSCGB06"
+        },
+        {
+          "dmxRange": [
+            102,
+            114
+          ],
+          "type": "Effect",
+          "effectName": "COMSCGB07"
+        },
+        {
+          "dmxRange": [
+            115,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "COMSCGB08"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        }
+      ]
+    },
+    "Rotation": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off"
+        },
+        {
+          "dmxRange": [
+            10,
+            120
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            121,
+            134
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off"
+        },
+        {
+          "dmxRange": [
+            135,
+            245
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            246,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Strobe",
+        "GOBO Wheel",
+        "Rotation",
+        "Dimmer"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "UV LED BAR 16",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "ADJ"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      690,
+      30,
+      50
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Programs": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            30
+          ],
+          "type": "Effect",
+          "effectName": "Dimming"
+        },
+        {
+          "dmxRange": [
+            31,
+            61
+          ],
+          "type": "Effect",
+          "effectName": "Strobe"
+        },
+        {
+          "dmxRange": [
+            62,
+            92
+          ],
+          "type": "Effect",
+          "effectName": "Increasing Intensity"
+        },
+        {
+          "dmxRange": [
+            93,
+            123
+          ],
+          "type": "Effect",
+          "effectName": "Decreasing Intensity"
+        },
+        {
+          "dmxRange": [
+            124,
+            154
+          ],
+          "type": "Effect",
+          "effectName": "Increase-Decrease Intensity"
+        },
+        {
+          "dmxRange": [
+            155,
+            185
+          ],
+          "type": "Effect",
+          "effectName": "Three Flash"
+        },
+        {
+          "dmxRange": [
+            186,
+            216
+          ],
+          "type": "Effect",
+          "effectName": "One and Two Flash"
+        },
+        {
+          "dmxRange": [
+            217,
+            247
+          ],
+          "type": "Effect",
+          "effectName": "Flash"
+        },
+        {
+          "dmxRange": [
+            248,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Active",
+          "soundControlled": true
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "3-channel",
+      "shortName": "3ch",
+      "channels": [
+        "Dimmer",
+        "Speed",
+        "Programs"
+      ]
+    }
+  ]
+}

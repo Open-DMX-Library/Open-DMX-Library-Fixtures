@@ -1,0 +1,324 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Scala Fresnel 200 RGBL",
+  "categories": [
+    "Color Changer"
+  ],
+  "meta": {
+    "authors": [
+      "Atomic4dj"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 200,
+    "bulb": {
+      "type": "led",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        55,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "fineChannelAliases": [
+        "Dimmer fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Red": {
+      "fineChannelAliases": [
+        "Red fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "fineChannelAliases": [
+        "Green fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "fineChannelAliases": [
+        "Blue fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Lime": {
+      "fineChannelAliases": [
+        "Lime fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Lime"
+      }
+    },
+    "Color Temperature Presets": {
+      "defaultValue": 15,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            31
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            32,
+            60
+          ],
+          "type": "ColorPreset",
+          "comment": "2700K",
+          "colors": [
+            "#ffa757"
+          ]
+        },
+        {
+          "dmxRange": [
+            61,
+            90
+          ],
+          "type": "ColorPreset",
+          "comment": "3200K",
+          "colors": [
+            "#ffb87b"
+          ]
+        },
+        {
+          "dmxRange": [
+            91,
+            120
+          ],
+          "type": "ColorPreset",
+          "comment": "4000K",
+          "colors": [
+            "#ffcea6"
+          ]
+        },
+        {
+          "dmxRange": [
+            121,
+            150
+          ],
+          "type": "ColorPreset",
+          "comment": "5600K",
+          "colors": [
+            "#ffefe1"
+          ]
+        },
+        {
+          "dmxRange": [
+            151,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "6000K",
+          "colors": [
+            "#fff6ed"
+          ]
+        }
+      ]
+    },
+    "Strobe": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            6,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Fade": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            30
+          ],
+          "type": "Effect",
+          "effectName": "Fade Off"
+        },
+        {
+          "dmxRange": [
+            31,
+            60
+          ],
+          "type": "Effect",
+          "effectName": "Fade 01"
+        },
+        {
+          "dmxRange": [
+            61,
+            90
+          ],
+          "type": "Effect",
+          "effectName": "Fade 02"
+        },
+        {
+          "dmxRange": [
+            91,
+            120
+          ],
+          "type": "Effect",
+          "effectName": "Fade 03"
+        },
+        {
+          "dmxRange": [
+            121,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Fade 04"
+        }
+      ]
+    },
+    "Hue": {
+      "fineChannelAliases": [
+        "Hue fine"
+      ],
+      "capability": {
+        "type": "Effect",
+        "effectName": "Hue"
+      }
+    },
+    "Saturation": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Saturation"
+      }
+    },
+    "CCT": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "2700K - 10000K"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "7-channel",
+      "shortName": "7ch",
+      "channels": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Color Temperature Presets",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "8-channel",
+      "shortName": "8ch",
+      "channels": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Color Temperature Presets",
+        "Strobe",
+        "Fade"
+      ]
+    },
+    {
+      "name": "8-channel (2)",
+      "shortName": "8ch",
+      "channels": [
+        "Dimmer",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "CCT",
+        "Color Temperature Presets",
+        "Strobe",
+        "Fade"
+      ]
+    },
+    {
+      "name": "9-channel",
+      "shortName": "9ch",
+      "channels": [
+        "Dimmer",
+        "Dimmer fine",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "CCT",
+        "Color Temperature Presets",
+        "Strobe",
+        "Fade"
+      ]
+    },
+    {
+      "name": "13-channel",
+      "shortName": "13ch",
+      "channels": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Lime",
+        "Lime fine",
+        "Color Temperature Presets",
+        "Strobe",
+        "Fade"
+      ]
+    }
+  ]
+}

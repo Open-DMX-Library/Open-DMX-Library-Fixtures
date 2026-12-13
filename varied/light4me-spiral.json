@@ -1,0 +1,920 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Light4Me Spiral",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360
+    }
+  },
+  "availableChannels": {
+    "Main Pan": {
+      "fineChannelAliases": [
+        "Main Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Infinite Main Pan Rotation": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Infinite Main Pan Rotation Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Arms Pan": {
+      "fineChannelAliases": [
+        "Arms Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Infinite Arms Pan Rotation": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Infinite Arms Pan Rotation Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Master Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Main Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Main Red"
+      }
+    },
+    "Main Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Main Green"
+      }
+    },
+    "Main Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Main Blue"
+      }
+    },
+    "Main White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Main White"
+      }
+    },
+    "Main Strobe": {
+      "defaultValue": 9,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            10,
+            154
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            155,
+            204
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            205,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Main Color Function": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            10,
+            209
+          ],
+          "type": "Effect",
+          "effectName": "Color Selection"
+        },
+        {
+          "dmxRange": [
+            210,
+            224
+          ],
+          "type": "Effect",
+          "effectName": "Color Jump"
+        },
+        {
+          "dmxRange": [
+            225,
+            239
+          ],
+          "type": "Effect",
+          "effectName": "Color Gradient"
+        },
+        {
+          "dmxRange": [
+            240,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Pulse"
+        }
+      ]
+    },
+    "Main Built-In Effects": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            10,
+            29
+          ],
+          "type": "Effect",
+          "effectName": "Built-In Dynamic Effects"
+        },
+        {
+          "dmxRange": [
+            30,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Built-In Static Lighting Patterns"
+        }
+      ]
+    },
+    "Main Built-In Dynamic Lighting Patterns": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            10,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Dynamic Lighting Patterns"
+        }
+      ]
+    },
+    "Main Dynamic Pattern Orientation": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Dynamic Pattern Orientation - Default"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Dynamic Pattern Orientation - Reversed"
+        }
+      ]
+    },
+    "Main Built-In Effects Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Main Background Red": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Main Background Green": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Main Background Blue": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Main Background White": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Auxiliary Light Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Auxiliary Light Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Auxiliary Light Red"
+      }
+    },
+    "Auxiliary Light Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Auxiliary Light Green"
+      }
+    },
+    "Auxiliary Light Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Auxiliary Light Blue"
+      }
+    },
+    "Auxiliary Light Strobe": {
+      "defaultValue": 9,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            10,
+            154
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            155,
+            204
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            205,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Auxiliary Light Effects": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            10,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Built-In Dynamic Effects"
+        }
+      ]
+    },
+    "Auxiliary Light Effects Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Mode": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            10,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode - Program 01"
+        },
+        {
+          "dmxRange": [
+            100,
+            199
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode - Program 02"
+        },
+        {
+          "dmxRange": [
+            200,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Mode",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Reset": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            239
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            240,
+            250
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "1. Arms Pan": {
+      "fineChannelAliases": [
+        "1. Arms Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "1. Infinite Arms Pan Rotation": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "2. Arms Pan": {
+      "fineChannelAliases": [
+        "2. Arms Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "2. Infinite Arms Pan Rotation": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "3. Arms Pan": {
+      "fineChannelAliases": [
+        "3. Arms Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "3. Infinite Arms Pan Rotation": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "1. Main Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Main Red"
+      }
+    },
+    "1. Main Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Main Green"
+      }
+    },
+    "1. Main Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Main Blue"
+      }
+    },
+    "1. Main White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Main White"
+      }
+    },
+    "2. Main Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Main Red"
+      }
+    },
+    "2. Main Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Main Green"
+      }
+    },
+    "2. Main Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Main Blue"
+      }
+    },
+    "2. Main White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Main White"
+      }
+    },
+    "3. Main Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Main Red"
+      }
+    },
+    "3. Main Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Main Green"
+      }
+    },
+    "3. Main Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Main Blue"
+      }
+    },
+    "3. Main White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Main White"
+      }
+    },
+    "4. Main Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Main Red"
+      }
+    },
+    "4. Main Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Main Green"
+      }
+    },
+    "4. Main Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Main Blue"
+      }
+    },
+    "4. Main White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Main White"
+      }
+    },
+    "5. Main Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. Main Red"
+      }
+    },
+    "5. Main Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. Main Green"
+      }
+    },
+    "5. Main Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. Main Blue"
+      }
+    },
+    "5. Main White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. Main White"
+      }
+    },
+    "6. Main Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6. Main Red"
+      }
+    },
+    "6. Main Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6. Main Green"
+      }
+    },
+    "6. Main Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6. Main Blue"
+      }
+    },
+    "6. Main White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6. Main White"
+      }
+    },
+    "7. Main Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7. Main Red"
+      }
+    },
+    "7. Main Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7. Main Green"
+      }
+    },
+    "7. Main Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7. Main Blue"
+      }
+    },
+    "7. Main White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7. Main White"
+      }
+    },
+    "8. Main Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "8. Main Red"
+      }
+    },
+    "8. Main Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "8. Main Green"
+      }
+    },
+    "8. Main Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "8. Main Blue"
+      }
+    },
+    "8. Main White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "8. Main White"
+      }
+    },
+    "9. Main Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "9. Main Red"
+      }
+    },
+    "9. Main Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "9. Main Green"
+      }
+    },
+    "9. Main Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "9. Main Blue"
+      }
+    },
+    "9. Main White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "9. Main White"
+      }
+    },
+    "10. Main Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "10. Main Red"
+      }
+    },
+    "10. Main Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "10. Main Green"
+      }
+    },
+    "10. Main Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "10. Main Blue"
+      }
+    },
+    "10. Main White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "10. Main White"
+      }
+    },
+    "11. Main Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "11. Main Red"
+      }
+    },
+    "11. Main Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "11. Main Green"
+      }
+    },
+    "11. Main Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "11. Main Blue"
+      }
+    },
+    "11. Main White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "11. Main White"
+      }
+    },
+    "12. Main Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "12. Main Red"
+      }
+    },
+    "12. Main Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "12. Main Green"
+      }
+    },
+    "12. Main Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "12. Main Blue"
+      }
+    },
+    "12. Main White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "12. Main White"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "32-channel",
+      "shortName": "32ch",
+      "channels": [
+        "Main Pan",
+        "Main Pan fine",
+        "Infinite Main Pan Rotation",
+        "Infinite Main Pan Rotation Speed",
+        "Arms Pan",
+        "Arms Pan fine",
+        "Infinite Arms Pan Rotation",
+        "Infinite Arms Pan Rotation Speed",
+        "Master Dimmer",
+        "Main Red",
+        "Main Green",
+        "Main Blue",
+        "Main White",
+        "Main Strobe",
+        "Main Color Function",
+        "Main Built-In Effects",
+        "Main Built-In Dynamic Lighting Patterns",
+        "Main Dynamic Pattern Orientation",
+        "Main Built-In Effects Speed",
+        "Main Background Red",
+        "Main Background Green",
+        "Main Background Blue",
+        "Main Background White",
+        "Auxiliary Light Dimmer",
+        "Auxiliary Light Red",
+        "Auxiliary Light Green",
+        "Auxiliary Light Blue",
+        "Auxiliary Light Strobe",
+        "Auxiliary Light Effects",
+        "Auxiliary Light Effects Speed",
+        "Mode",
+        "Reset"
+      ]
+    },
+    {
+      "name": "73-channel",
+      "shortName": "73ch",
+      "channels": [
+        "Main Pan",
+        "Main Pan fine",
+        "Infinite Main Pan Rotation",
+        "Infinite Main Pan Rotation Speed",
+        "1. Arms Pan",
+        "1. Arms Pan fine",
+        "1. Infinite Arms Pan Rotation",
+        "2. Arms Pan",
+        "2. Arms Pan fine",
+        "2. Infinite Arms Pan Rotation",
+        "3. Arms Pan",
+        "3. Arms Pan fine",
+        "3. Infinite Arms Pan Rotation",
+        "Infinite Arms Pan Rotation Speed",
+        "Master Dimmer",
+        "1. Main Red",
+        "1. Main Green",
+        "1. Main Blue",
+        "1. Main White",
+        "2. Main Red",
+        "2. Main Green",
+        "2. Main Blue",
+        "2. Main White",
+        "3. Main Red",
+        "3. Main Green",
+        "3. Main Blue",
+        "3. Main White",
+        "4. Main Red",
+        "4. Main Green",
+        "4. Main Blue",
+        "4. Main White",
+        "5. Main Red",
+        "5. Main Green",
+        "5. Main Blue",
+        "5. Main White",
+        "6. Main Red",
+        "6. Main Green",
+        "6. Main Blue",
+        "6. Main White",
+        "7. Main Red",
+        "7. Main Green",
+        "7. Main Blue",
+        "7. Main White",
+        "8. Main Red",
+        "8. Main Green",
+        "8. Main Blue",
+        "8. Main White",
+        "9. Main Red",
+        "9. Main Green",
+        "9. Main Blue",
+        "9. Main White",
+        "10. Main Red",
+        "10. Main Green",
+        "10. Main Blue",
+        "10. Main White",
+        "11. Main Red",
+        "11. Main Green",
+        "11. Main Blue",
+        "11. Main White",
+        "12. Main Red",
+        "12. Main Green",
+        "12. Main Blue",
+        "12. Main White",
+        "Main Strobe",
+        "Auxiliary Light Dimmer",
+        "Auxiliary Light Red",
+        "Auxiliary Light Green",
+        "Auxiliary Light Blue",
+        "Auxiliary Light Strobe",
+        "Auxiliary Light Effects",
+        "Auxiliary Light Effects Speed",
+        "Mode",
+        "Reset"
+      ]
+    }
+  ]
+}

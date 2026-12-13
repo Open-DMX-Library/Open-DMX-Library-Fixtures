@@ -1,0 +1,1206 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "6000mW RGB 3in1 Moving Head Laser Light",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Shehds"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Pan/Tilt Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Reset": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            249
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Mode": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            27
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode (Default Speed)"
+        },
+        {
+          "dmxRange": [
+            28,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Mode",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Pattern Animation Library": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "Effect",
+          "effectName": "Animation Library 01"
+        },
+        {
+          "dmxRange": [
+            8,
+            15
+          ],
+          "type": "Effect",
+          "effectName": "Animation Library 02"
+        },
+        {
+          "dmxRange": [
+            16,
+            23
+          ],
+          "type": "Effect",
+          "effectName": "Animation Library 03"
+        },
+        {
+          "dmxRange": [
+            24,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Pattern Library"
+        }
+      ]
+    },
+    "Library Select": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Library Select"
+      }
+    },
+    "Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Pattern Size": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Pattern Size"
+      }
+    },
+    "X-Coordinate": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "X-Coordinate"
+      }
+    },
+    "Y-Coordinate": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Y-Coordinate"
+      }
+    },
+    "Color": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Color Select"
+        },
+        {
+          "dmxRange": [
+            64,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Change Color Speed"
+        },
+        {
+          "dmxRange": [
+            96,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Changing Color Effect Mode 01"
+        },
+        {
+          "dmxRange": [
+            128,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Changing Color Effect Mode 02"
+        },
+        {
+          "dmxRange": [
+            160,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Changing Color Effect Mode 03"
+        },
+        {
+          "dmxRange": [
+            192,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "Changing Color Effect Mode 04"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Changing Color Effect Mode 05"
+        }
+      ]
+    },
+    "Color Change": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Color Change"
+      }
+    },
+    "Scan Mode": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Scan Mode - Line"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Scan Mode - Point"
+        }
+      ]
+    },
+    "Z-Rotation": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Index"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Rotating"
+        }
+      ]
+    },
+    "X-Rotation": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Index"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Rotating"
+        }
+      ]
+    },
+    "Y-Rotation": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Index"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Rotating"
+        }
+      ]
+    },
+    "X-Axis Move": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Pattern or Animation X-Axis Movement"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "X-Axis Left to Right Move"
+        }
+      ]
+    },
+    "Y-Axis Move": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Pattern or Animation Y-Axis Movement"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Y-Axis Up to Down Move"
+        }
+      ]
+    },
+    "Zoom": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Pattern or Animation Zoom"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Zoom In & Out"
+        }
+      ]
+    },
+    "Draw Effect": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Draw Effect"
+        }
+      ]
+    },
+    "Twisted Waves": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "X-Axis Twisted Waves"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Y-Axis Twisted Waves"
+        }
+      ]
+    },
+    "1. Pattern Animation Library": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "Effect",
+          "effectName": "Animation Library 01"
+        },
+        {
+          "dmxRange": [
+            8,
+            15
+          ],
+          "type": "Effect",
+          "effectName": "Animation Library 02"
+        },
+        {
+          "dmxRange": [
+            16,
+            23
+          ],
+          "type": "Effect",
+          "effectName": "Animation Library 03"
+        },
+        {
+          "dmxRange": [
+            24,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Pattern Library"
+        }
+      ]
+    },
+    "1. Library Select": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Library Select"
+      }
+    },
+    "1. Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "1. Pattern Size": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Pattern Size"
+      }
+    },
+    "1. X-Coordinate": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "X-Coordinate"
+      }
+    },
+    "1. Y-Coordinate": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Y-Coordinate"
+      }
+    },
+    "1. Color": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Color Select"
+        },
+        {
+          "dmxRange": [
+            64,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Change Color Speed"
+        },
+        {
+          "dmxRange": [
+            96,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Changing Color Effect Mode 01"
+        },
+        {
+          "dmxRange": [
+            128,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Changing Color Effect Mode 02"
+        },
+        {
+          "dmxRange": [
+            160,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Changing Color Effect Mode 03"
+        },
+        {
+          "dmxRange": [
+            192,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "Changing Color Effect Mode 04"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Changing Color Effect Mode 05"
+        }
+      ]
+    },
+    "1. Color Change": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Color Change"
+      }
+    },
+    "1. Scan Mode": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Scan Mode - Line"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Scan Mode - Point"
+        }
+      ]
+    },
+    "1. Z-Rotation": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Index"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Rotating"
+        }
+      ]
+    },
+    "1. X-Rotation": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Index"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Rotating"
+        }
+      ]
+    },
+    "1. Y-Rotation": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Index"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Rotating"
+        }
+      ]
+    },
+    "1. X-Axis Move": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Pattern or Animation X-Axis Movement"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "X-Axis Left to Right Move"
+        }
+      ]
+    },
+    "1. Y-Axis Move": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Pattern or Animation Y-Axis Movement"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Y-Axis Up to Down Move"
+        }
+      ]
+    },
+    "1. Zoom": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Pattern or Animation Zoom"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Zoom In & Out"
+        }
+      ]
+    },
+    "1. Draw Effect": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Draw Effect"
+        }
+      ]
+    },
+    "1. Twisted Waves": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "X-Axis Twisted Waves"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Y-Axis Twisted Waves"
+        }
+      ]
+    },
+    "2. Pattern Animation Library": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "Effect",
+          "effectName": "Animation Library 01"
+        },
+        {
+          "dmxRange": [
+            8,
+            15
+          ],
+          "type": "Effect",
+          "effectName": "Animation Library 02"
+        },
+        {
+          "dmxRange": [
+            16,
+            23
+          ],
+          "type": "Effect",
+          "effectName": "Animation Library 03"
+        },
+        {
+          "dmxRange": [
+            24,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Pattern Library"
+        }
+      ]
+    },
+    "2. Library Select": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Library Select"
+      }
+    },
+    "2. Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "2. Pattern Size": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Pattern Size"
+      }
+    },
+    "2. X-Coordinate": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "X-Coordinate"
+      }
+    },
+    "2. Y-Coordinate": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Y-Coordinate"
+      }
+    },
+    "2. Color": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Color Select"
+        },
+        {
+          "dmxRange": [
+            64,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Change Color Speed"
+        },
+        {
+          "dmxRange": [
+            96,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Changing Color Effect Mode 01"
+        },
+        {
+          "dmxRange": [
+            128,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Changing Color Effect Mode 02"
+        },
+        {
+          "dmxRange": [
+            160,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Changing Color Effect Mode 03"
+        },
+        {
+          "dmxRange": [
+            192,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "Changing Color Effect Mode 04"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Changing Color Effect Mode 05"
+        }
+      ]
+    },
+    "2. Color Change": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Color Change"
+      }
+    },
+    "2. Scan Mode": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Scan Mode - Line"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Scan Mode - Point"
+        }
+      ]
+    },
+    "2. Z-Rotation": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Index"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Rotating"
+        }
+      ]
+    },
+    "2. X-Rotation": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Index"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Rotating"
+        }
+      ]
+    },
+    "2. Y-Rotation": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Index"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Rotating"
+        }
+      ]
+    },
+    "2. X-Axis Move": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Pattern or Animation X-Axis Movement"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "X-Axis Left to Right Move"
+        }
+      ]
+    },
+    "2. Y-Axis Move": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Pattern or Animation Y-Axis Movement"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Y-Axis Up to Down Move"
+        }
+      ]
+    },
+    "2. Zoom": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Pattern or Animation Zoom"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Zoom In & Out"
+        }
+      ]
+    },
+    "2. Draw Effect": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Draw Effect"
+        }
+      ]
+    },
+    "2. Twisted Waves": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "X-Axis Twisted Waves"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Y-Axis Twisted Waves"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "25-channel",
+      "shortName": "25ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Reset",
+        "Dimmer",
+        "Mode",
+        "Pattern Animation Library",
+        "Library Select",
+        "Strobe",
+        "Pattern Size",
+        "X-Coordinate",
+        "Y-Coordinate",
+        "Color",
+        "Color Change",
+        "Scan Mode",
+        "Z-Rotation",
+        "X-Rotation",
+        "Y-Rotation",
+        "X-Axis Move",
+        "Y-Axis Move",
+        "Zoom",
+        "Draw Effect",
+        "Twisted Waves"
+      ]
+    },
+    {
+      "name": "42-channel",
+      "shortName": "42ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Reset",
+        "Dimmer",
+        "Mode",
+        "1. Pattern Animation Library",
+        "1. Library Select",
+        "1. Strobe",
+        "1. Pattern Size",
+        "1. X-Coordinate",
+        "1. Y-Coordinate",
+        "1. Color",
+        "1. Color Change",
+        "1. Scan Mode",
+        "1. Z-Rotation",
+        "1. X-Rotation",
+        "1. Y-Rotation",
+        "1. X-Axis Move",
+        "1. Y-Axis Move",
+        "1. Zoom",
+        "1. Draw Effect",
+        "1. Twisted Waves",
+        "2. Pattern Animation Library",
+        "2. Library Select",
+        "2. Strobe",
+        "2. Pattern Size",
+        "2. X-Coordinate",
+        "2. Y-Coordinate",
+        "2. Color",
+        "2. Color Change",
+        "2. Scan Mode",
+        "2. Z-Rotation",
+        "2. X-Rotation",
+        "2. Y-Rotation",
+        "2. X-Axis Move",
+        "2. Y-Axis Move",
+        "2. Zoom",
+        "2. Draw Effect",
+        "2. Twisted Waves"
+      ]
+    }
+  ]
+}

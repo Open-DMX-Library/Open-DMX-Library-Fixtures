@@ -1,0 +1,101 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Vector Spark UP",
+  "categories": [
+    "Other"
+  ],
+  "meta": {
+    "authors": [
+      "Lightmaxx"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      350,
+      370,
+      180
+    ],
+    "power": 650,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Preheat/Emergency Stop": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "Preheat Function Off"
+        },
+        {
+          "dmxRange": [
+            11,
+            220
+          ],
+          "type": "Effect",
+          "effectName": "Emergency Stop"
+        },
+        {
+          "dmxRange": [
+            221,
+            239
+          ],
+          "type": "Effect",
+          "effectName": "Cleaning Mode"
+        },
+        {
+          "dmxRange": [
+            240,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Preheat Function On"
+        }
+      ]
+    },
+    "Height": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "Effect",
+          "effectName": "Spark Effect Off"
+        },
+        {
+          "dmxRange": [
+            16,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Height 1-5 Meter"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "2-channel",
+      "shortName": "2ch",
+      "channels": [
+        "Preheat/Emergency Stop",
+        "Height"
+      ]
+    }
+  ]
+}

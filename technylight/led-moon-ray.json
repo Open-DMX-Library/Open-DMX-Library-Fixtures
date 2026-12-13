@@ -1,0 +1,215 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LED Moon Ray",
+  "categories": [
+    "Color Changer"
+  ],
+  "meta": {
+    "authors": [
+      "technylight"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      230,
+      190,
+      200
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Rotation": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Right to Left"
+      }
+    },
+    "Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            1
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            2,
+            249
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "RGB Color"
+        }
+      ]
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Color Macros": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "Shutter closed"
+        },
+        {
+          "dmxRange": [
+            11,
+            33
+          ],
+          "type": "Effect",
+          "effectName": "RGB Rotation"
+        },
+        {
+          "dmxRange": [
+            34,
+            58
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue Rotation",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            59,
+            81
+          ],
+          "type": "ColorPreset",
+          "comment": "Green Rotation",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            82,
+            105
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue Green Rotation",
+          "colors": [
+            "#0000ff",
+            "#00ff04"
+          ]
+        },
+        {
+          "dmxRange": [
+            106,
+            129
+          ],
+          "type": "ColorPreset",
+          "comment": "Red Rotation",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            130,
+            153
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue Red Rotation",
+          "colors": [
+            "#0000ff",
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            154,
+            177
+          ],
+          "type": "ColorPreset",
+          "comment": "Red Green Rotation",
+          "colors": [
+            "#ff0000",
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            178,
+            201
+          ],
+          "type": "Effect",
+          "effectName": "RGB Rotation2"
+        },
+        {
+          "dmxRange": [
+            202,
+            249
+          ],
+          "type": "Effect",
+          "effectName": "Color Changing"
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Music Mode"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "Rotation",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "Color Macros"
+      ]
+    }
+  ]
+}

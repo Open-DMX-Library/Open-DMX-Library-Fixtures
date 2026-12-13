@@ -1,0 +1,185 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LED VIDeO Start",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      280,
+      240,
+      140
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Function": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "Dummy routine"
+        },
+        {
+          "dmxRange": [
+            11,
+            100
+          ],
+          "type": "Effect",
+          "effectName": "CH2 function"
+        },
+        {
+          "dmxRange": [
+            101,
+            250
+          ],
+          "type": "Effect",
+          "effectName": "Ch3 function"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Program 1_15": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Program 1-15"
+      }
+    },
+    "Program 11_30": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Program 11-30"
+      }
+    },
+    "Program Speed": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "PanTiltSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            11,
+            255
+          ],
+          "type": "PanTiltSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Color": {
+      "defaultValue": 133,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            11,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "7 colors"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            11,
+            255
+          ],
+          "type": "Intensity",
+          "brightnessStart": "100%",
+          "brightnessEnd": "0%"
+        }
+      ]
+    },
+    "Speed CTRL": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "PanTiltSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            11,
+            255
+          ],
+          "type": "PanTiltSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "7-channel",
+      "shortName": "7ch",
+      "channels": [
+        "Function",
+        "Program 1_15",
+        "Program 11_30",
+        "Program Speed",
+        "Color",
+        "Dimmer",
+        "Speed CTRL"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Quasar Sapphire Twinkle",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "Lanta Lighting"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      280,
+      240,
+      140
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "defaultValue": 192,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            64
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            65,
+            129
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            130,
+            191
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Intensity",
+          "brightnessStart": "100%",
+          "brightnessEnd": "0%"
+        }
+      ]
+    },
+    "Rotation of the drum": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Anti clockwise Roller"
+      }
+    },
+    "Speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Free": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "CBlue105"
+      }
+    },
+    "Shutter": {
+      "defaultValue": 255,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            254
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            255,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Effects": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer simple"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "Dimmer",
+        "Rotation of the drum",
+        "Speed",
+        "Free",
+        "Shutter",
+        "Effects"
+      ]
+    }
+  ]
+}

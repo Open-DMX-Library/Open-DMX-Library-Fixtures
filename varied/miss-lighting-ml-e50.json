@@ -1,0 +1,930 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Miss Lighting ML-E50",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      250,
+      30,
+      250
+    ],
+    "power": 250,
+    "bulb": {
+      "type": "led",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Infinite Pan": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Amber Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Amber Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Amber": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            4
+          ],
+          "type": "Effect",
+          "effectName": "Off"
+        },
+        {
+          "dmxRange": [
+            5,
+            41
+          ],
+          "type": "Effect",
+          "effectName": "Amber 01"
+        },
+        {
+          "dmxRange": [
+            42,
+            76
+          ],
+          "type": "Effect",
+          "effectName": "Amber 02"
+        },
+        {
+          "dmxRange": [
+            77,
+            112
+          ],
+          "type": "Effect",
+          "effectName": "Amber 03"
+        },
+        {
+          "dmxRange": [
+            113,
+            148
+          ],
+          "type": "Effect",
+          "effectName": "Amber 01+02"
+        },
+        {
+          "dmxRange": [
+            149,
+            184
+          ],
+          "type": "Effect",
+          "effectName": "Amber 01+03"
+        },
+        {
+          "dmxRange": [
+            185,
+            220
+          ],
+          "type": "Effect",
+          "effectName": "Amber 02+03"
+        },
+        {
+          "dmxRange": [
+            221,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Amber 01+02+03"
+        }
+      ]
+    },
+    "3535 RGB Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "3535 RGB Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "1.3535 RGB": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            4
+          ],
+          "type": "Effect",
+          "effectName": "Off"
+        },
+        {
+          "dmxRange": [
+            5,
+            41
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            42,
+            76
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            77,
+            112
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            113,
+            148
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Green",
+          "colors": [
+            "#ff0000",
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            149,
+            184
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Blue",
+          "colors": [
+            "#ff0000",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            185,
+            220
+          ],
+          "type": "ColorPreset",
+          "comment": "Green+Blue",
+          "colors": [
+            "#00ff00",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            221,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Green+Blue",
+          "colors": [
+            "#ff0000",
+            "#00ff00",
+            "#0000ff"
+          ]
+        }
+      ]
+    },
+    "2.3535 RGB": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            4
+          ],
+          "type": "Effect",
+          "effectName": "Off"
+        },
+        {
+          "dmxRange": [
+            5,
+            41
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            42,
+            76
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            77,
+            112
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            113,
+            148
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Green",
+          "colors": [
+            "#ff0000",
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            149,
+            184
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Blue",
+          "colors": [
+            "#ff0000",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            185,
+            220
+          ],
+          "type": "ColorPreset",
+          "comment": "Green+Blue",
+          "colors": [
+            "#00ff00",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            221,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Green+Blue",
+          "colors": [
+            "#ff0000",
+            "#00ff00",
+            "#0000ff"
+          ]
+        }
+      ]
+    },
+    "3.3535 RGB": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            4
+          ],
+          "type": "Effect",
+          "effectName": "Off"
+        },
+        {
+          "dmxRange": [
+            5,
+            41
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            42,
+            76
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            77,
+            112
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            113,
+            148
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Green",
+          "colors": [
+            "#ff0000",
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            149,
+            184
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Blue",
+          "colors": [
+            "#ff0000",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            185,
+            220
+          ],
+          "type": "ColorPreset",
+          "comment": "Green+Blue",
+          "colors": [
+            "#00ff00",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            221,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Green+Blue",
+          "colors": [
+            "#ff0000",
+            "#00ff00",
+            "#0000ff"
+          ]
+        }
+      ]
+    },
+    "Beam RGBW": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            4
+          ],
+          "type": "Effect",
+          "effectName": "Off"
+        },
+        {
+          "dmxRange": [
+            5,
+            36
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            37,
+            48
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            49,
+            79
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            80,
+            111
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            112,
+            149
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Green",
+          "colors": [
+            "#ff0000",
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            150,
+            176
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Blue",
+          "colors": [
+            "#ff0000",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            177,
+            208
+          ],
+          "type": "ColorPreset",
+          "comment": "Green+Blue",
+          "colors": [
+            "#00ff00",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            209,
+            240
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Green+Blue",
+          "colors": [
+            "#ff0000",
+            "#00ff00",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            241,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Green+Blue+White",
+          "colors": [
+            "#ff0000",
+            "#00ff00",
+            "#0000ff",
+            "#ffffff"
+          ]
+        }
+      ]
+    },
+    "Amber Macro": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            4
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            5,
+            85
+          ],
+          "type": "Effect",
+          "effectName": "Macro 01"
+        },
+        {
+          "dmxRange": [
+            86,
+            170
+          ],
+          "type": "Effect",
+          "effectName": "Macro 02"
+        },
+        {
+          "dmxRange": [
+            171,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Macro 03"
+        }
+      ]
+    },
+    "3535 RGB Macro": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            4
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            5,
+            45
+          ],
+          "type": "Effect",
+          "effectName": "Macro 01"
+        },
+        {
+          "dmxRange": [
+            46,
+            87
+          ],
+          "type": "Effect",
+          "effectName": "Macro 02"
+        },
+        {
+          "dmxRange": [
+            88,
+            129
+          ],
+          "type": "Effect",
+          "effectName": "Macro 03"
+        },
+        {
+          "dmxRange": [
+            130,
+            171
+          ],
+          "type": "Effect",
+          "effectName": "Macro 04"
+        },
+        {
+          "dmxRange": [
+            172,
+            213
+          ],
+          "type": "Effect",
+          "effectName": "Macro 05"
+        },
+        {
+          "dmxRange": [
+            214,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Macro 06"
+        }
+      ]
+    },
+    "Beam RGBW Macro": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            4
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            5,
+            85
+          ],
+          "type": "Effect",
+          "effectName": "Macro 01"
+        },
+        {
+          "dmxRange": [
+            86,
+            170
+          ],
+          "type": "Effect",
+          "effectName": "Macro 02"
+        },
+        {
+          "dmxRange": [
+            171,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Macro 03"
+        }
+      ]
+    },
+    "Reset": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            199
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            200,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        }
+      ]
+    },
+    "1.Amber": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1.Amber"
+      }
+    },
+    "2.Amber": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2.Amber"
+      }
+    },
+    "3.Amber": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3.Amber"
+      }
+    },
+    "3535 RGB Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3535 RGB Red"
+      }
+    },
+    "3535 RGB Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3535 RGB Green"
+      }
+    },
+    "3535 RGB Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3535 RGB Blue"
+      }
+    },
+    "Beam RGBW Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Beam RGBW Red"
+      }
+    },
+    "Beam RGBW Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Beam RGBW Green"
+      }
+    },
+    "Beam RGBW Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Beam RGBW Blue"
+      }
+    },
+    "Beam RGBW White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Beam RGBW White"
+      }
+    },
+    "1.3535 RGB Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1.3535 RGB Red"
+      }
+    },
+    "1.3535 RGB Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1.3535 RGB Green"
+      }
+    },
+    "1.3535 RGB Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1.3535 RGB Blue"
+      }
+    },
+    "2.3535 RGB Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2.3535 RGB Red"
+      }
+    },
+    "2.3535 RGB Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2.3535 RGB Green"
+      }
+    },
+    "2.3535 RGB Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2.3535 RGB Blue"
+      }
+    },
+    "3.3535 RGB Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3.3535 RGB Red"
+      }
+    },
+    "3.3535 RGB Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3.3535 RGB Green"
+      }
+    },
+    "3.3535 RGB Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3.3535 RGB Blue"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "15-channel",
+      "shortName": "15ch",
+      "channels": [
+        "Pan",
+        "Infinite Pan",
+        "Amber Dimmer",
+        "Amber Strobe",
+        "Amber",
+        "3535 RGB Dimmer",
+        "3535 RGB Strobe",
+        "1.3535 RGB",
+        "2.3535 RGB",
+        "3.3535 RGB",
+        "Beam RGBW",
+        "Amber Macro",
+        "3535 RGB Macro",
+        "Beam RGBW Macro",
+        "Reset"
+      ]
+    },
+    {
+      "name": "20-channel",
+      "shortName": "20ch",
+      "channels": [
+        "Pan",
+        "Infinite Pan",
+        "Amber Dimmer",
+        "Amber Strobe",
+        "1.Amber",
+        "2.Amber",
+        "3.Amber",
+        "3535 RGB Dimmer",
+        "3535 RGB Strobe",
+        "3535 RGB Red",
+        "3535 RGB Green",
+        "3535 RGB Blue",
+        "Beam RGBW Red",
+        "Beam RGBW Green",
+        "Beam RGBW Blue",
+        "Beam RGBW White",
+        "Amber Macro",
+        "3535 RGB Macro",
+        "Beam RGBW Macro",
+        "Reset"
+      ]
+    },
+    {
+      "name": "26-channel",
+      "shortName": "26ch",
+      "channels": [
+        "Pan",
+        "Infinite Pan",
+        "Amber Dimmer",
+        "Amber Strobe",
+        "1.Amber",
+        "2.Amber",
+        "3.Amber",
+        "3535 RGB Dimmer",
+        "3535 RGB Strobe",
+        "1.3535 RGB Red",
+        "1.3535 RGB Green",
+        "1.3535 RGB Blue",
+        "2.3535 RGB Red",
+        "2.3535 RGB Green",
+        "2.3535 RGB Blue",
+        "3.3535 RGB Red",
+        "3.3535 RGB Green",
+        "3.3535 RGB Blue",
+        "Beam RGBW Red",
+        "Beam RGBW Green",
+        "Beam RGBW Blue",
+        "Beam RGBW White",
+        "Amber Macro",
+        "3535 RGB Macro",
+        "Beam RGBW Macro",
+        "Reset"
+      ]
+    }
+  ]
+}

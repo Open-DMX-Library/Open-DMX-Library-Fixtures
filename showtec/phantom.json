@@ -1,0 +1,691 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "phantom",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Showtec"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Lamp-Reset": {
+      "defaultValue": 1,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            3
+          ],
+          "type": "Effect",
+          "effectName": "Shutter closed"
+        },
+        {
+          "dmxRange": [
+            4,
+            63
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            64,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Strobe"
+        },
+        {
+          "dmxRange": [
+            96,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Shutter open"
+        },
+        {
+          "dmxRange": [
+            160,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Pulse-effect 1"
+        },
+        {
+          "dmxRange": [
+            192,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "Pulse-effect 2"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Shutter open"
+        }
+      ]
+    },
+    "No Function": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "NoFunction"
+      }
+    },
+    "Color Wheel": {
+      "defaultValue": 6,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            12
+          ],
+          "type": "Effect",
+          "effectName": "Shutter open"
+        },
+        {
+          "dmxRange": [
+            13,
+            24
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            25,
+            37
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            38,
+            49
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow",
+          "colors": [
+            "#ffff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            50,
+            62
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            63,
+            74
+          ],
+          "type": "ColorPreset",
+          "comment": "Pink",
+          "colors": [
+            "#ffc0cc"
+          ]
+        },
+        {
+          "dmxRange": [
+            75,
+            87
+          ],
+          "type": "Effect",
+          "effectName": "UV"
+        },
+        {
+          "dmxRange": [
+            88,
+            99
+          ],
+          "type": "ColorPreset",
+          "comment": "Light Blue",
+          "colors": [
+            "#add9e6"
+          ]
+        },
+        {
+          "dmxRange": [
+            100,
+            112
+          ],
+          "type": "ColorPreset",
+          "comment": "Orange",
+          "colors": [
+            "#ffa200"
+          ]
+        },
+        {
+          "dmxRange": [
+            113,
+            127
+          ],
+          "type": "ColorPreset",
+          "comment": "Purple",
+          "colors": [
+            "#663399"
+          ]
+        },
+        {
+          "dmxRange": [
+            128,
+            190
+          ],
+          "type": "Effect",
+          "effectName": "Color Change"
+        },
+        {
+          "dmxRange": [
+            191,
+            220
+          ],
+          "type": "Effect",
+          "effectName": "Forwards Rainbow Effect"
+        },
+        {
+          "dmxRange": [
+            221,
+            225
+          ],
+          "type": "Effect",
+          "effectName": "RotOff"
+        },
+        {
+          "dmxRange": [
+            226,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Backwards Rainbow Effect"
+        }
+      ]
+    },
+    "Speed": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "PanTiltSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            1,
+            1
+          ],
+          "type": "PanTiltSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            2,
+            200
+          ],
+          "type": "PanTiltSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            201,
+            204
+          ],
+          "type": "PanTiltSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            205,
+            255
+          ],
+          "type": "PanTiltSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Color Wheel (2)": {
+      "defaultValue": 6,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            12
+          ],
+          "type": "Effect",
+          "effectName": "ShutterOpen"
+        },
+        {
+          "dmxRange": [
+            13,
+            24
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            25,
+            37
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            38,
+            49
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow",
+          "colors": [
+            "#ffff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            50,
+            62
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            63,
+            74
+          ],
+          "type": "ColorPreset",
+          "comment": "Pink",
+          "colors": [
+            "#ffc0cc"
+          ]
+        },
+        {
+          "dmxRange": [
+            75,
+            87
+          ],
+          "type": "Effect",
+          "effectName": "UV"
+        },
+        {
+          "dmxRange": [
+            88,
+            99
+          ],
+          "type": "ColorPreset",
+          "comment": "Light Blue",
+          "colors": [
+            "#add9e6"
+          ]
+        },
+        {
+          "dmxRange": [
+            100,
+            112
+          ],
+          "type": "ColorPreset",
+          "comment": "Orange",
+          "colors": [
+            "#ffa200"
+          ]
+        },
+        {
+          "dmxRange": [
+            113,
+            127
+          ],
+          "type": "ColorPreset",
+          "comment": "Purple",
+          "colors": [
+            "#663399"
+          ]
+        },
+        {
+          "dmxRange": [
+            128,
+            190
+          ],
+          "type": "Effect",
+          "effectName": "Color Change"
+        },
+        {
+          "dmxRange": [
+            191,
+            220
+          ],
+          "type": "Effect",
+          "effectName": "Forwards Rainbow"
+        },
+        {
+          "dmxRange": [
+            221,
+            225
+          ],
+          "type": "Effect",
+          "effectName": "RotOff"
+        },
+        {
+          "dmxRange": [
+            226,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Backwards Rainbow"
+        }
+      ]
+    },
+    "Lamp-Reset (2)": {
+      "defaultValue": 1,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            3
+          ],
+          "type": "Effect",
+          "effectName": "Shutter closed"
+        },
+        {
+          "dmxRange": [
+            4,
+            63
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            64,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Random Strobe"
+        },
+        {
+          "dmxRange": [
+            96,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Shutter open"
+        },
+        {
+          "dmxRange": [
+            160,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Pulse-Effect 1"
+        },
+        {
+          "dmxRange": [
+            192,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "Pulse-Effect 2"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Shutter open"
+        }
+      ]
+    },
+    "Color Wheel (3)": {
+      "defaultValue": 6,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            12
+          ],
+          "type": "Effect",
+          "effectName": "ShutterOpen"
+        },
+        {
+          "dmxRange": [
+            13,
+            24
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            25,
+            37
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            38,
+            49
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow",
+          "colors": [
+            "#ffff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            50,
+            62
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            63,
+            74
+          ],
+          "type": "ColorPreset",
+          "comment": "Pink",
+          "colors": [
+            "#ffc0cc"
+          ]
+        },
+        {
+          "dmxRange": [
+            75,
+            87
+          ],
+          "type": "Effect",
+          "effectName": "UV"
+        },
+        {
+          "dmxRange": [
+            88,
+            99
+          ],
+          "type": "ColorPreset",
+          "comment": "Light Blue",
+          "colors": [
+            "#add9e6"
+          ]
+        },
+        {
+          "dmxRange": [
+            100,
+            112
+          ],
+          "type": "ColorPreset",
+          "comment": "Orange",
+          "colors": [
+            "#ffa200"
+          ]
+        },
+        {
+          "dmxRange": [
+            113,
+            127
+          ],
+          "type": "ColorPreset",
+          "comment": "Purple",
+          "colors": [
+            "#663399"
+          ]
+        },
+        {
+          "dmxRange": [
+            128,
+            190
+          ],
+          "type": "Effect",
+          "effectName": "Color Change"
+        },
+        {
+          "dmxRange": [
+            191,
+            220
+          ],
+          "type": "Effect",
+          "effectName": "Forwards Raindbow"
+        },
+        {
+          "dmxRange": [
+            221,
+            225
+          ],
+          "type": "Effect",
+          "effectName": "RotOff"
+        },
+        {
+          "dmxRange": [
+            226,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Backwards Rainbow"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "5-channel",
+      "shortName": "5ch",
+      "channels": [
+        "Pan",
+        "Tilt",
+        "Lamp-Reset",
+        "No Function",
+        "Color Wheel"
+      ]
+    },
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "Pan",
+        "Tilt",
+        "Speed",
+        "Lamp-Reset",
+        "No Function",
+        "Color Wheel (2)"
+      ]
+    },
+    {
+      "name": "8-channel",
+      "shortName": "8ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Speed",
+        "Lamp-Reset (2)",
+        "No Function",
+        "Color Wheel (3)"
+      ]
+    }
+  ]
+}

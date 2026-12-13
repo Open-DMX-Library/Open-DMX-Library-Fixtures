@@ -1,0 +1,228 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "8x12 Laser Beam Moving",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      10,
+      10,
+      10
+    ],
+    "power": 96,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Motor Position": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Motor Position"
+      }
+    },
+    "Motor Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Function Selection": {
+      "defaultValue": 27,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            55
+          ],
+          "type": "Effect",
+          "effectName": "DMX 14 Channel Control"
+        },
+        {
+          "dmxRange": [
+            56,
+            80
+          ],
+          "type": "Effect",
+          "effectName": "Pulse Change (Motor Controllable)"
+        },
+        {
+          "dmxRange": [
+            81,
+            105
+          ],
+          "type": "Effect",
+          "effectName": "Running (Motor Controllable)"
+        },
+        {
+          "dmxRange": [
+            106,
+            130
+          ],
+          "type": "Effect",
+          "effectName": "Voice Control 1 (Motor Controllable)"
+        },
+        {
+          "dmxRange": [
+            131,
+            155
+          ],
+          "type": "Effect",
+          "effectName": "Voice Control 2 (Motor Controllable)"
+        },
+        {
+          "dmxRange": [
+            156,
+            180
+          ],
+          "type": "Effect",
+          "effectName": "Pulse Change (Motor Uncontrollable)"
+        },
+        {
+          "dmxRange": [
+            181,
+            205
+          ],
+          "type": "Effect",
+          "effectName": "Running (Motor Uncontrollable)"
+        },
+        {
+          "dmxRange": [
+            206,
+            230
+          ],
+          "type": "Effect",
+          "effectName": "Voice Control 1 (Motor Uncontrollable)"
+        },
+        {
+          "dmxRange": [
+            231,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Function Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Red 1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red 1"
+      }
+    },
+    "Red 2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red 2"
+      }
+    },
+    "Red 3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red 3"
+      }
+    },
+    "Red 4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red 4"
+      }
+    },
+    "Red 5": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red 5"
+      }
+    },
+    "Red 6": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red 6"
+      }
+    },
+    "Red 7": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red 7"
+      }
+    },
+    "Red 8": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red 8"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "14-channel",
+      "shortName": "14ch",
+      "channels": [
+        "Motor Position",
+        "Motor Speed",
+        "Dimmer",
+        "Strobe",
+        "Function Selection",
+        "Function Speed",
+        "Red 1",
+        "Red 2",
+        "Red 3",
+        "Red 4",
+        "Red 5",
+        "Red 6",
+        "Red 7",
+        "Red 8"
+      ]
+    }
+  ]
+}

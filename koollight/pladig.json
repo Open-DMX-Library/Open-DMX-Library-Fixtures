@@ -1,0 +1,285 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Pladig",
+  "categories": [
+    "Color Changer"
+  ],
+  "meta": {
+    "authors": [
+      "Koollight"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      290,
+      430,
+      290
+    ],
+    "power": 20,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Color": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            14
+          ],
+          "type": "ColorPreset",
+          "comment": "Off",
+          "colors": [
+            "#000000"
+          ]
+        },
+        {
+          "dmxRange": [
+            15,
+            19
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0004"
+          ]
+        },
+        {
+          "dmxRange": [
+            20,
+            24
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#2eff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            25,
+            29
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0015ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            30,
+            34
+          ],
+          "type": "ColorPreset",
+          "comment": "RGB",
+          "colors": [
+            "#ff0015",
+            "#22ff00",
+            "#0019ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            35,
+            39
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue/Red",
+          "colors": [
+            "#0000ff",
+            "#ff0008"
+          ]
+        },
+        {
+          "dmxRange": [
+            40,
+            44
+          ],
+          "type": "ColorPreset",
+          "comment": "Green/Blue",
+          "colors": [
+            "#26ff00",
+            "#0400ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            45,
+            49
+          ],
+          "type": "ColorPreset",
+          "comment": "RGB",
+          "colors": [
+            "#ff0800",
+            "#2eff00",
+            "#0015ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            50,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Work With Other Channels"
+        },
+        {
+          "dmxRange": [
+            100,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode"
+        }
+      ]
+    },
+    "Auto Program": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Auto Program"
+      }
+    },
+    "Auto Program Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "Auto Program Y Axis": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Top to Bottom"
+      }
+    },
+    "Auto Program X Axis": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Left to Right"
+      }
+    },
+    "Auto Program Z Axis": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Inside to Outside"
+      }
+    },
+    "Movement": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Up/Down/Left/Right"
+      }
+    },
+    "Shutter": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            14
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            15,
+            255
+          ],
+          "type": "Intensity"
+        }
+      ]
+    },
+    "Beams": {
+      "defaultValue": 32,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            64
+          ],
+          "type": "Effect",
+          "effectName": "4 Beams"
+        },
+        {
+          "dmxRange": [
+            65,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "3 Beams"
+        },
+        {
+          "dmxRange": [
+            128,
+            190
+          ],
+          "type": "Effect",
+          "effectName": "2 Beams"
+        },
+        {
+          "dmxRange": [
+            191,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "1 Beams"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "10-channel",
+      "shortName": "10ch",
+      "channels": [
+        "Color",
+        "Auto Program",
+        "Auto Program Speed",
+        "Auto Program Y Axis",
+        "Auto Program X Axis",
+        "Auto Program Z Axis",
+        "Movement",
+        "Shutter",
+        "Dimmer",
+        "Beams"
+      ]
+    }
+  ]
+}

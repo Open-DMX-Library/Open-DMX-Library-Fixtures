@@ -1,0 +1,253 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Par Lite LED",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "Coemar"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      210,
+      200,
+      210
+    ],
+    "weight": 3500,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        12,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Master Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Strobe Effect": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "No Effect"
+        },
+        {
+          "dmxRange": [
+            10,
+            57
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            58,
+            59
+          ],
+          "type": "Effect",
+          "effectName": "Strob Off"
+        },
+        {
+          "dmxRange": [
+            60,
+            108
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            109,
+            110
+          ],
+          "type": "Effect",
+          "effectName": "Strob Off2"
+        },
+        {
+          "dmxRange": [
+            111,
+            159
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            160,
+            161
+          ],
+          "type": "Effect",
+          "effectName": "Strob Off3"
+        },
+        {
+          "dmxRange": [
+            162,
+            207
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            208,
+            209
+          ],
+          "type": "Effect",
+          "effectName": "Strob Off4"
+        },
+        {
+          "dmxRange": [
+            210,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Automated Functions": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "no effect"
+        },
+        {
+          "dmxRange": [
+            10,
+            50
+          ],
+          "type": "Effect",
+          "effectName": "Automated Program 1"
+        },
+        {
+          "dmxRange": [
+            51,
+            91
+          ],
+          "type": "Effect",
+          "effectName": "Automated Program 2"
+        },
+        {
+          "dmxRange": [
+            92,
+            132
+          ],
+          "type": "Effect",
+          "effectName": "Automated Program 3"
+        },
+        {
+          "dmxRange": [
+            133,
+            173
+          ],
+          "type": "Effect",
+          "effectName": "Automated Program 4"
+        },
+        {
+          "dmxRange": [
+            174,
+            214
+          ],
+          "type": "Effect",
+          "effectName": "random proram repeat"
+        },
+        {
+          "dmxRange": [
+            215,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "repeat all programs in sequence"
+        }
+      ]
+    },
+    "Speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "Pause": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "pause time between colors"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe Effect",
+        "Automated Functions"
+      ]
+    },
+    {
+      "name": "8-channel",
+      "shortName": "8ch",
+      "channels": [
+        "Master Dimmer",
+        "Speed",
+        "Pause",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe Effect",
+        "Automated Functions"
+      ]
+    }
+  ]
+}

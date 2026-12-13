@@ -1,0 +1,3221 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Barco MDL1200",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 1832,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        40,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 540,
+      "tiltMax": 270
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Intensity": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Zoom": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom linear"
+      }
+    },
+    "Focus": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Focus linear"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 15,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            31
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            32,
+            47
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            48,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Cyan": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Cyan"
+      }
+    },
+    "Magenta": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Magenta"
+      }
+    },
+    "Yellow": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Yellow"
+      }
+    },
+    "CTO Filter": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "CTO Filter linear"
+      }
+    },
+    "Mode": {
+      "defaultValue": 15,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "Light Mode"
+        },
+        {
+          "dmxRange": [
+            32,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Video Mode Circular"
+        },
+        {
+          "dmxRange": [
+            64,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Video Mode"
+        },
+        {
+          "dmxRange": [
+            96,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Iris": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            190
+          ],
+          "type": "Effect",
+          "effectName": "Iris linear"
+        },
+        {
+          "dmxRange": [
+            191,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Control Channel": {
+      "defaultValue": 15,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "Off"
+        },
+        {
+          "dmxRange": [
+            32,
+            47
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        },
+        {
+          "dmxRange": [
+            48,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Homing without Pan/Tilt"
+        },
+        {
+          "dmxRange": [
+            64,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "Homing Only Pan/Tilt"
+        },
+        {
+          "dmxRange": [
+            80,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Homing Only CMY"
+        },
+        {
+          "dmxRange": [
+            96,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Lamp On"
+        },
+        {
+          "dmxRange": [
+            128,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Lamp Off"
+        },
+        {
+          "dmxRange": [
+            160,
+            191
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            192,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "EMP On/Off"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Source Selection": {
+      "defaultValue": 15,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "No Source"
+        },
+        {
+          "dmxRange": [
+            32,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "RGBHW"
+        },
+        {
+          "dmxRange": [
+            64,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "HD-SDI/SDI"
+        },
+        {
+          "dmxRange": [
+            96,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "DVI"
+        },
+        {
+          "dmxRange": [
+            128,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Media Player"
+        },
+        {
+          "dmxRange": [
+            160,
+            191
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            192,
+            223
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Contrast": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Contrast"
+      }
+    },
+    "Saturation": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Saturation"
+      }
+    },
+    "Orientation": {
+      "defaultValue": 15,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "Normal"
+        },
+        {
+          "dmxRange": [
+            32,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Mirror"
+        },
+        {
+          "dmxRange": [
+            64,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Flip"
+        },
+        {
+          "dmxRange": [
+            96,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Flip+Mirror"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Blanking Left": {
+      "fineChannelAliases": [
+        "Blanking Left fine"
+      ],
+      "capability": {
+        "type": "Effect",
+        "effectName": "Blanking Left"
+      }
+    },
+    "Blanking Right": {
+      "fineChannelAliases": [
+        "Blanking Right fine"
+      ],
+      "capability": {
+        "type": "Effect",
+        "effectName": "Blanking Right"
+      }
+    },
+    "Blanking Top": {
+      "fineChannelAliases": [
+        "Blanking Top fine"
+      ],
+      "capability": {
+        "type": "Effect",
+        "effectName": "Blanking Top"
+      }
+    },
+    "Blanking Bottom": {
+      "fineChannelAliases": [
+        "Blanking Bottom fine"
+      ],
+      "capability": {
+        "type": "Effect",
+        "effectName": "Blanking Bottom"
+      }
+    },
+    "Soft Edge Left": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Soft Edge Left"
+      }
+    },
+    "Soft Edge Right": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Soft Edge Right"
+      }
+    },
+    "Soft Edge Top": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Soft Edge Top"
+      }
+    },
+    "Soft Edge Bottom": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Soft Edge Bottom"
+      }
+    },
+    "Video Function Select": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "Effect",
+          "effectName": "Off"
+        },
+        {
+          "dmxRange": [
+            8,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Video Parameter": {
+      "fineChannelAliases": [
+        "Video Parameter fine"
+      ],
+      "capability": {
+        "type": "Effect",
+        "effectName": "Video Parameter"
+      }
+    },
+    "Warp": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "Effect",
+          "effectName": "Warp Disabled"
+        },
+        {
+          "dmxRange": [
+            8,
+            15
+          ],
+          "type": "Effect",
+          "effectName": "Load Warp 1"
+        },
+        {
+          "dmxRange": [
+            16,
+            23
+          ],
+          "type": "Effect",
+          "effectName": "Load Warp 2"
+        },
+        {
+          "dmxRange": [
+            24,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "Load Warp 3"
+        },
+        {
+          "dmxRange": [
+            32,
+            39
+          ],
+          "type": "Effect",
+          "effectName": "Load Warp 4"
+        },
+        {
+          "dmxRange": [
+            40,
+            47
+          ],
+          "type": "Effect",
+          "effectName": "Load Warp 5"
+        },
+        {
+          "dmxRange": [
+            48,
+            55
+          ],
+          "type": "Effect",
+          "effectName": "Load Warp 6"
+        },
+        {
+          "dmxRange": [
+            56,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Load Warp 7"
+        },
+        {
+          "dmxRange": [
+            64,
+            71
+          ],
+          "type": "Effect",
+          "effectName": "Load Warp 8"
+        },
+        {
+          "dmxRange": [
+            72,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "Load Warp 9"
+        },
+        {
+          "dmxRange": [
+            80,
+            87
+          ],
+          "type": "Effect",
+          "effectName": "Load Warp 10"
+        },
+        {
+          "dmxRange": [
+            88,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Load Warp 11"
+        },
+        {
+          "dmxRange": [
+            96,
+            103
+          ],
+          "type": "Effect",
+          "effectName": "Load Warp 12"
+        },
+        {
+          "dmxRange": [
+            104,
+            111
+          ],
+          "type": "Effect",
+          "effectName": "Load Warp 13"
+        },
+        {
+          "dmxRange": [
+            112,
+            119
+          ],
+          "type": "Effect",
+          "effectName": "Load Warp 14"
+        },
+        {
+          "dmxRange": [
+            120,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Load Warp 15"
+        },
+        {
+          "dmxRange": [
+            128,
+            135
+          ],
+          "type": "Effect",
+          "effectName": "Load Warp Parameters"
+        },
+        {
+          "dmxRange": [
+            136,
+            247
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            248,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Warp Enabled"
+        }
+      ]
+    },
+    "Warping Parameter": {
+      "fineChannelAliases": [
+        "Warping Parameter fine"
+      ],
+      "capability": {
+        "type": "Effect",
+        "effectName": "Warping Parameter"
+      }
+    },
+    "For Future Expansion": {
+      "capability": {
+        "type": "NoFunction"
+      }
+    },
+    "Matte Layer FX": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            1
+          ],
+          "type": "Effect",
+          "effectName": "Color R G B"
+        },
+        {
+          "dmxRange": [
+            2,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "Rings X Y Z"
+        },
+        {
+          "dmxRange": [
+            6,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "Chess X Y Edge X"
+        },
+        {
+          "dmxRange": [
+            10,
+            13
+          ],
+          "type": "Effect",
+          "effectName": "Interference (C+C) Speed Size Color"
+        },
+        {
+          "dmxRange": [
+            14,
+            17
+          ],
+          "type": "Effect",
+          "effectName": "Interference, Retro (C+C) Speed Red 1 Green 1"
+        },
+        {
+          "dmxRange": [
+            18,
+            21
+          ],
+          "type": "Effect",
+          "effectName": "Interference (R+C) Speed Size Color"
+        },
+        {
+          "dmxRange": [
+            22,
+            25
+          ],
+          "type": "Effect",
+          "effectName": "Interference, Retro (R+C) Speed Size Color"
+        },
+        {
+          "dmxRange": [
+            26,
+            29
+          ],
+          "type": "Effect",
+          "effectName": "Interference, Retro 2 (R+C) Speed Size Color"
+        },
+        {
+          "dmxRange": [
+            30,
+            33
+          ],
+          "type": "Effect",
+          "effectName": "Interference (R+R) Speed Size Color"
+        },
+        {
+          "dmxRange": [
+            34,
+            37
+          ],
+          "type": "Effect",
+          "effectName": "Interference, Retro (R+R) Speed Size Color"
+        },
+        {
+          "dmxRange": [
+            38,
+            41
+          ],
+          "type": "Effect",
+          "effectName": "Clouds Speed Softness Scale"
+        },
+        {
+          "dmxRange": [
+            42,
+            45
+          ],
+          "type": "Effect",
+          "effectName": "Flowers Rotspeed Zoom Color"
+        },
+        {
+          "dmxRange": [
+            46,
+            49
+          ],
+          "type": "Effect",
+          "effectName": "Fog Lightness Speed Brightness"
+        },
+        {
+          "dmxRange": [
+            50,
+            53
+          ],
+          "type": "Effect",
+          "effectName": "Rain Density Angle Speed"
+        },
+        {
+          "dmxRange": [
+            54,
+            57
+          ],
+          "type": "Effect",
+          "effectName": "Starfield Speed Brightness"
+        },
+        {
+          "dmxRange": [
+            58,
+            61
+          ],
+          "type": "Effect",
+          "effectName": "Gradient Hue1 Hue2 Speed"
+        },
+        {
+          "dmxRange": [
+            62,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Matte Layer P1": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Matte Layer P1"
+      }
+    },
+    "Matte Layer P2": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Matte Layer P1"
+      }
+    },
+    "Matte Layer P3": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Matte Layer P1"
+      }
+    },
+    "Warp Selection": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            1
+          ],
+          "type": "Effect",
+          "effectName": "Macro"
+        },
+        {
+          "dmxRange": [
+            2,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "Macro 01"
+        },
+        {
+          "dmxRange": [
+            6,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "Macro 02"
+        },
+        {
+          "dmxRange": [
+            10,
+            13
+          ],
+          "type": "Effect",
+          "effectName": "Macro 03"
+        },
+        {
+          "dmxRange": [
+            14,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Macro"
+        }
+      ]
+    },
+    "Warp Transition": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Warp Transition"
+      }
+    },
+    "Mask": {
+      "defaultValue": 1,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            3
+          ],
+          "type": "Effect",
+          "effectName": "ShutterOpen"
+        },
+        {
+          "dmxRange": [
+            4,
+            7
+          ],
+          "type": "Effect",
+          "effectName": "Circular"
+        },
+        {
+          "dmxRange": [
+            8,
+            11
+          ],
+          "type": "Effect",
+          "effectName": "16-Sided"
+        },
+        {
+          "dmxRange": [
+            12,
+            15
+          ],
+          "type": "Effect",
+          "effectName": "12-Sided"
+        },
+        {
+          "dmxRange": [
+            16,
+            19
+          ],
+          "type": "Effect",
+          "effectName": "8-Sided"
+        },
+        {
+          "dmxRange": [
+            20,
+            23
+          ],
+          "type": "Effect",
+          "effectName": "6-Sided"
+        },
+        {
+          "dmxRange": [
+            24,
+            27
+          ],
+          "type": "Effect",
+          "effectName": "4-Sided"
+        },
+        {
+          "dmxRange": [
+            28,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "3-Sided"
+        },
+        {
+          "dmxRange": [
+            32,
+            35
+          ],
+          "type": "Effect",
+          "effectName": "3-Sided Inverted"
+        },
+        {
+          "dmxRange": [
+            36,
+            39
+          ],
+          "type": "Effect",
+          "effectName": "4-Sided Inverted"
+        },
+        {
+          "dmxRange": [
+            40,
+            43
+          ],
+          "type": "Effect",
+          "effectName": "6-Sided Inverted"
+        },
+        {
+          "dmxRange": [
+            44,
+            47
+          ],
+          "type": "Effect",
+          "effectName": "8-Sided Inverted"
+        },
+        {
+          "dmxRange": [
+            48,
+            51
+          ],
+          "type": "Effect",
+          "effectName": "12-Sided Inverted"
+        },
+        {
+          "dmxRange": [
+            52,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "16-Sided Inverted"
+        }
+      ]
+    },
+    "Mask Size": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Mask Size Small to Large"
+      }
+    },
+    "Mask Index Postion": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Mask Index Postion +/- 90"
+      }
+    },
+    "Mask Aspect Ratio": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Mask Aspect Ratio"
+      }
+    },
+    "Mask Blur": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Mask Blur"
+      }
+    },
+    "Master FX Select": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            1
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            2,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "Radial Blur Level Amount Whirl"
+        },
+        {
+          "dmxRange": [
+            6,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "Motion Blur Blur Amount"
+        },
+        {
+          "dmxRange": [
+            10,
+            13
+          ],
+          "type": "Effect",
+          "effectName": "Color Trafo Level Saturation Hue"
+        },
+        {
+          "dmxRange": [
+            14,
+            17
+          ],
+          "type": "Effect",
+          "effectName": "Multimage Level Size Aspect Ratio"
+        },
+        {
+          "dmxRange": [
+            18,
+            21
+          ],
+          "type": "Effect",
+          "effectName": "Inv Lumakey Level Threshold Softness"
+        },
+        {
+          "dmxRange": [
+            22,
+            25
+          ],
+          "type": "Effect",
+          "effectName": "Shifter Level Speed X Speed Z"
+        },
+        {
+          "dmxRange": [
+            26,
+            29
+          ],
+          "type": "Effect",
+          "effectName": "ChromaKey Level Hue Tolerance"
+        },
+        {
+          "dmxRange": [
+            30,
+            33
+          ],
+          "type": "Effect",
+          "effectName": "Scroller Level Speed X Speed Y"
+        },
+        {
+          "dmxRange": [
+            34,
+            37
+          ],
+          "type": "Effect",
+          "effectName": "Color Studio Level Color Shift A Color Shift B"
+        },
+        {
+          "dmxRange": [
+            38,
+            41
+          ],
+          "type": "Effect",
+          "effectName": "Neon Level Width"
+        },
+        {
+          "dmxRange": [
+            42,
+            45
+          ],
+          "type": "Effect",
+          "effectName": "CTBO Level Filter Brightness"
+        },
+        {
+          "dmxRange": [
+            46,
+            49
+          ],
+          "type": "Effect",
+          "effectName": "DuoTone Level Col1 Col2"
+        },
+        {
+          "dmxRange": [
+            50,
+            53
+          ],
+          "type": "Effect",
+          "effectName": "Palette Level Red Green"
+        },
+        {
+          "dmxRange": [
+            54,
+            57
+          ],
+          "type": "Effect",
+          "effectName": "Bloom Level Bloom"
+        },
+        {
+          "dmxRange": [
+            58,
+            61
+          ],
+          "type": "Effect",
+          "effectName": "Interlace Level Stripes Saturation"
+        },
+        {
+          "dmxRange": [
+            62,
+            65
+          ],
+          "type": "Effect",
+          "effectName": "Noise Level Frequency Grain"
+        },
+        {
+          "dmxRange": [
+            66,
+            69
+          ],
+          "type": "Effect",
+          "effectName": "Rings Level Rings"
+        },
+        {
+          "dmxRange": [
+            70,
+            73
+          ],
+          "type": "Effect",
+          "effectName": "CubeStyle Level Size SpeedB"
+        },
+        {
+          "dmxRange": [
+            74,
+            77
+          ],
+          "type": "Effect",
+          "effectName": "LED Level Density Softness"
+        },
+        {
+          "dmxRange": [
+            78,
+            81
+          ],
+          "type": "Effect",
+          "effectName": "Pixalate Level Pixels"
+        },
+        {
+          "dmxRange": [
+            82,
+            85
+          ],
+          "type": "Effect",
+          "effectName": "Halftone Level Size Angle"
+        },
+        {
+          "dmxRange": [
+            86,
+            89
+          ],
+          "type": "Effect",
+          "effectName": "Plasma Level Random Distortion Animation Speed"
+        },
+        {
+          "dmxRange": [
+            90,
+            93
+          ],
+          "type": "Effect",
+          "effectName": "Flower Level Flora"
+        },
+        {
+          "dmxRange": [
+            94,
+            97
+          ],
+          "type": "Effect",
+          "effectName": "Flip Level Flip X Flip Y"
+        },
+        {
+          "dmxRange": [
+            98,
+            101
+          ],
+          "type": "Effect",
+          "effectName": "Rotozoom Level Rotation Zoom Out"
+        },
+        {
+          "dmxRange": [
+            102,
+            105
+          ],
+          "type": "Effect",
+          "effectName": "Glass Level Glass"
+        },
+        {
+          "dmxRange": [
+            106,
+            109
+          ],
+          "type": "Effect",
+          "effectName": "Aqua Level Wave Speed"
+        },
+        {
+          "dmxRange": [
+            110,
+            113
+          ],
+          "type": "Effect",
+          "effectName": "Tunnel Level Zoom Speed Camera"
+        },
+        {
+          "dmxRange": [
+            114,
+            117
+          ],
+          "type": "Effect",
+          "effectName": "Planes Level Wip Distplanes"
+        },
+        {
+          "dmxRange": [
+            118,
+            121
+          ],
+          "type": "Effect",
+          "effectName": "Fluid Distortion Level Speed A Speed B"
+        },
+        {
+          "dmxRange": [
+            122,
+            125
+          ],
+          "type": "Effect",
+          "effectName": "Alphabet Level Zoom Digits"
+        },
+        {
+          "dmxRange": [
+            126,
+            129
+          ],
+          "type": "Effect",
+          "effectName": "Rimple Level Numwaves Speed"
+        },
+        {
+          "dmxRange": [
+            130,
+            133
+          ],
+          "type": "Effect",
+          "effectName": "Wave Level Wave"
+        },
+        {
+          "dmxRange": [
+            134,
+            137
+          ],
+          "type": "Effect",
+          "effectName": "Jitter Level Speed Zoom"
+        },
+        {
+          "dmxRange": [
+            138,
+            141
+          ],
+          "type": "Effect",
+          "effectName": "Stripes Level Frequency Scale"
+        },
+        {
+          "dmxRange": [
+            142,
+            145
+          ],
+          "type": "Effect",
+          "effectName": "Infinite Zoom Level Zoom Speed & Direction"
+        },
+        {
+          "dmxRange": [
+            146,
+            149
+          ],
+          "type": "Effect",
+          "effectName": "Infinity Level Speed"
+        },
+        {
+          "dmxRange": [
+            150,
+            153
+          ],
+          "type": "Effect",
+          "effectName": "Blinder Level"
+        },
+        {
+          "dmxRange": [
+            154,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Master FX Parameter 1": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Master FX Parameter 1"
+      }
+    },
+    "Master FX Parameter 2": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Master FX Parameter 2"
+      }
+    },
+    "Master FX Parameter 3": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Master FX Parameter 3"
+      }
+    },
+    "Keystone/Polygon A1": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Keystone/Polygon A1"
+      }
+    },
+    "Keystone/Polygon A2": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Keystone/Polygon A2"
+      }
+    },
+    "Keystone/Polygon B1": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Keystone/Polygon B1"
+      }
+    },
+    "Keystone/Polygon B2": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Keystone/Polygon B2"
+      }
+    },
+    "Keystone/Polygon C1": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Keystone/Polygon C1"
+      }
+    },
+    "Keystone/Polygon C2": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Keystone/Polygon C2"
+      }
+    },
+    "Keystone/Polygon D1": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Keystone/Polygon D1"
+      }
+    },
+    "Keystone/Polygon D2": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Keystone/Polygon D2"
+      }
+    },
+    "Blank Select 1": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Blank Select"
+      }
+    },
+    "Chip Select 1": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Chip Select"
+      }
+    },
+    "IN Frame 1": {
+      "fineChannelAliases": [
+        "IN Frame 1 fine"
+      ],
+      "capability": {
+        "type": "Effect",
+        "effectName": "IN Frame"
+      }
+    },
+    "OUT Frame 1": {
+      "fineChannelAliases": [
+        "OUT Frame 1 fine"
+      ],
+      "capability": {
+        "type": "Effect",
+        "effectName": "OUT Frame"
+      }
+    },
+    "Image Transition 1": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            1
+          ],
+          "type": "Effect",
+          "effectName": "Bottom to Top"
+        },
+        {
+          "dmxRange": [
+            2,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "Bounce"
+        },
+        {
+          "dmxRange": [
+            6,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "Corner Zoom"
+        },
+        {
+          "dmxRange": [
+            10,
+            13
+          ],
+          "type": "Effect",
+          "effectName": "Fade"
+        },
+        {
+          "dmxRange": [
+            14,
+            17
+          ],
+          "type": "Effect",
+          "effectName": "Iris"
+        },
+        {
+          "dmxRange": [
+            18,
+            21
+          ],
+          "type": "Effect",
+          "effectName": "Left to Right"
+        },
+        {
+          "dmxRange": [
+            22,
+            25
+          ],
+          "type": "Effect",
+          "effectName": "Multiple Iris"
+        },
+        {
+          "dmxRange": [
+            26,
+            29
+          ],
+          "type": "Effect",
+          "effectName": "Right to Left"
+        },
+        {
+          "dmxRange": [
+            30,
+            33
+          ],
+          "type": "Effect",
+          "effectName": "Rotate and Zoom"
+        },
+        {
+          "dmxRange": [
+            34,
+            37
+          ],
+          "type": "Effect",
+          "effectName": "Shear Flip"
+        },
+        {
+          "dmxRange": [
+            38,
+            41
+          ],
+          "type": "Effect",
+          "effectName": "Shutter"
+        },
+        {
+          "dmxRange": [
+            42,
+            45
+          ],
+          "type": "Effect",
+          "effectName": "Spherical Zoom"
+        },
+        {
+          "dmxRange": [
+            46,
+            49
+          ],
+          "type": "Effect",
+          "effectName": "Top to Bottom"
+        },
+        {
+          "dmxRange": [
+            50,
+            53
+          ],
+          "type": "Effect",
+          "effectName": "Zoom"
+        },
+        {
+          "dmxRange": [
+            54,
+            57
+          ],
+          "type": "Effect",
+          "effectName": "SuperBall 1"
+        },
+        {
+          "dmxRange": [
+            58,
+            61
+          ],
+          "type": "Effect",
+          "effectName": "SuperBall 2"
+        },
+        {
+          "dmxRange": [
+            62,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Transition Timing 1": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Transition Timing"
+      }
+    },
+    "Playback Mode 1": {
+      "defaultValue": 1,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            3
+          ],
+          "type": "Effect",
+          "effectName": "Forward Once"
+        },
+        {
+          "dmxRange": [
+            4,
+            7
+          ],
+          "type": "Effect",
+          "effectName": "Forward Loop"
+        },
+        {
+          "dmxRange": [
+            8,
+            11
+          ],
+          "type": "Effect",
+          "effectName": "Backward Once"
+        },
+        {
+          "dmxRange": [
+            12,
+            15
+          ],
+          "type": "Effect",
+          "effectName": "Backward Loop"
+        },
+        {
+          "dmxRange": [
+            16,
+            19
+          ],
+          "type": "Effect",
+          "effectName": "Ping Pong"
+        },
+        {
+          "dmxRange": [
+            20,
+            23
+          ],
+          "type": "Effect",
+          "effectName": "Random"
+        },
+        {
+          "dmxRange": [
+            24,
+            27
+          ],
+          "type": "Effect",
+          "effectName": "Single Frame Selected by IN Frame Value"
+        },
+        {
+          "dmxRange": [
+            28,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "Single Frame Selected by OUT Frame Value"
+        },
+        {
+          "dmxRange": [
+            32,
+            35
+          ],
+          "type": "Effect",
+          "effectName": "Paused"
+        },
+        {
+          "dmxRange": [
+            36,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Playback Speed 1": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Opacity 1": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Opacity"
+      }
+    },
+    "Contrast 1": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Contrast"
+      }
+    },
+    "Red 1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red 1"
+      }
+    },
+    "Green 1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green 1"
+      }
+    },
+    "Blue 1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue 1"
+      }
+    },
+    "Scale 1": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom linear"
+      }
+    },
+    "Image X Position 1": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Image Y Position 1": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Aspect Ratio 1": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Aspect Ratio"
+      }
+    },
+    "Image Rotation Speed/Position 1": {
+      "fineChannelAliases": [
+        "Image Rotation Speed/Position 1 fine"
+      ],
+      "defaultValue": "25%",
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Rotated Image Between -180 and 180"
+        },
+        {
+          "dmxRange": [
+            128,
+            192
+          ],
+          "type": "Effect",
+          "effectName": "Continous Rotation from Fast to Slow in CCW"
+        },
+        {
+          "dmxRange": [
+            193,
+            193
+          ],
+          "type": "Effect",
+          "effectName": "Still Image"
+        },
+        {
+          "dmxRange": [
+            194,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Continous Rotation from Slow to Fast in CW"
+        }
+      ]
+    },
+    "Image Blur 1": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Image Blur"
+      }
+    },
+    "FX Select 1": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            1
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            2,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "Radial Blur Level Amount Whirl"
+        },
+        {
+          "dmxRange": [
+            6,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "Motion Blur Blur Amount"
+        },
+        {
+          "dmxRange": [
+            10,
+            13
+          ],
+          "type": "Effect",
+          "effectName": "Color Trafo Level Saturation Hue"
+        },
+        {
+          "dmxRange": [
+            14,
+            17
+          ],
+          "type": "Effect",
+          "effectName": "Multimage Level Size Aspect Ratio"
+        },
+        {
+          "dmxRange": [
+            18,
+            21
+          ],
+          "type": "Effect",
+          "effectName": "Inv Lumakey Level Threshold Softness"
+        },
+        {
+          "dmxRange": [
+            22,
+            25
+          ],
+          "type": "Effect",
+          "effectName": "Shifter Level Speed X Speed Z"
+        },
+        {
+          "dmxRange": [
+            26,
+            29
+          ],
+          "type": "Effect",
+          "effectName": "ChromaKey Level Hue Tolerance"
+        },
+        {
+          "dmxRange": [
+            30,
+            33
+          ],
+          "type": "Effect",
+          "effectName": "Scroller Level Speed X Speed Y"
+        },
+        {
+          "dmxRange": [
+            34,
+            37
+          ],
+          "type": "Effect",
+          "effectName": "Color Studio Level Color Shift A Color Shift B"
+        },
+        {
+          "dmxRange": [
+            38,
+            41
+          ],
+          "type": "Effect",
+          "effectName": "Neon Level Width"
+        },
+        {
+          "dmxRange": [
+            42,
+            45
+          ],
+          "type": "Effect",
+          "effectName": "CTBO Level Filter Brightness"
+        },
+        {
+          "dmxRange": [
+            46,
+            49
+          ],
+          "type": "Effect",
+          "effectName": "DuoTone Level Col1 Col2"
+        },
+        {
+          "dmxRange": [
+            50,
+            53
+          ],
+          "type": "Effect",
+          "effectName": "Palette Level Red Green"
+        },
+        {
+          "dmxRange": [
+            54,
+            57
+          ],
+          "type": "Effect",
+          "effectName": "Bloom Level Bloom"
+        },
+        {
+          "dmxRange": [
+            58,
+            61
+          ],
+          "type": "Effect",
+          "effectName": "Interlace Level Stripes Saturation"
+        },
+        {
+          "dmxRange": [
+            62,
+            65
+          ],
+          "type": "Effect",
+          "effectName": "Noise Level Frequency Grain"
+        },
+        {
+          "dmxRange": [
+            66,
+            69
+          ],
+          "type": "Effect",
+          "effectName": "Rings Level Rings"
+        },
+        {
+          "dmxRange": [
+            70,
+            73
+          ],
+          "type": "Effect",
+          "effectName": "CubeStyle Level Size SpeedB"
+        },
+        {
+          "dmxRange": [
+            74,
+            77
+          ],
+          "type": "Effect",
+          "effectName": "LED Level Density Softness"
+        },
+        {
+          "dmxRange": [
+            78,
+            81
+          ],
+          "type": "Effect",
+          "effectName": "Pixalate Level Pixels"
+        },
+        {
+          "dmxRange": [
+            82,
+            85
+          ],
+          "type": "Effect",
+          "effectName": "Halftone Level Size Angle"
+        },
+        {
+          "dmxRange": [
+            86,
+            89
+          ],
+          "type": "Effect",
+          "effectName": "Plasma Level Random Distortion Animation Speed"
+        },
+        {
+          "dmxRange": [
+            90,
+            93
+          ],
+          "type": "Effect",
+          "effectName": "Flower Level Flora"
+        },
+        {
+          "dmxRange": [
+            94,
+            97
+          ],
+          "type": "Effect",
+          "effectName": "Flip Level Flip X Flip Y"
+        },
+        {
+          "dmxRange": [
+            98,
+            101
+          ],
+          "type": "Effect",
+          "effectName": "Rotozoom Level Rotation Zoom Out"
+        },
+        {
+          "dmxRange": [
+            102,
+            105
+          ],
+          "type": "Effect",
+          "effectName": "Glass Level Glass"
+        },
+        {
+          "dmxRange": [
+            106,
+            109
+          ],
+          "type": "Effect",
+          "effectName": "Aqua Level Wave Speed"
+        },
+        {
+          "dmxRange": [
+            110,
+            113
+          ],
+          "type": "Effect",
+          "effectName": "Tunnel Level Zoom Speed Camera"
+        },
+        {
+          "dmxRange": [
+            114,
+            117
+          ],
+          "type": "Effect",
+          "effectName": "Planes Level Wip Distplanes"
+        },
+        {
+          "dmxRange": [
+            118,
+            121
+          ],
+          "type": "Effect",
+          "effectName": "Fluid Distortion Level Speed A Speed B"
+        },
+        {
+          "dmxRange": [
+            122,
+            125
+          ],
+          "type": "Effect",
+          "effectName": "Alphabet Level Zoom Digits"
+        },
+        {
+          "dmxRange": [
+            126,
+            129
+          ],
+          "type": "Effect",
+          "effectName": "Rimple Level Numwaves Speed"
+        },
+        {
+          "dmxRange": [
+            130,
+            133
+          ],
+          "type": "Effect",
+          "effectName": "Wave Level Wave"
+        },
+        {
+          "dmxRange": [
+            134,
+            137
+          ],
+          "type": "Effect",
+          "effectName": "Jitter Level Speed Zoom"
+        },
+        {
+          "dmxRange": [
+            138,
+            141
+          ],
+          "type": "Effect",
+          "effectName": "Stripes Level Frequency Scale"
+        },
+        {
+          "dmxRange": [
+            142,
+            145
+          ],
+          "type": "Effect",
+          "effectName": "Infinite Zoom Level Zoom Speed & Direction"
+        },
+        {
+          "dmxRange": [
+            146,
+            149
+          ],
+          "type": "Effect",
+          "effectName": "Infinity Level Speed"
+        },
+        {
+          "dmxRange": [
+            150,
+            153
+          ],
+          "type": "Effect",
+          "effectName": "Blinder Level"
+        },
+        {
+          "dmxRange": [
+            154,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "FX Parameter1 1": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "FX Parameter1"
+      }
+    },
+    "FX Parameter2 1": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "FX Parameter2"
+      }
+    },
+    "FX Parameter3 1": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "FX Parameter3"
+      }
+    },
+    "Layer 1 Combination Mode": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "Effect",
+          "effectName": "Add Dissolve"
+        },
+        {
+          "dmxRange": [
+            8,
+            23
+          ],
+          "type": "Effect",
+          "effectName": "Sub Dissolve"
+        },
+        {
+          "dmxRange": [
+            24,
+            39
+          ],
+          "type": "Effect",
+          "effectName": "Darken"
+        },
+        {
+          "dmxRange": [
+            40,
+            55
+          ],
+          "type": "Effect",
+          "effectName": "Lighten"
+        },
+        {
+          "dmxRange": [
+            56,
+            71
+          ],
+          "type": "Effect",
+          "effectName": "Softlight"
+        },
+        {
+          "dmxRange": [
+            72,
+            87
+          ],
+          "type": "Effect",
+          "effectName": "Softlight Inverse"
+        },
+        {
+          "dmxRange": [
+            88,
+            103
+          ],
+          "type": "Effect",
+          "effectName": "Hardlight"
+        },
+        {
+          "dmxRange": [
+            104,
+            119
+          ],
+          "type": "Effect",
+          "effectName": "Overlay"
+        },
+        {
+          "dmxRange": [
+            120,
+            135
+          ],
+          "type": "Effect",
+          "effectName": "Difference"
+        },
+        {
+          "dmxRange": [
+            136,
+            151
+          ],
+          "type": "Effect",
+          "effectName": "Multiply"
+        },
+        {
+          "dmxRange": [
+            152,
+            167
+          ],
+          "type": "Effect",
+          "effectName": "Screen"
+        },
+        {
+          "dmxRange": [
+            168,
+            183
+          ],
+          "type": "Effect",
+          "effectName": "Opaque"
+        },
+        {
+          "dmxRange": [
+            184,
+            199
+          ],
+          "type": "Effect",
+          "effectName": "Sprite"
+        },
+        {
+          "dmxRange": [
+            200,
+            215
+          ],
+          "type": "Effect",
+          "effectName": "Luminance Key"
+        },
+        {
+          "dmxRange": [
+            216,
+            231
+          ],
+          "type": "Effect",
+          "effectName": "Matte"
+        },
+        {
+          "dmxRange": [
+            232,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Blank Select 2": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Blank Select"
+      }
+    },
+    "Chip Select 2": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Chip Select"
+      }
+    },
+    "IN Frame 2": {
+      "fineChannelAliases": [
+        "IN Frame 2 fine"
+      ],
+      "capability": {
+        "type": "Effect",
+        "effectName": "IN Frame"
+      }
+    },
+    "OUT Frame 2": {
+      "fineChannelAliases": [
+        "OUT Frame 2 fine"
+      ],
+      "capability": {
+        "type": "Effect",
+        "effectName": "OUT Frame"
+      }
+    },
+    "Image Transition 2": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            1
+          ],
+          "type": "Effect",
+          "effectName": "Bottom to Top"
+        },
+        {
+          "dmxRange": [
+            2,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "Bounce"
+        },
+        {
+          "dmxRange": [
+            6,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "Corner Zoom"
+        },
+        {
+          "dmxRange": [
+            10,
+            13
+          ],
+          "type": "Effect",
+          "effectName": "Fade"
+        },
+        {
+          "dmxRange": [
+            14,
+            17
+          ],
+          "type": "Effect",
+          "effectName": "Iris"
+        },
+        {
+          "dmxRange": [
+            18,
+            21
+          ],
+          "type": "Effect",
+          "effectName": "Left to Right"
+        },
+        {
+          "dmxRange": [
+            22,
+            25
+          ],
+          "type": "Effect",
+          "effectName": "Multiple Iris"
+        },
+        {
+          "dmxRange": [
+            26,
+            29
+          ],
+          "type": "Effect",
+          "effectName": "Right to Left"
+        },
+        {
+          "dmxRange": [
+            30,
+            33
+          ],
+          "type": "Effect",
+          "effectName": "Rotate and Zoom"
+        },
+        {
+          "dmxRange": [
+            34,
+            37
+          ],
+          "type": "Effect",
+          "effectName": "Shear Flip"
+        },
+        {
+          "dmxRange": [
+            38,
+            41
+          ],
+          "type": "Effect",
+          "effectName": "Shutter"
+        },
+        {
+          "dmxRange": [
+            42,
+            45
+          ],
+          "type": "Effect",
+          "effectName": "Spherical Zoom"
+        },
+        {
+          "dmxRange": [
+            46,
+            49
+          ],
+          "type": "Effect",
+          "effectName": "Top to Bottom"
+        },
+        {
+          "dmxRange": [
+            50,
+            53
+          ],
+          "type": "Effect",
+          "effectName": "Zoom"
+        },
+        {
+          "dmxRange": [
+            54,
+            57
+          ],
+          "type": "Effect",
+          "effectName": "SuperBall 1"
+        },
+        {
+          "dmxRange": [
+            58,
+            61
+          ],
+          "type": "Effect",
+          "effectName": "SuperBall 2"
+        },
+        {
+          "dmxRange": [
+            62,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Transition Timing 2": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Transition Timing"
+      }
+    },
+    "Playback Mode 2": {
+      "defaultValue": 1,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            3
+          ],
+          "type": "Effect",
+          "effectName": "Forward Once"
+        },
+        {
+          "dmxRange": [
+            4,
+            7
+          ],
+          "type": "Effect",
+          "effectName": "Forward Loop"
+        },
+        {
+          "dmxRange": [
+            8,
+            11
+          ],
+          "type": "Effect",
+          "effectName": "Backward Once"
+        },
+        {
+          "dmxRange": [
+            12,
+            15
+          ],
+          "type": "Effect",
+          "effectName": "Backward Loop"
+        },
+        {
+          "dmxRange": [
+            16,
+            19
+          ],
+          "type": "Effect",
+          "effectName": "Ping Pong"
+        },
+        {
+          "dmxRange": [
+            20,
+            23
+          ],
+          "type": "Effect",
+          "effectName": "Random"
+        },
+        {
+          "dmxRange": [
+            24,
+            27
+          ],
+          "type": "Effect",
+          "effectName": "Single Frame Selected by IN Frame Value"
+        },
+        {
+          "dmxRange": [
+            28,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "Single Frame Selected by OUT Frame Value"
+        },
+        {
+          "dmxRange": [
+            32,
+            35
+          ],
+          "type": "Effect",
+          "effectName": "Paused"
+        },
+        {
+          "dmxRange": [
+            36,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Playback Speed 2": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Opacity 2": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Opacity"
+      }
+    },
+    "Contrast 2": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Contrast"
+      }
+    },
+    "Red 2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red 2"
+      }
+    },
+    "Green 2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green 2"
+      }
+    },
+    "Blue 2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue 2"
+      }
+    },
+    "Scale 2": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom linear"
+      }
+    },
+    "Image X Position 2": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Image Y Position 2": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Aspect Ratio 2": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Aspect Ratio"
+      }
+    },
+    "Image Rotation Speed/Position 2": {
+      "fineChannelAliases": [
+        "Image Rotation Speed/Position 2 fine"
+      ],
+      "defaultValue": "25%",
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Rotated Image Between -180 and 180"
+        },
+        {
+          "dmxRange": [
+            128,
+            192
+          ],
+          "type": "Effect",
+          "effectName": "Continous Rotation from Fast to Slow in CCW"
+        },
+        {
+          "dmxRange": [
+            193,
+            193
+          ],
+          "type": "Effect",
+          "effectName": "Still Image"
+        },
+        {
+          "dmxRange": [
+            194,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Continous Rotation from Slow to Fast in CW"
+        }
+      ]
+    },
+    "Image Blur 2": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Image Blur"
+      }
+    },
+    "FX Select 2": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            1
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            2,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "Radial Blur Level Amount Whirl"
+        },
+        {
+          "dmxRange": [
+            6,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "Motion Blur Blur Amount"
+        },
+        {
+          "dmxRange": [
+            10,
+            13
+          ],
+          "type": "Effect",
+          "effectName": "Color Trafo Level Saturation Hue"
+        },
+        {
+          "dmxRange": [
+            14,
+            17
+          ],
+          "type": "Effect",
+          "effectName": "Multimage Level Size Aspect Ratio"
+        },
+        {
+          "dmxRange": [
+            18,
+            21
+          ],
+          "type": "Effect",
+          "effectName": "Inv Lumakey Level Threshold Softness"
+        },
+        {
+          "dmxRange": [
+            22,
+            25
+          ],
+          "type": "Effect",
+          "effectName": "Shifter Level Speed X Speed Z"
+        },
+        {
+          "dmxRange": [
+            26,
+            29
+          ],
+          "type": "Effect",
+          "effectName": "ChromaKey Level Hue Tolerance"
+        },
+        {
+          "dmxRange": [
+            30,
+            33
+          ],
+          "type": "Effect",
+          "effectName": "Scroller Level Speed X Speed Y"
+        },
+        {
+          "dmxRange": [
+            34,
+            37
+          ],
+          "type": "Effect",
+          "effectName": "Color Studio Level Color Shift A Color Shift B"
+        },
+        {
+          "dmxRange": [
+            38,
+            41
+          ],
+          "type": "Effect",
+          "effectName": "Neon Level Width"
+        },
+        {
+          "dmxRange": [
+            42,
+            45
+          ],
+          "type": "Effect",
+          "effectName": "CTBO Level Filter Brightness"
+        },
+        {
+          "dmxRange": [
+            46,
+            49
+          ],
+          "type": "Effect",
+          "effectName": "DuoTone Level Col1 Col2"
+        },
+        {
+          "dmxRange": [
+            50,
+            53
+          ],
+          "type": "Effect",
+          "effectName": "Palette Level Red Green"
+        },
+        {
+          "dmxRange": [
+            54,
+            57
+          ],
+          "type": "Effect",
+          "effectName": "Bloom Level Bloom"
+        },
+        {
+          "dmxRange": [
+            58,
+            61
+          ],
+          "type": "Effect",
+          "effectName": "Interlace Level Stripes Saturation"
+        },
+        {
+          "dmxRange": [
+            62,
+            65
+          ],
+          "type": "Effect",
+          "effectName": "Noise Level Frequency Grain"
+        },
+        {
+          "dmxRange": [
+            66,
+            69
+          ],
+          "type": "Effect",
+          "effectName": "Rings Level Rings"
+        },
+        {
+          "dmxRange": [
+            70,
+            73
+          ],
+          "type": "Effect",
+          "effectName": "CubeStyle Level Size SpeedB"
+        },
+        {
+          "dmxRange": [
+            74,
+            77
+          ],
+          "type": "Effect",
+          "effectName": "LED Level Density Softness"
+        },
+        {
+          "dmxRange": [
+            78,
+            81
+          ],
+          "type": "Effect",
+          "effectName": "Pixalate Level Pixels"
+        },
+        {
+          "dmxRange": [
+            82,
+            85
+          ],
+          "type": "Effect",
+          "effectName": "Halftone Level Size Angle"
+        },
+        {
+          "dmxRange": [
+            86,
+            89
+          ],
+          "type": "Effect",
+          "effectName": "Plasma Level Random Distortion Animation Speed"
+        },
+        {
+          "dmxRange": [
+            90,
+            93
+          ],
+          "type": "Effect",
+          "effectName": "Flower Level Flora"
+        },
+        {
+          "dmxRange": [
+            94,
+            97
+          ],
+          "type": "Effect",
+          "effectName": "Flip Level Flip X Flip Y"
+        },
+        {
+          "dmxRange": [
+            98,
+            101
+          ],
+          "type": "Effect",
+          "effectName": "Rotozoom Level Rotation Zoom Out"
+        },
+        {
+          "dmxRange": [
+            102,
+            105
+          ],
+          "type": "Effect",
+          "effectName": "Glass Level Glass"
+        },
+        {
+          "dmxRange": [
+            106,
+            109
+          ],
+          "type": "Effect",
+          "effectName": "Aqua Level Wave Speed"
+        },
+        {
+          "dmxRange": [
+            110,
+            113
+          ],
+          "type": "Effect",
+          "effectName": "Tunnel Level Zoom Speed Camera"
+        },
+        {
+          "dmxRange": [
+            114,
+            117
+          ],
+          "type": "Effect",
+          "effectName": "Planes Level Wip Distplanes"
+        },
+        {
+          "dmxRange": [
+            118,
+            121
+          ],
+          "type": "Effect",
+          "effectName": "Fluid Distortion Level Speed A Speed B"
+        },
+        {
+          "dmxRange": [
+            122,
+            125
+          ],
+          "type": "Effect",
+          "effectName": "Alphabet Level Zoom Digits"
+        },
+        {
+          "dmxRange": [
+            126,
+            129
+          ],
+          "type": "Effect",
+          "effectName": "Rimple Level Numwaves Speed"
+        },
+        {
+          "dmxRange": [
+            130,
+            133
+          ],
+          "type": "Effect",
+          "effectName": "Wave Level Wave"
+        },
+        {
+          "dmxRange": [
+            134,
+            137
+          ],
+          "type": "Effect",
+          "effectName": "Jitter Level Speed Zoom"
+        },
+        {
+          "dmxRange": [
+            138,
+            141
+          ],
+          "type": "Effect",
+          "effectName": "Stripes Level Frequency Scale"
+        },
+        {
+          "dmxRange": [
+            142,
+            145
+          ],
+          "type": "Effect",
+          "effectName": "Infinite Zoom Level Zoom Speed & Direction"
+        },
+        {
+          "dmxRange": [
+            146,
+            149
+          ],
+          "type": "Effect",
+          "effectName": "Infinity Level Speed"
+        },
+        {
+          "dmxRange": [
+            150,
+            153
+          ],
+          "type": "Effect",
+          "effectName": "Blinder Level"
+        },
+        {
+          "dmxRange": [
+            154,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "FX Parameter1 2": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "FX Parameter1"
+      }
+    },
+    "FX Parameter2 2": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "FX Parameter2"
+      }
+    },
+    "FX Parameter3 2": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "FX Parameter3"
+      }
+    },
+    "Layer 2 Combination Mode": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "Effect",
+          "effectName": "Add Dissolve"
+        },
+        {
+          "dmxRange": [
+            8,
+            23
+          ],
+          "type": "Effect",
+          "effectName": "Sub Dissolve"
+        },
+        {
+          "dmxRange": [
+            24,
+            39
+          ],
+          "type": "Effect",
+          "effectName": "Darken"
+        },
+        {
+          "dmxRange": [
+            40,
+            55
+          ],
+          "type": "Effect",
+          "effectName": "Lighten"
+        },
+        {
+          "dmxRange": [
+            56,
+            71
+          ],
+          "type": "Effect",
+          "effectName": "Softlight"
+        },
+        {
+          "dmxRange": [
+            72,
+            87
+          ],
+          "type": "Effect",
+          "effectName": "Softlight Inverse"
+        },
+        {
+          "dmxRange": [
+            88,
+            103
+          ],
+          "type": "Effect",
+          "effectName": "Hardlight"
+        },
+        {
+          "dmxRange": [
+            104,
+            119
+          ],
+          "type": "Effect",
+          "effectName": "Overlay"
+        },
+        {
+          "dmxRange": [
+            120,
+            135
+          ],
+          "type": "Effect",
+          "effectName": "Difference"
+        },
+        {
+          "dmxRange": [
+            136,
+            151
+          ],
+          "type": "Effect",
+          "effectName": "Multiply"
+        },
+        {
+          "dmxRange": [
+            152,
+            167
+          ],
+          "type": "Effect",
+          "effectName": "Screen"
+        },
+        {
+          "dmxRange": [
+            168,
+            183
+          ],
+          "type": "Effect",
+          "effectName": "Opaque"
+        },
+        {
+          "dmxRange": [
+            184,
+            199
+          ],
+          "type": "Effect",
+          "effectName": "Sprite"
+        },
+        {
+          "dmxRange": [
+            200,
+            215
+          ],
+          "type": "Effect",
+          "effectName": "Luminance Key"
+        },
+        {
+          "dmxRange": [
+            216,
+            231
+          ],
+          "type": "Effect",
+          "effectName": "Matte"
+        },
+        {
+          "dmxRange": [
+            232,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "128-channel",
+      "shortName": "128ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Intensity",
+        "Zoom",
+        "Focus",
+        "Strobe",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO Filter",
+        "Mode",
+        "Iris",
+        "Control Channel",
+        "Source Selection",
+        "Dimmer",
+        "Contrast",
+        "Saturation",
+        "Orientation",
+        "Blanking Left",
+        "Blanking Left fine",
+        "Blanking Right",
+        "Blanking Right fine",
+        "Blanking Top",
+        "Blanking Top fine",
+        "Blanking Bottom",
+        "Blanking Bottom fine",
+        "Soft Edge Left",
+        "Soft Edge Right",
+        "Soft Edge Top",
+        "Soft Edge Bottom",
+        "Video Function Select",
+        "Video Parameter",
+        "Video Parameter fine",
+        "Warp",
+        "Warping Parameter",
+        "Warping Parameter fine",
+        "For Future Expansion",
+        "For Future Expansion",
+        "For Future Expansion",
+        "For Future Expansion",
+        "For Future Expansion",
+        "For Future Expansion",
+        "For Future Expansion",
+        "For Future Expansion",
+        "For Future Expansion",
+        "For Future Expansion",
+        "For Future Expansion",
+        "For Future Expansion",
+        "For Future Expansion",
+        "Matte Layer FX",
+        "Matte Layer P1",
+        "Matte Layer P2",
+        "Matte Layer P3",
+        "Warp Selection",
+        "Warp Transition",
+        "Mask",
+        "Mask Size",
+        "Mask Index Postion",
+        "Mask Aspect Ratio",
+        "Mask Blur",
+        "Master FX Select",
+        "Master FX Parameter 1",
+        "Master FX Parameter 2",
+        "Master FX Parameter 3",
+        "Keystone/Polygon A1",
+        "Keystone/Polygon A2",
+        "Keystone/Polygon B1",
+        "Keystone/Polygon B2",
+        "Keystone/Polygon C1",
+        "Keystone/Polygon C2",
+        "Keystone/Polygon D1",
+        "Keystone/Polygon D2",
+        "Blank Select 1",
+        "Chip Select 1",
+        "IN Frame 1",
+        "IN Frame 1 fine",
+        "OUT Frame 1",
+        "OUT Frame 1 fine",
+        "Image Transition 1",
+        "Transition Timing 1",
+        "Playback Mode 1",
+        "Playback Speed 1",
+        "Opacity 1",
+        "Contrast 1",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Scale 1",
+        "Image X Position 1",
+        "Image Y Position 1",
+        "Aspect Ratio 1",
+        "Image Rotation Speed/Position 1",
+        "Image Rotation Speed/Position 1 fine",
+        "Image Blur 1",
+        "FX Select 1",
+        "FX Parameter1 1",
+        "FX Parameter2 1",
+        "FX Parameter3 1",
+        "Layer 1 Combination Mode",
+        "Blank Select 2",
+        "Chip Select 2",
+        "IN Frame 2",
+        "IN Frame 2 fine",
+        "OUT Frame 2",
+        "OUT Frame 2 fine",
+        "Image Transition 2",
+        "Transition Timing 2",
+        "Playback Mode 2",
+        "Playback Speed 2",
+        "Opacity 2",
+        "Contrast 2",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Scale 2",
+        "Image X Position 2",
+        "Image Y Position 2",
+        "Aspect Ratio 2",
+        "Image Rotation Speed/Position 2",
+        "Image Rotation Speed/Position 2 fine",
+        "Image Blur 2",
+        "FX Select 2",
+        "FX Parameter1 2",
+        "FX Parameter2 2",
+        "FX Parameter3 2",
+        "Layer 2 Combination Mode"
+      ]
+    }
+  ]
+}

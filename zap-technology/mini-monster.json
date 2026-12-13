@@ -1,0 +1,190 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Mini Monster",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "ZAP technology"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Pan high": {
+      "fineChannelAliases": [
+        "Pan high fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt high": {
+      "fineChannelAliases": [
+        "Tilt high fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Zoom": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom linear"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Cold white": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Filter simple"
+      }
+    },
+    "Hot white": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Filter simple"
+      }
+    },
+    "Intensity strobe": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Time on strobe": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "ShutterStrobe",
+        "shutterEffect": "Strobe",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Time off strobe": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "ShutterStrobe",
+        "shutterEffect": "Strobe",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Color preset": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            11
+          ],
+          "type": "Effect",
+          "effectName": "DMX pilots colors"
+        },
+        {
+          "dmxRange": [
+            12,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Color presets"
+        }
+      ]
+    },
+    "Group": {
+      "defaultValue": 1,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            3
+          ],
+          "type": "Effect",
+          "effectName": "Inactive group"
+        },
+        {
+          "dmxRange": [
+            4,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Active group"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "16-channel",
+      "shortName": "16ch",
+      "channels": [
+        "Pan high",
+        "Pan high fine",
+        "Tilt high",
+        "Tilt high fine",
+        "Zoom",
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Cold white",
+        "Hot white",
+        "Intensity strobe",
+        "Time on strobe",
+        "Time off strobe",
+        "Color preset",
+        "Group"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,381 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LED Laser Bar",
+  "categories": [
+    "Color Changer"
+  ],
+  "meta": {
+    "authors": [
+      "Eurolite"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      690,
+      30,
+      50
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Laser color": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "Blackout"
+        },
+        {
+          "dmxRange": [
+            11,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Auto prog"
+        },
+        {
+          "dmxRange": [
+            64,
+            127
+          ],
+          "type": "ColorPreset",
+          "comment": "Red laser",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            128,
+            191
+          ],
+          "type": "ColorPreset",
+          "comment": "Green laser",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "Red and green laser",
+          "colors": [
+            "#ff0000",
+            "#00ff00"
+          ]
+        }
+      ]
+    },
+    "Function": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            6
+          ],
+          "type": "Effect",
+          "effectName": "ShutterClose"
+        },
+        {
+          "dmxRange": [
+            7,
+            13
+          ],
+          "type": "ColorPreset",
+          "comment": "Color",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            14,
+            20
+          ],
+          "type": "ColorPreset",
+          "comment": "Color2",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            21,
+            27
+          ],
+          "type": "ColorPreset",
+          "comment": "Color3",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            28,
+            34
+          ],
+          "type": "ColorPreset",
+          "comment": "Color4",
+          "colors": [
+            "#ffff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            35,
+            41
+          ],
+          "type": "ColorPreset",
+          "comment": "Color5",
+          "colors": [
+            "#9d00ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            42,
+            48
+          ],
+          "type": "ColorPreset",
+          "comment": "Color6",
+          "colors": [
+            "#00ffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            49,
+            55
+          ],
+          "type": "ColorPreset",
+          "comment": "Color7",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            56,
+            62
+          ],
+          "type": "ColorPreset",
+          "comment": "Color8",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            63,
+            69
+          ],
+          "type": "ColorPreset",
+          "comment": "Color9",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            70,
+            76
+          ],
+          "type": "ColorPreset",
+          "comment": "Half color (2 colors)",
+          "colors": [
+            "#ff0000",
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            77,
+            118
+          ],
+          "type": "Effect",
+          "effectName": "Color change 1-6"
+        },
+        {
+          "dmxRange": [
+            119,
+            153
+          ],
+          "type": "Effect",
+          "effectName": "Color change Laser and LED 1-5"
+        },
+        {
+          "dmxRange": [
+            154,
+            202
+          ],
+          "type": "Effect",
+          "effectName": "Color chase 1-7"
+        },
+        {
+          "dmxRange": [
+            203,
+            237
+          ],
+          "type": "Effect",
+          "effectName": "Color chase Laser and LED 1-5"
+        },
+        {
+          "dmxRange": [
+            238,
+            244
+          ],
+          "type": "Effect",
+          "effectName": "RGB color mix"
+        },
+        {
+          "dmxRange": [
+            245,
+            251
+          ],
+          "type": "Effect",
+          "effectName": "Color fade"
+        },
+        {
+          "dmxRange": [
+            252,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound control",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Laser strobe": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            4
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            5,
+            249
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Laser switch speed": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "Stop"
+        },
+        {
+          "dmxRange": [
+            1,
+            119
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise rotation"
+        },
+        {
+          "dmxRange": [
+            120,
+            140
+          ],
+          "type": "Effect",
+          "effectName": "Stop "
+        },
+        {
+          "dmxRange": [
+            141,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Counterclockwise rotation"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue",
+        "Laser color"
+      ]
+    },
+    {
+      "name": "7-channel",
+      "shortName": "7ch",
+      "channels": [
+        "Function",
+        "Red",
+        "Green",
+        "Blue",
+        "Laser color",
+        "Laser strobe",
+        "Laser switch speed"
+      ]
+    }
+  ]
+}

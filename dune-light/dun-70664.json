@@ -1,0 +1,190 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "DUN-70664",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "Dune Light"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      460,
+      250,
+      250
+    ],
+    "power": 72,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        25,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "RGB Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Flash": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            6,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Flash"
+        }
+      ]
+    },
+    "Function": {
+      "defaultValue": 17,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            35
+          ],
+          "type": "Effect",
+          "effectName": "7 Color Cross Fade"
+        },
+        {
+          "dmxRange": [
+            36,
+            71
+          ],
+          "type": "Effect",
+          "effectName": "7 Color Change"
+        },
+        {
+          "dmxRange": [
+            72,
+            107
+          ],
+          "type": "Effect",
+          "effectName": "Color Dreaming"
+        },
+        {
+          "dmxRange": [
+            108,
+            143
+          ],
+          "type": "Effect",
+          "effectName": "Red Fade"
+        },
+        {
+          "dmxRange": [
+            144,
+            179
+          ],
+          "type": "Effect",
+          "effectName": "Green Fade"
+        },
+        {
+          "dmxRange": [
+            180,
+            215
+          ],
+          "type": "Effect",
+          "effectName": "Blue Fade"
+        },
+        {
+          "dmxRange": [
+            216,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Active",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Speed/Sound": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "EffectSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Flash (2)": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Flash"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "5-channel",
+      "shortName": "5ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue",
+        "RGB Dimmer",
+        "Flash"
+      ]
+    },
+    {
+      "name": "3-channel",
+      "shortName": "3ch",
+      "channels": [
+        "Function",
+        "Speed/Sound",
+        "Flash (2)"
+      ]
+    }
+  ]
+}

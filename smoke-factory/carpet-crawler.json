@@ -1,0 +1,100 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Carpet Crawler",
+  "categories": [
+    "Other"
+  ],
+  "meta": {
+    "authors": [
+      "Smoke Factory"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      200,
+      210,
+      460
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Fog": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Fog Transfer"
+      }
+    },
+    "Air": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Air Supply"
+      }
+    },
+    "CO2 Emission": {
+      "defaultValue": 32,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            64
+          ],
+          "type": "Effect",
+          "effectName": "CO2 off"
+        },
+        {
+          "dmxRange": [
+            65,
+            129
+          ],
+          "type": "Effect",
+          "effectName": "1 kg/min"
+        },
+        {
+          "dmxRange": [
+            130,
+            194
+          ],
+          "type": "Effect",
+          "effectName": "2 kg/min"
+        },
+        {
+          "dmxRange": [
+            195,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "3 kg/min"
+        }
+      ]
+    },
+    "Fan": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Fan"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Fog",
+        "Air",
+        "CO2 Emission",
+        "Fan"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "CF 7 WASHZOOM",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Coemar"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        60,
+        69
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 630,
+      "tiltMax": 260
+    }
+  },
+  "availableChannels": {
+    "X": {
+      "fineChannelAliases": [
+        "X fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Y": {
+      "fineChannelAliases": [
+        "Y fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Shutter": {
+      "defaultValue": 251,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "Black"
+        },
+        {
+          "dmxRange": [
+            10,
+            127
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            128,
+            247
+          ],
+          "type": "Effect",
+          "effectName": "StrobFlash"
+        },
+        {
+          "dmxRange": [
+            248,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Zoom": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom"
+      }
+    },
+    "Filter": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            16,
+            217
+          ],
+          "type": "ColorPreset",
+          "comment": "Filter1",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            218,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "Filter3",
+          "colors": [
+            "#ffffff"
+          ]
+        }
+      ]
+    },
+    "Color": {
+      "defaultValue": 12,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            24
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            25,
+            49
+          ],
+          "type": "ColorPreset",
+          "comment": "Color01",
+          "colors": [
+            "#6fcf6f"
+          ]
+        },
+        {
+          "dmxRange": [
+            50,
+            73
+          ],
+          "type": "ColorPreset",
+          "comment": "Color02",
+          "colors": [
+            "#6fcf6f"
+          ]
+        },
+        {
+          "dmxRange": [
+            74,
+            99
+          ],
+          "type": "ColorPreset",
+          "comment": "Color03",
+          "colors": [
+            "#6fcf6f"
+          ]
+        },
+        {
+          "dmxRange": [
+            100,
+            123
+          ],
+          "type": "ColorPreset",
+          "comment": "Color04",
+          "colors": [
+            "#6fcf6f"
+          ]
+        },
+        {
+          "dmxRange": [
+            124,
+            151
+          ],
+          "type": "ColorPreset",
+          "comment": "Color05",
+          "colors": [
+            "#6fcf6f"
+          ]
+        },
+        {
+          "dmxRange": [
+            152,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "RLoop"
+        }
+      ]
+    },
+    "Cyan": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Cyan"
+      }
+    },
+    "Magenta": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Magenta"
+      }
+    },
+    "Yellow": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Yellow"
+      }
+    },
+    "Lamp": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "LampOff2"
+        },
+        {
+          "dmxRange": [
+            10,
+            29
+          ],
+          "type": "Effect",
+          "effectName": "Undef range 1"
+        },
+        {
+          "dmxRange": [
+            30,
+            100
+          ],
+          "type": "Maintenance",
+          "comment": "XYreset"
+        },
+        {
+          "dmxRange": [
+            101,
+            240
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        },
+        {
+          "dmxRange": [
+            241,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "LampOn"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "13-channel",
+      "shortName": "13ch",
+      "channels": [
+        "X",
+        "X fine",
+        "Y",
+        "Y fine",
+        "Dimmer",
+        "Shutter",
+        "Zoom",
+        "Filter",
+        "Color",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Lamp"
+      ]
+    }
+  ]
+}

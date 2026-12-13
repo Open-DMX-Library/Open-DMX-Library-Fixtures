@@ -1,0 +1,693 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "6x25W LED Super Beam",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "P/T Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Shutter": {
+      "defaultValue": 253,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            4
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            5,
+            250
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Color Wheel": {
+      "defaultValue": 8,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            17
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            18,
+            34
+          ],
+          "type": "ColorPreset",
+          "comment": "White/Red",
+          "colors": [
+            "#ffffff",
+            "#ff0400"
+          ]
+        },
+        {
+          "dmxRange": [
+            35,
+            52
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0004"
+          ]
+        },
+        {
+          "dmxRange": [
+            53,
+            69
+          ],
+          "type": "ColorPreset",
+          "comment": "Red/Green",
+          "colors": [
+            "#ff0004",
+            "#1dff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            70,
+            87
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#22ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            88,
+            104
+          ],
+          "type": "ColorPreset",
+          "comment": "Green/Blue",
+          "colors": [
+            "#22ff00",
+            "#0011ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            105,
+            122
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#000cff"
+          ]
+        },
+        {
+          "dmxRange": [
+            123,
+            139
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue/White",
+          "colors": [
+            "#000cff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            140,
+            195
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            196,
+            199
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off"
+        },
+        {
+          "dmxRange": [
+            200,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        }
+      ]
+    },
+    "Effect": {
+      "defaultValue": 49,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Effect Lens"
+        },
+        {
+          "dmxRange": [
+            100,
+            133
+          ],
+          "type": "Effect",
+          "effectName": "Shake"
+        },
+        {
+          "dmxRange": [
+            134,
+            194
+          ],
+          "type": "Effect",
+          "effectName": "RotLeft"
+        },
+        {
+          "dmxRange": [
+            195,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "RotRight"
+        }
+      ]
+    },
+    "Macro": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            11,
+            130
+          ],
+          "type": "Effect",
+          "effectName": "Macro 1-60"
+        },
+        {
+          "dmxRange": [
+            131,
+            138
+          ],
+          "type": "Effect",
+          "effectName": "Macro 01"
+        },
+        {
+          "dmxRange": [
+            139,
+            146
+          ],
+          "type": "Effect",
+          "effectName": "Macro 02"
+        },
+        {
+          "dmxRange": [
+            147,
+            154
+          ],
+          "type": "Effect",
+          "effectName": "Macro 03"
+        },
+        {
+          "dmxRange": [
+            155,
+            162
+          ],
+          "type": "Effect",
+          "effectName": "Macro 04"
+        },
+        {
+          "dmxRange": [
+            163,
+            170
+          ],
+          "type": "Effect",
+          "effectName": "Macro 05"
+        },
+        {
+          "dmxRange": [
+            171,
+            178
+          ],
+          "type": "Effect",
+          "effectName": "Macro 06"
+        },
+        {
+          "dmxRange": [
+            179,
+            186
+          ],
+          "type": "Effect",
+          "effectName": "Macro 07"
+        },
+        {
+          "dmxRange": [
+            187,
+            194
+          ],
+          "type": "Effect",
+          "effectName": "Macro 08"
+        },
+        {
+          "dmxRange": [
+            195,
+            202
+          ],
+          "type": "Effect",
+          "effectName": "Macro 09"
+        },
+        {
+          "dmxRange": [
+            203,
+            210
+          ],
+          "type": "Effect",
+          "effectName": "Macro 10"
+        },
+        {
+          "dmxRange": [
+            211,
+            218
+          ],
+          "type": "Effect",
+          "effectName": "Macro 11"
+        },
+        {
+          "dmxRange": [
+            219,
+            226
+          ],
+          "type": "Effect",
+          "effectName": "Macro 12"
+        },
+        {
+          "dmxRange": [
+            227,
+            234
+          ],
+          "type": "Effect",
+          "effectName": "Macro 13"
+        },
+        {
+          "dmxRange": [
+            235,
+            242
+          ],
+          "type": "Effect",
+          "effectName": "Macro 14"
+        },
+        {
+          "dmxRange": [
+            243,
+            250
+          ],
+          "type": "Effect",
+          "effectName": "Macro 15"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Control",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Macro Speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "EffectSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Auto Play": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            8,
+            37
+          ],
+          "type": "Effect",
+          "effectName": "Auto Play 01"
+        },
+        {
+          "dmxRange": [
+            38,
+            67
+          ],
+          "type": "Effect",
+          "effectName": "Auto Play 02"
+        },
+        {
+          "dmxRange": [
+            68,
+            97
+          ],
+          "type": "Effect",
+          "effectName": "Auto Play 03"
+        },
+        {
+          "dmxRange": [
+            98,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Auto Play 04"
+        },
+        {
+          "dmxRange": [
+            128,
+            157
+          ],
+          "type": "Effect",
+          "effectName": "Auto Play 05"
+        },
+        {
+          "dmxRange": [
+            158,
+            187
+          ],
+          "type": "Effect",
+          "effectName": "Auto Play 06"
+        },
+        {
+          "dmxRange": [
+            188,
+            217
+          ],
+          "type": "Effect",
+          "effectName": "Auto Play 07"
+        },
+        {
+          "dmxRange": [
+            218,
+            247
+          ],
+          "type": "Effect",
+          "effectName": "Auto Play 08"
+        },
+        {
+          "dmxRange": [
+            248,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Control",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Auto Run": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            8,
+            32
+          ],
+          "type": "Effect",
+          "effectName": "Auto Run 01"
+        },
+        {
+          "dmxRange": [
+            33,
+            58
+          ],
+          "type": "Effect",
+          "effectName": "Auto Run 02"
+        },
+        {
+          "dmxRange": [
+            59,
+            84
+          ],
+          "type": "Effect",
+          "effectName": "Auto Run 03"
+        },
+        {
+          "dmxRange": [
+            85,
+            110
+          ],
+          "type": "Effect",
+          "effectName": "Auto Run 04"
+        },
+        {
+          "dmxRange": [
+            111,
+            136
+          ],
+          "type": "Effect",
+          "effectName": "Auto Run 05"
+        },
+        {
+          "dmxRange": [
+            137,
+            162
+          ],
+          "type": "Effect",
+          "effectName": "Auto Run 06"
+        },
+        {
+          "dmxRange": [
+            163,
+            188
+          ],
+          "type": "Effect",
+          "effectName": "Auto Run 07"
+        },
+        {
+          "dmxRange": [
+            189,
+            214
+          ],
+          "type": "Effect",
+          "effectName": "Auto Run 08"
+        },
+        {
+          "dmxRange": [
+            215,
+            240
+          ],
+          "type": "Effect",
+          "effectName": "Auto Run 09"
+        },
+        {
+          "dmxRange": [
+            241,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Control",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Reset": {
+      "defaultValue": 124,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            249
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        }
+      ]
+    },
+    "Dimmer 1": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Dimmer 2": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Dimmer 3": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Dimmer 4": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Dimmer 5": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Dimmer 6": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "12-channel",
+      "shortName": "12ch",
+      "channels": [
+        "Pan",
+        "Tilt",
+        "P/T Speed",
+        "Dimmer",
+        "Shutter",
+        "Color Wheel",
+        "Effect",
+        "Macro",
+        "Macro Speed",
+        "Auto Play",
+        "Auto Run",
+        "Reset"
+      ]
+    },
+    {
+      "name": "20-channel",
+      "shortName": "20ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "P/T Speed",
+        "Dimmer",
+        "Shutter",
+        "Dimmer 1",
+        "Dimmer 2",
+        "Dimmer 3",
+        "Dimmer 4",
+        "Dimmer 5",
+        "Dimmer 6",
+        "Color Wheel",
+        "Effect",
+        "Macro",
+        "Macro Speed",
+        "Auto Play",
+        "Auto Run",
+        "Reset"
+      ]
+    }
+  ]
+}

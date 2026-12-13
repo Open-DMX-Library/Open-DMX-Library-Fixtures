@@ -1,0 +1,202 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Rige Light",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      250,
+      350,
+      240
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 450,
+      "tiltMax": 255
+    }
+  },
+  "availableChannels": {
+    "Iris": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "IrisLinear"
+      }
+    },
+    "Change Color": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Loop"
+      }
+    },
+    "Color": {
+      "capability": {
+        "type": "ColorPreset",
+        "comment": "518Multi1",
+        "colors": [
+          "#8f1f4f"
+        ]
+      }
+    },
+    "Shutter": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "X": {
+      "fineChannelAliases": [
+        "X fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Y": {
+      "fineChannelAliases": [
+        "Y fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Prism": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            254
+          ],
+          "type": "Effect",
+          "effectName": "Undef range 1"
+        },
+        {
+          "dmxRange": [
+            255,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "3Facet"
+        }
+      ]
+    },
+    "Prism (2)": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Prism"
+      }
+    },
+    "Rot Prism": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "RotPrism"
+      }
+    },
+    "FixedGobo": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Open"
+      }
+    },
+    "RotGobo": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Open"
+      }
+    },
+    "GobRot": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Loop"
+      }
+    },
+    "Focus": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Far"
+      }
+    },
+    "Zoom": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "16-channel",
+      "shortName": "16ch",
+      "channels": [
+        "Iris",
+        "Change Color",
+        "Color",
+        "Shutter",
+        "X",
+        "X fine",
+        "Y",
+        "Y fine",
+        "Prism",
+        "Prism (2)",
+        "Rot Prism",
+        "FixedGobo",
+        "RotGobo",
+        "GobRot",
+        "Focus",
+        "Zoom"
+      ]
+    }
+  ]
+}

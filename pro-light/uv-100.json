@@ -1,0 +1,191 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "UV 100",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "Pro Light"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "1. UV": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. UV"
+      }
+    },
+    "2. UV": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. UV"
+      }
+    },
+    "3. UV": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. UV"
+      }
+    },
+    "Main Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Shutter/Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Macro": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            50
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            51,
+            51
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            52,
+            101
+          ],
+          "type": "Effect",
+          "effectName": "Auto Jump"
+        },
+        {
+          "dmxRange": [
+            102,
+            102
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            103,
+            152
+          ],
+          "type": "Effect",
+          "effectName": "Auto Pulse"
+        },
+        {
+          "dmxRange": [
+            153,
+            153
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            154,
+            203
+          ],
+          "type": "Effect",
+          "effectName": "Auto Fade"
+        },
+        {
+          "dmxRange": [
+            204,
+            204
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            205,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Music hp"
+        }
+      ]
+    },
+    "Macro Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "3-channel",
+      "shortName": "3ch",
+      "channels": [
+        "1. UV",
+        "2. UV",
+        "3. UV"
+      ]
+    },
+    {
+      "name": "5-channel",
+      "shortName": "5ch",
+      "channels": [
+        "Main Dimmer",
+        "Shutter/Strobe",
+        "1. UV",
+        "2. UV",
+        "3. UV"
+      ]
+    },
+    {
+      "name": "7-channel",
+      "shortName": "7ch",
+      "channels": [
+        "Main Dimmer",
+        "Shutter/Strobe",
+        "1. UV",
+        "2. UV",
+        "3. UV",
+        "Macro",
+        "Macro Speed"
+      ]
+    }
+  ]
+}

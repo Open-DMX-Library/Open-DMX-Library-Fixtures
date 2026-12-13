@@ -1,0 +1,992 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Endyshow Double-Sided Moving Head Stage Light Bar",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 250,
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        60,
+        65
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "tiltMax": 360
+    }
+  },
+  "availableChannels": {
+    "Tilt": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt Infinite Rotation": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "Master Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Master Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Light Curtain Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Light Curtain Red"
+      }
+    },
+    "Light Curtain Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Light Curtain Green"
+      }
+    },
+    "Light Curtain Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Light Curtain Blue"
+      }
+    },
+    "Light Curtain White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Light Curtain White"
+      }
+    },
+    "LED Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "LED Red"
+      }
+    },
+    "LED Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "LED Green"
+      }
+    },
+    "LED Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "LED Blue"
+      }
+    },
+    "LED White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "LED White"
+      }
+    },
+    "Reset": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        }
+      ]
+    },
+    "Light Curtain Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Light Curtain Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Light Curtain Effect": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            249
+          ],
+          "type": "Effect",
+          "effectName": "Light Curtain Mode"
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Light Curtain Voice Control Effect"
+        }
+      ]
+    },
+    "Light Curtain Effect Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Light Curtain Background Color Dimmer": {
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Light Curtain Background Color ": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Selection"
+        }
+      ]
+    },
+    "LED Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "LED RGB Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "LED RGB Effect": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "LED RGB Mode"
+        }
+      ]
+    },
+    "LED RGB Effect Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "LED Background Color Dimmer": {
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "LED Background Color": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Selection"
+        }
+      ]
+    },
+    "LED White Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "LED White Effect": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "LED White Mode"
+        }
+      ]
+    },
+    "LED White Effect Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "1. Light Curtain Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Light Curtain Red"
+      }
+    },
+    "1. Light Curtain Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Light Curtain Green"
+      }
+    },
+    "1. Light Curtain Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Light Curtain Blue"
+      }
+    },
+    "1. Light Curtain White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Light Curtain White"
+      }
+    },
+    "2. Light Curtain Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Light Curtain Red"
+      }
+    },
+    "2. Light Curtain Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Light Curtain Green"
+      }
+    },
+    "2. Light Curtain Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Light Curtain Blue"
+      }
+    },
+    "2. Light Curtain White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Light Curtain White"
+      }
+    },
+    "3. Light Curtain Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Light Curtain Red"
+      }
+    },
+    "3. Light Curtain Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Light Curtain Green"
+      }
+    },
+    "3. Light Curtain Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Light Curtain Blue"
+      }
+    },
+    "3. Light Curtain White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Light Curtain White"
+      }
+    },
+    "4. Light Curtain Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Light Curtain Red"
+      }
+    },
+    "4. Light Curtain Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Light Curtain Green"
+      }
+    },
+    "4. Light Curtain Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Light Curtain Blue"
+      }
+    },
+    "4. Light Curtain White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Light Curtain White"
+      }
+    },
+    "5. Light Curtain Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. Light Curtain Red"
+      }
+    },
+    "5. Light Curtain Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. Light Curtain Green"
+      }
+    },
+    "5. Light Curtain Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. Light Curtain Blue"
+      }
+    },
+    "5. Light Curtain White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. Light Curtain White"
+      }
+    },
+    "6. Light Curtain Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6. Light Curtain Red"
+      }
+    },
+    "6. Light Curtain Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6. Light Curtain Green"
+      }
+    },
+    "6. Light Curtain Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6. Light Curtain Blue"
+      }
+    },
+    "6. Light Curtain White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6. Light Curtain White"
+      }
+    },
+    "1. LED Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. LED Red"
+      }
+    },
+    "1. LED Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. LED Green"
+      }
+    },
+    "1. LED Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. LED Blue"
+      }
+    },
+    "2. LED Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. LED Red"
+      }
+    },
+    "2. LED Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. LED Green"
+      }
+    },
+    "2. LED Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. LED Blue"
+      }
+    },
+    "3. LED Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. LED Red"
+      }
+    },
+    "3. LED Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. LED Green"
+      }
+    },
+    "3. LED Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. LED Blue"
+      }
+    },
+    "4. LED Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. LED Red"
+      }
+    },
+    "4. LED Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. LED Green"
+      }
+    },
+    "4. LED Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. LED Blue"
+      }
+    },
+    "5. LED Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. LED Red"
+      }
+    },
+    "5. LED Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. LED Green"
+      }
+    },
+    "5. LED Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. LED Blue"
+      }
+    },
+    "6. LED Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6. LED Red"
+      }
+    },
+    "6. LED Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6. LED Green"
+      }
+    },
+    "6. LED Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6. LED Blue"
+      }
+    },
+    "7. LED Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7. LED Red"
+      }
+    },
+    "7. LED Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7. LED Green"
+      }
+    },
+    "7. LED Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7. LED Blue"
+      }
+    },
+    "8. LED Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "8. LED Red"
+      }
+    },
+    "8. LED Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "8. LED Green"
+      }
+    },
+    "8. LED Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "8. LED Blue"
+      }
+    },
+    "9. LED Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "9. LED Red"
+      }
+    },
+    "9. LED Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "9. LED Green"
+      }
+    },
+    "9. LED Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "9. LED Blue"
+      }
+    },
+    "10. LED Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "10. LED Red"
+      }
+    },
+    "10. LED Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "10. LED Green"
+      }
+    },
+    "10. LED Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "10. LED Blue"
+      }
+    },
+    "11. LED Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "11. LED Red"
+      }
+    },
+    "11. LED Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "11. LED Green"
+      }
+    },
+    "11. LED Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "11. LED Blue"
+      }
+    },
+    "12. LED Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "12. LED Red"
+      }
+    },
+    "12. LED Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "12. LED Green"
+      }
+    },
+    "12. LED Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "12. LED Blue"
+      }
+    },
+    "13. LED Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "13. LED Red"
+      }
+    },
+    "13. LED Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "13. LED Green"
+      }
+    },
+    "13. LED Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "13. LED Blue"
+      }
+    },
+    "14. LED Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "14. LED Red"
+      }
+    },
+    "14. LED Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "14. LED Green"
+      }
+    },
+    "14. LED Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "14. LED Blue"
+      }
+    },
+    "15. LED Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "15. LED Red"
+      }
+    },
+    "15. LED Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "15. LED Green"
+      }
+    },
+    "15. LED Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "15. LED Blue"
+      }
+    },
+    "16. LED Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "16. LED Red"
+      }
+    },
+    "16. LED Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "16. LED Green"
+      }
+    },
+    "16. LED Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "16. LED Blue"
+      }
+    },
+    "1. LED White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. LED White"
+      }
+    },
+    "2. LED White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. LED White"
+      }
+    },
+    "3. LED White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. LED White"
+      }
+    },
+    "4. LED White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. LED White"
+      }
+    },
+    "5. LED White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. LED White"
+      }
+    },
+    "6. LED White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6. LED White"
+      }
+    },
+    "7. LED White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7. LED White"
+      }
+    },
+    "8. LED White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "8. LED White"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "14-channel",
+      "shortName": "14ch",
+      "channels": [
+        "Tilt",
+        "Tilt Infinite Rotation",
+        "Tilt Speed",
+        "Master Dimmer",
+        "Master Strobe",
+        "Light Curtain Red",
+        "Light Curtain Green",
+        "Light Curtain Blue",
+        "Light Curtain White",
+        "LED Red",
+        "LED Green",
+        "LED Blue",
+        "LED White",
+        "Reset"
+      ]
+    },
+    {
+      "name": "27-channel",
+      "shortName": "27ch",
+      "channels": [
+        "Tilt",
+        "Tilt Infinite Rotation",
+        "Tilt Speed",
+        "Light Curtain Dimmer",
+        "Light Curtain Strobe",
+        "Light Curtain Red",
+        "Light Curtain Green",
+        "Light Curtain Blue",
+        "Light Curtain White",
+        "Light Curtain Effect",
+        "Light Curtain Effect Speed",
+        "Light Curtain Background Color Dimmer",
+        "Light Curtain Background Color ",
+        "LED Dimmer",
+        "LED RGB Strobe",
+        "LED Red",
+        "LED Green",
+        "LED Blue",
+        "LED RGB Effect",
+        "LED RGB Effect Speed",
+        "LED Background Color Dimmer",
+        "LED Background Color",
+        "LED White Strobe",
+        "LED White",
+        "LED White Effect",
+        "LED White Effect Speed",
+        "Reset"
+      ]
+    },
+    {
+      "name": "84-channel",
+      "shortName": "84ch",
+      "channels": [
+        "Tilt",
+        "Tilt Infinite Rotation",
+        "Tilt Speed",
+        "1. Light Curtain Red",
+        "1. Light Curtain Green",
+        "1. Light Curtain Blue",
+        "1. Light Curtain White",
+        "2. Light Curtain Red",
+        "2. Light Curtain Green",
+        "2. Light Curtain Blue",
+        "2. Light Curtain White",
+        "3. Light Curtain Red",
+        "3. Light Curtain Green",
+        "3. Light Curtain Blue",
+        "3. Light Curtain White",
+        "4. Light Curtain Red",
+        "4. Light Curtain Green",
+        "4. Light Curtain Blue",
+        "4. Light Curtain White",
+        "5. Light Curtain Red",
+        "5. Light Curtain Green",
+        "5. Light Curtain Blue",
+        "5. Light Curtain White",
+        "6. Light Curtain Red",
+        "6. Light Curtain Green",
+        "6. Light Curtain Blue",
+        "6. Light Curtain White",
+        "1. LED Red",
+        "1. LED Green",
+        "1. LED Blue",
+        "2. LED Red",
+        "2. LED Green",
+        "2. LED Blue",
+        "3. LED Red",
+        "3. LED Green",
+        "3. LED Blue",
+        "4. LED Red",
+        "4. LED Green",
+        "4. LED Blue",
+        "5. LED Red",
+        "5. LED Green",
+        "5. LED Blue",
+        "6. LED Red",
+        "6. LED Green",
+        "6. LED Blue",
+        "7. LED Red",
+        "7. LED Green",
+        "7. LED Blue",
+        "8. LED Red",
+        "8. LED Green",
+        "8. LED Blue",
+        "9. LED Red",
+        "9. LED Green",
+        "9. LED Blue",
+        "10. LED Red",
+        "10. LED Green",
+        "10. LED Blue",
+        "11. LED Red",
+        "11. LED Green",
+        "11. LED Blue",
+        "12. LED Red",
+        "12. LED Green",
+        "12. LED Blue",
+        "13. LED Red",
+        "13. LED Green",
+        "13. LED Blue",
+        "14. LED Red",
+        "14. LED Green",
+        "14. LED Blue",
+        "15. LED Red",
+        "15. LED Green",
+        "15. LED Blue",
+        "16. LED Red",
+        "16. LED Green",
+        "16. LED Blue",
+        "1. LED White",
+        "2. LED White",
+        "3. LED White",
+        "4. LED White",
+        "5. LED White",
+        "6. LED White",
+        "7. LED White",
+        "8. LED White",
+        "Reset"
+      ]
+    }
+  ]
+}

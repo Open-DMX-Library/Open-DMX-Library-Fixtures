@@ -1,0 +1,287 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "2600PF - S-IMAGO",
+  "categories": [
+    "Color Changer"
+  ],
+  "meta": {
+    "authors": [
+      "Fal"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        60,
+        75
+      ]
+    }
+  },
+  "availableChannels": {
+    "Color": {
+      "defaultValue": 14,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            28
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            29,
+            57
+          ],
+          "type": "ColorPreset",
+          "comment": "CTC 3200K",
+          "colors": [
+            "#e7de00"
+          ]
+        },
+        {
+          "dmxRange": [
+            58,
+            86
+          ],
+          "type": "ColorPreset",
+          "comment": "CTC 5600K",
+          "colors": [
+            "#00afef"
+          ]
+        },
+        {
+          "dmxRange": [
+            87,
+            113
+          ],
+          "type": "ColorPreset",
+          "comment": "Magenta",
+          "colors": [
+            "#ff1fdf"
+          ]
+        },
+        {
+          "dmxRange": [
+            114,
+            184
+          ],
+          "type": "Effect",
+          "effectName": "RLoop"
+        },
+        {
+          "dmxRange": [
+            185,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "LLoop"
+        }
+      ]
+    },
+    "Shutter": {
+      "defaultValue": 255,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            128,
+            246
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            247,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Fans control": {
+      "defaultValue": 63,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Auto"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Manual"
+        }
+      ]
+    },
+    "Lamp control": {
+      "defaultValue": 223,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            24
+          ],
+          "type": "Effect",
+          "effectName": "Keep"
+        },
+        {
+          "dmxRange": [
+            25,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Off"
+        },
+        {
+          "dmxRange": [
+            64,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "On"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            254
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            255,
+            255
+          ],
+          "type": "Intensity"
+        }
+      ]
+    },
+    "Position #1": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "3FacetLeft"
+      }
+    },
+    "Position #2": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "3FacetLeft"
+      }
+    },
+    "Speed": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "Fast"
+        },
+        {
+          "dmxRange": [
+            1,
+            4
+          ],
+          "type": "Effect",
+          "effectName": "Undef range 1"
+        },
+        {
+          "dmxRange": [
+            5,
+            255
+          ],
+          "type": "EffectSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Stop scroll": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            254
+          ],
+          "type": "Effect",
+          "effectName": "Undef range 1"
+        },
+        {
+          "dmxRange": [
+            255,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Stop"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "9-channel",
+      "shortName": "9ch",
+      "channels": [
+        "Color",
+        "Shutter",
+        "Fans control",
+        "Lamp control",
+        "Dimmer",
+        "Position #1",
+        "Position #2",
+        "Speed",
+        "Stop scroll"
+      ]
+    }
+  ]
+}

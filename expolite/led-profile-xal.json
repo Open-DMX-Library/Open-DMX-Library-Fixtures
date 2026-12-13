@@ -1,0 +1,544 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LED Profile XAL",
+  "categories": [
+    "Color Changer"
+  ],
+  "meta": {
+    "authors": [
+      "Expolite"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 300,
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        50,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "fineChannelAliases": [
+        "Dimmer fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Hue": {
+      "fineChannelAliases": [
+        "Hue fine"
+      ],
+      "capability": {
+        "type": "Effect",
+        "effectName": "Hue"
+      }
+    },
+    "Saturation": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Saturation"
+      }
+    },
+    "CCT": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            11,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "2700K - 8000K"
+        }
+      ]
+    },
+    "Strobe": {
+      "defaultValue": 9,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            10,
+            99
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            100,
+            109
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            110,
+            179
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            180,
+            189
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            190,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Dimmer Speed": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            10,
+            29
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            30,
+            69
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            70,
+            129
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            130,
+            189
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            190,
+            255
+          ],
+          "type": "Intensity"
+        }
+      ]
+    },
+    "Fan Speed": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            10,
+            80
+          ],
+          "type": "Effect",
+          "effectName": "Live"
+        },
+        {
+          "dmxRange": [
+            81,
+            160
+          ],
+          "type": "Effect",
+          "effectName": "Studio"
+        },
+        {
+          "dmxRange": [
+            161,
+            240
+          ],
+          "type": "Effect",
+          "effectName": "Power"
+        },
+        {
+          "dmxRange": [
+            241,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Red": {
+      "fineChannelAliases": [
+        "Red fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "fineChannelAliases": [
+        "Green fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "fineChannelAliases": [
+        "Blue fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Lime": {
+      "fineChannelAliases": [
+        "Lime fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Lime"
+      }
+    },
+    "Amber": {
+      "fineChannelAliases": [
+        "Amber fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Amber"
+      }
+    },
+    "Preset Color": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            11,
+            20
+          ],
+          "type": "ColorPreset",
+          "comment": "Primary Red",
+          "colors": [
+            "#f00032"
+          ]
+        },
+        {
+          "dmxRange": [
+            21,
+            30
+          ],
+          "type": "ColorPreset",
+          "comment": "Rose Tint",
+          "colors": [
+            "#ffd7d3"
+          ]
+        },
+        {
+          "dmxRange": [
+            31,
+            40
+          ],
+          "type": "ColorPreset",
+          "comment": "Surprise Pink",
+          "colors": [
+            "#be8cf0"
+          ]
+        },
+        {
+          "dmxRange": [
+            41,
+            50
+          ],
+          "type": "ColorPreset",
+          "comment": "Special Lavender",
+          "colors": [
+            "#e6c7ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            51,
+            60
+          ],
+          "type": "ColorPreset",
+          "comment": "Fire",
+          "colors": [
+            "#ff4600"
+          ]
+        },
+        {
+          "dmxRange": [
+            61,
+            70
+          ],
+          "type": "ColorPreset",
+          "comment": "Pale Gold",
+          "colors": [
+            "#ffe0b8"
+          ]
+        },
+        {
+          "dmxRange": [
+            71,
+            80
+          ],
+          "type": "ColorPreset",
+          "comment": "Moss Green",
+          "colors": [
+            "#51f655"
+          ]
+        },
+        {
+          "dmxRange": [
+            81,
+            90
+          ],
+          "type": "ColorPreset",
+          "comment": "Pea Green",
+          "colors": [
+            "#89fa19"
+          ]
+        },
+        {
+          "dmxRange": [
+            91,
+            100
+          ],
+          "type": "ColorPreset",
+          "comment": "White Flame Green",
+          "colors": [
+            "#e6fcdc"
+          ]
+        },
+        {
+          "dmxRange": [
+            101,
+            110
+          ],
+          "type": "ColorPreset",
+          "comment": "Iris Purple",
+          "colors": [
+            "#7124ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            111,
+            120
+          ],
+          "type": "ColorPreset",
+          "comment": "Primary Blue",
+          "colors": [
+            "#0048ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            121,
+            130
+          ],
+          "type": "ColorPreset",
+          "comment": "Half C.T. Blue",
+          "colors": [
+            "#d7f0ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            131,
+            140
+          ],
+          "type": "ColorPreset",
+          "comment": "Follies Pink",
+          "colors": [
+            "#ff64c8"
+          ]
+        },
+        {
+          "dmxRange": [
+            141,
+            150
+          ],
+          "type": "ColorPreset",
+          "comment": "Tough 1/4 Minusgreen",
+          "colors": [
+            "#fbd7e3"
+          ]
+        },
+        {
+          "dmxRange": [
+            151,
+            160
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow",
+          "colors": [
+            "#fff500"
+          ]
+        },
+        {
+          "dmxRange": [
+            161,
+            170
+          ],
+          "type": "ColorPreset",
+          "comment": "Egg Yolk Yellow",
+          "colors": [
+            "#ffc600"
+          ]
+        },
+        {
+          "dmxRange": [
+            171,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "8-channel",
+      "shortName": "8ch",
+      "channels": [
+        "Dimmer",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "CCT",
+        "Strobe",
+        "Dimmer Speed",
+        "Fan Speed"
+      ]
+    },
+    {
+      "name": "8-channel (2)",
+      "shortName": "8ch",
+      "channels": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Amber",
+        "Strobe",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "Dimmer",
+        "CCT",
+        "Strobe",
+        "Dimmer Speed",
+        "Fan Speed",
+        "Fan Speed"
+      ]
+    },
+    {
+      "name": "11-channel",
+      "shortName": "11ch",
+      "channels": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Amber",
+        "Preset Color",
+        "CCT",
+        "Strobe",
+        "Dimmer Speed",
+        "Fan Speed"
+      ]
+    },
+    {
+      "name": "17-channel",
+      "shortName": "17ch",
+      "channels": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Lime",
+        "Lime fine",
+        "Amber",
+        "Amber fine",
+        "Preset Color",
+        "CCT",
+        "Strobe",
+        "Dimmer Speed",
+        "Fan Speed"
+      ]
+    }
+  ]
+}

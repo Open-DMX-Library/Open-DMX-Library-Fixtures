@@ -1,0 +1,222 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "IMAGE SCAN - M2",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Martin"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        17,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 180,
+      "tiltMax": 83
+    }
+  },
+  "availableChannels": {
+    "Lamp": {
+      "defaultValue": 74,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "Black"
+        },
+        {
+          "dmxRange": [
+            10,
+            138
+          ],
+          "type": "Effect",
+          "effectName": "Open"
+        },
+        {
+          "dmxRange": [
+            139,
+            139
+          ],
+          "type": "Effect",
+          "effectName": "LampOn2"
+        },
+        {
+          "dmxRange": [
+            140,
+            202
+          ],
+          "type": "Effect",
+          "effectName": "Undef range 1"
+        },
+        {
+          "dmxRange": [
+            203,
+            235
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        },
+        {
+          "dmxRange": [
+            236,
+            252
+          ],
+          "type": "Effect",
+          "effectName": "LampOn2-1"
+        },
+        {
+          "dmxRange": [
+            253,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "LampOff2"
+        }
+      ]
+    },
+    "Focus": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Focus"
+      }
+    },
+    "RotImage": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            4
+          ],
+          "type": "Effect",
+          "effectName": "Undef range 1"
+        },
+        {
+          "dmxRange": [
+            5,
+            94
+          ],
+          "type": "Effect",
+          "effectName": "LLoop"
+        },
+        {
+          "dmxRange": [
+            95,
+            184
+          ],
+          "type": "Effect",
+          "effectName": "RLoop"
+        },
+        {
+          "dmxRange": [
+            185,
+            199
+          ],
+          "type": "Effect",
+          "effectName": "Undef range 2"
+        },
+        {
+          "dmxRange": [
+            200,
+            249
+          ],
+          "type": "Effect",
+          "effectName": "Index"
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Undef range 3"
+        }
+      ]
+    },
+    "IndexFine": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Index"
+      }
+    },
+    "X": {
+      "fineChannelAliases": [
+        "X fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Y": {
+      "fineChannelAliases": [
+        "Y fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "SpeedXY": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            4
+          ],
+          "type": "Effect",
+          "effectName": "Tracking"
+        },
+        {
+          "dmxRange": [
+            5,
+            255
+          ],
+          "type": "EffectSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "9-channel",
+      "shortName": "9ch",
+      "channels": [
+        "Lamp",
+        "Focus",
+        "RotImage",
+        "IndexFine",
+        "X",
+        "X fine",
+        "Y",
+        "Y fine",
+        "SpeedXY"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,860 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "SmartBat PlusNeo",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "Prolights"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "fineChannelAliases": [
+        "Dimmer fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Red": {
+      "fineChannelAliases": [
+        "Red fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "fineChannelAliases": [
+        "Green fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "fineChannelAliases": [
+        "Blue fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Warm White": {
+      "fineChannelAliases": [
+        "Warm White fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Warm White"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 255,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            1
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            2,
+            62
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            63,
+            64
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            65,
+            125
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            126,
+            127
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            128,
+            188
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            189,
+            190
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            191,
+            251
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            252,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "CCT": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "2800K - 10000K"
+        }
+      ]
+    },
+    "Crossfade from CCT to Color": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Crossfade from CCT to Color"
+      }
+    },
+    "Color Macro": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            1
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            2,
+            135
+          ],
+          "type": "Effect",
+          "effectName": "Color Macros"
+        },
+        {
+          "dmxRange": [
+            136,
+            209
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            210,
+            253
+          ],
+          "type": "Effect",
+          "effectName": "2700K - 10000K"
+        },
+        {
+          "dmxRange": [
+            254,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Full On"
+        }
+      ]
+    },
+    "Control Channel": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            1
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            2,
+            3
+          ],
+          "type": "Effect",
+          "effectName": "Backlight Always On"
+        },
+        {
+          "dmxRange": [
+            4,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "Backlight 10s"
+        },
+        {
+          "dmxRange": [
+            6,
+            7
+          ],
+          "type": "Effect",
+          "effectName": "Backlight 20s"
+        },
+        {
+          "dmxRange": [
+            8,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "Backlight 30s"
+        },
+        {
+          "dmxRange": [
+            10,
+            11
+          ],
+          "type": "Effect",
+          "effectName": "Flip Display On"
+        },
+        {
+          "dmxRange": [
+            12,
+            13
+          ],
+          "type": "Effect",
+          "effectName": "Flip Display Off"
+        },
+        {
+          "dmxRange": [
+            14,
+            15
+          ],
+          "type": "Effect",
+          "effectName": "Key Lock On"
+        },
+        {
+          "dmxRange": [
+            16,
+            17
+          ],
+          "type": "Effect",
+          "effectName": "Key Lock Off"
+        },
+        {
+          "dmxRange": [
+            18,
+            25
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            26,
+            27
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Curve Linear"
+        },
+        {
+          "dmxRange": [
+            28,
+            29
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Curve S-Curve"
+        },
+        {
+          "dmxRange": [
+            30,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Curve Square Law"
+        },
+        {
+          "dmxRange": [
+            32,
+            33
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Curve Inverse Square Law"
+        },
+        {
+          "dmxRange": [
+            34,
+            35
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Speed Auto"
+        },
+        {
+          "dmxRange": [
+            36,
+            37
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Speed Fast"
+        },
+        {
+          "dmxRange": [
+            38,
+            39
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Speed Medium"
+        },
+        {
+          "dmxRange": [
+            40,
+            41
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Speed Slow"
+        },
+        {
+          "dmxRange": [
+            42,
+            43
+          ],
+          "type": "Effect",
+          "effectName": "LED Frequency 600Hz"
+        },
+        {
+          "dmxRange": [
+            44,
+            45
+          ],
+          "type": "Effect",
+          "effectName": "LED Frequency 1200Hz"
+        },
+        {
+          "dmxRange": [
+            46,
+            47
+          ],
+          "type": "Effect",
+          "effectName": "LED Frequency 2000Hz"
+        },
+        {
+          "dmxRange": [
+            48,
+            49
+          ],
+          "type": "Effect",
+          "effectName": "LED Frequency 4000Hz"
+        },
+        {
+          "dmxRange": [
+            50,
+            51
+          ],
+          "type": "Effect",
+          "effectName": "LED Frequency 6000Hz"
+        },
+        {
+          "dmxRange": [
+            52,
+            53
+          ],
+          "type": "Effect",
+          "effectName": "LED Frequency 25kHz"
+        },
+        {
+          "dmxRange": [
+            54,
+            55
+          ],
+          "type": "Effect",
+          "effectName": "Run Time 3h"
+        },
+        {
+          "dmxRange": [
+            56,
+            57
+          ],
+          "type": "Effect",
+          "effectName": "Run Time 6h"
+        },
+        {
+          "dmxRange": [
+            58,
+            59
+          ],
+          "type": "Effect",
+          "effectName": "Run Time 8h"
+        },
+        {
+          "dmxRange": [
+            60,
+            61
+          ],
+          "type": "Effect",
+          "effectName": "Run Time 12h"
+        },
+        {
+          "dmxRange": [
+            62,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Run Time 18h"
+        },
+        {
+          "dmxRange": [
+            64,
+            65
+          ],
+          "type": "Effect",
+          "effectName": "IR Control On"
+        },
+        {
+          "dmxRange": [
+            66,
+            67
+          ],
+          "type": "Effect",
+          "effectName": "IR Control Off"
+        },
+        {
+          "dmxRange": [
+            68,
+            69
+          ],
+          "type": "Effect",
+          "effectName": "DMX Fault Hold"
+        },
+        {
+          "dmxRange": [
+            70,
+            71
+          ],
+          "type": "Effect",
+          "effectName": "DMX Fault Blackout"
+        },
+        {
+          "dmxRange": [
+            72,
+            73
+          ],
+          "type": "Effect",
+          "effectName": "DMX Fault Stand Alone"
+        },
+        {
+          "dmxRange": [
+            74,
+            75
+          ],
+          "type": "Effect",
+          "effectName": "DMX Fault Emergency"
+        },
+        {
+          "dmxRange": [
+            76,
+            91
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            92,
+            93
+          ],
+          "type": "Effect",
+          "effectName": "Tungsten Emulation Off"
+        },
+        {
+          "dmxRange": [
+            94,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Tungsten Emulation On"
+        },
+        {
+          "dmxRange": [
+            96,
+            97
+          ],
+          "type": "Effect",
+          "effectName": "Standalone Master DMX"
+        },
+        {
+          "dmxRange": [
+            98,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Standalone Master no DMX"
+        },
+        {
+          "dmxRange": [
+            100,
+            101
+          ],
+          "type": "Effect",
+          "effectName": "Standalone Slave"
+        },
+        {
+          "dmxRange": [
+            102,
+            103
+          ],
+          "type": "Effect",
+          "effectName": "Standalone Macro 01"
+        },
+        {
+          "dmxRange": [
+            104,
+            105
+          ],
+          "type": "Effect",
+          "effectName": "Standalone Macro 02"
+        },
+        {
+          "dmxRange": [
+            106,
+            107
+          ],
+          "type": "Effect",
+          "effectName": "Standalone Macro 03"
+        },
+        {
+          "dmxRange": [
+            108,
+            109
+          ],
+          "type": "Effect",
+          "effectName": "Standalone Macro 04"
+        },
+        {
+          "dmxRange": [
+            110,
+            111
+          ],
+          "type": "Effect",
+          "effectName": "Standalone Macro 05"
+        },
+        {
+          "dmxRange": [
+            112,
+            113
+          ],
+          "type": "Effect",
+          "effectName": "Standalone Fixed Colors"
+        },
+        {
+          "dmxRange": [
+            114,
+            115
+          ],
+          "type": "Effect",
+          "effectName": "Standalone Color Macro"
+        },
+        {
+          "dmxRange": [
+            116,
+            117
+          ],
+          "type": "Maintenance",
+          "comment": "Standalone White Presets"
+        },
+        {
+          "dmxRange": [
+            118,
+            119
+          ],
+          "type": "Effect",
+          "effectName": "Standalone Manual Colors"
+        },
+        {
+          "dmxRange": [
+            120,
+            253
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            254,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Reset All Channel Controlled"
+        }
+      ]
+    },
+    "GMP": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "-25% to 0"
+        },
+        {
+          "dmxRange": [
+            128,
+            128
+          ],
+          "type": "Effect",
+          "effectName": "Neutral"
+        },
+        {
+          "dmxRange": [
+            129,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "0 to 25%"
+        }
+      ]
+    },
+    "CTO on Colors": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "CTO on Colors"
+      }
+    },
+    "Auto Program": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Auto Program"
+        }
+      ]
+    },
+    "Auto Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Dimmer Curve": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Intensity"
+        }
+      ]
+    },
+    "Hue": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Hue"
+      }
+    },
+    "Saturation": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Saturation"
+      }
+    },
+    "Brightness": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Intensity": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "1-channel",
+      "shortName": "1ch",
+      "channels": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "5-channel",
+      "shortName": "5ch",
+      "channels": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Warm White"
+      ]
+    },
+    {
+      "name": "11-channel",
+      "shortName": "11ch",
+      "channels": [
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "CCT",
+        "Crossfade from CCT to Color",
+        "Red",
+        "Green",
+        "Blue",
+        "Warm White",
+        "Color Macro",
+        "Control Channel"
+      ]
+    },
+    {
+      "name": "17-channel",
+      "shortName": "17ch",
+      "channels": [
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "CCT",
+        "GMP",
+        "Crossfade from CCT to Color",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Warm White",
+        "Warm White fine",
+        "Color Macro",
+        "CTO on Colors",
+        "Control Channel"
+      ]
+    },
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue",
+        "Warm White"
+      ]
+    },
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Warm White",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "10-channel",
+      "shortName": "10ch",
+      "channels": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Warm White",
+        "Strobe",
+        "Color Macro",
+        "Auto Program",
+        "Auto Speed",
+        "Dimmer Curve"
+      ]
+    },
+    {
+      "name": "3-channel",
+      "shortName": "3ch",
+      "channels": [
+        "Hue",
+        "Saturation",
+        "Brightness"
+      ]
+    },
+    {
+      "name": "3-channel (2)",
+      "shortName": "3ch",
+      "channels": [
+        "Hue",
+        "Saturation",
+        "Intensity"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "C4",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "Coemar"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      310,
+      190,
+      540
+    ],
+    "weight": 7000,
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "defaultValue": 255,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            11,
+            255
+          ],
+          "type": "Intensity"
+        }
+      ]
+    },
+    "Flash Length": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "No Effect"
+        },
+        {
+          "dmxRange": [
+            11,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Flash Length (min to max)"
+        }
+      ]
+    },
+    "Speed Frequency Flash Rate": {
+      "defaultValue": 133,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            11,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Flash"
+        }
+      ]
+    },
+    "Effects": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "No Effect"
+        },
+        {
+          "dmxRange": [
+            11,
+            51
+          ],
+          "type": "Effect",
+          "effectName": "Ramp Up (opening, slow pulse)"
+        },
+        {
+          "dmxRange": [
+            52,
+            92
+          ],
+          "type": "Effect",
+          "effectName": "Ramp Down"
+        },
+        {
+          "dmxRange": [
+            93,
+            133
+          ],
+          "type": "Effect",
+          "effectName": "Ramp Up-Down"
+        },
+        {
+          "dmxRange": [
+            134,
+            174
+          ],
+          "type": "Effect",
+          "effectName": "Lightning Storm"
+        },
+        {
+          "dmxRange": [
+            175,
+            215
+          ],
+          "type": "Effect",
+          "effectName": "Normal Random"
+        },
+        {
+          "dmxRange": [
+            216,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Blinder Random"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Dimmer",
+        "Flash Length",
+        "Speed Frequency Flash Rate",
+        "Effects"
+      ]
+    }
+  ]
+}

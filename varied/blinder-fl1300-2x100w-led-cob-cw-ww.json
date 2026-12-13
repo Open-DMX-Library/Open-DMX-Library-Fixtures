@@ -1,0 +1,137 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "BLINDER FL1300 2x100W LED COB CW WW",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 160,
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        60,
+        75
+      ]
+    }
+  },
+  "availableChannels": {
+    "1. Cold White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Cold White"
+      }
+    },
+    "2. Cold White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Cold White"
+      }
+    },
+    "1. Warm White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Warm White"
+      }
+    },
+    "2. Warm White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Warm White"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "FX": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "FX Selection"
+        }
+      ]
+    },
+    "FX Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "1. Cold White",
+        "2. Cold White",
+        "1. Warm White",
+        "2. Warm White"
+      ]
+    },
+    {
+      "name": "8-channel",
+      "shortName": "8ch",
+      "channels": [
+        "Dimmer",
+        "1. Cold White",
+        "2. Cold White",
+        "1. Warm White",
+        "2. Warm White",
+        "Strobe",
+        "FX",
+        "FX Speed"
+      ]
+    }
+  ]
+}

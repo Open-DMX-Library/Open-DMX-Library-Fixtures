@@ -1,0 +1,286 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Crazy Head LX35",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "technylight"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      290,
+      430,
+      290
+    ],
+    "power": 60,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        12,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 540,
+      "tiltMax": 230
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Color Wheel": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Select Color"
+        },
+        {
+          "dmxRange": [
+            160,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Change"
+        }
+      ]
+    },
+    "GOBO Wheel": {
+      "defaultValue": 31,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Open"
+        },
+        {
+          "dmxRange": [
+            64,
+            128
+          ],
+          "type": "Effect",
+          "effectName": "Shake Open"
+        },
+        {
+          "dmxRange": [
+            129,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        }
+      ]
+    },
+    "Shutter": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Function Horizontal Vertical": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Movement"
+      }
+    },
+    "Rotation": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Rotation Top to Bottom"
+      }
+    },
+    "Reset": {
+      "defaultValue": 124,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            249
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        }
+      ]
+    },
+    "Macros": {
+      "defaultValue": 29,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            59
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            60,
+            84
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode 1"
+        },
+        {
+          "dmxRange": [
+            85,
+            109
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode 2"
+        },
+        {
+          "dmxRange": [
+            110,
+            134
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode 3"
+        },
+        {
+          "dmxRange": [
+            135,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Sound Active 0",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            160,
+            184
+          ],
+          "type": "Effect",
+          "effectName": "Sound Active 3",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            185,
+            209
+          ],
+          "type": "Effect",
+          "effectName": "Sound Active 2",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            210,
+            234
+          ],
+          "type": "Effect",
+          "effectName": "Sound Active 1",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            235,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Active 0",
+          "soundControlled": true
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "9-channel",
+      "shortName": "9ch",
+      "channels": [
+        "Pan",
+        "Tilt",
+        "Color Wheel",
+        "GOBO Wheel",
+        "Shutter",
+        "Dimmer",
+        "Function Horizontal Vertical",
+        "Rotation",
+        "Reset"
+      ]
+    },
+    {
+      "name": "11-channel",
+      "shortName": "11ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Color Wheel",
+        "GOBO Wheel",
+        "Shutter",
+        "Dimmer",
+        "Function Horizontal Vertical",
+        "Macros",
+        "Reset"
+      ]
+    }
+  ]
+}

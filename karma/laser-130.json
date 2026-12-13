@@ -1,0 +1,118 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Laser 130",
+  "categories": [
+    "Other"
+  ],
+  "meta": {
+    "authors": [
+      "Karma"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      290,
+      430,
+      290
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Operative Mode": {
+      "defaultValue": 31,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Laser Off"
+        },
+        {
+          "dmxRange": [
+            64,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "DMX Control"
+        },
+        {
+          "dmxRange": [
+            128,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode via DMX Control"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Activated via DMX Control",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Laser Effects": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "Dot & Dot Scan Effect"
+        },
+        {
+          "dmxRange": [
+            10,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Effect Selection"
+        }
+      ]
+    },
+    "Horizontal Movement": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Horizontal Movement"
+      }
+    },
+    "Vertical Movement": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Vertical Movement"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Operative Mode",
+        "Laser Effects",
+        "Horizontal Movement",
+        "Vertical Movement"
+      ]
+    }
+  ]
+}

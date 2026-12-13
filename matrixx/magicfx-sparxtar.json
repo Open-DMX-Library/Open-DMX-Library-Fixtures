@@ -1,0 +1,108 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "MagicFX Sparxtar",
+  "categories": [
+    "Other"
+  ],
+  "meta": {
+    "authors": [
+      "Matrixx"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      200,
+      210,
+      460
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Safety Address": {
+      "defaultValue": 49,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Device Disabled"
+        },
+        {
+          "dmxRange": [
+            100,
+            154
+          ],
+          "type": "Effect",
+          "effectName": "Device Enabled"
+        },
+        {
+          "dmxRange": [
+            155,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Device Disabled"
+        }
+      ]
+    },
+    "Effect Height": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Effect Height"
+      }
+    },
+    "Effect Trigger": {
+      "defaultValue": 31,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "No Output"
+        },
+        {
+          "dmxRange": [
+            64,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Empty Heater"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Output Effect at Set Height"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "3-channel",
+      "shortName": "3ch",
+      "channels": [
+        "Safety Address",
+        "Effect Height",
+        "Effect Trigger"
+      ]
+    }
+  ]
+}

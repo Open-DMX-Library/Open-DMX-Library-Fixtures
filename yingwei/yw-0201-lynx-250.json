@@ -1,0 +1,181 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "YW-0201 LYNX 250",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "YingWei"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      470,
+      520,
+      480
+    ],
+    "weight": 2750,
+    "power": 450,
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 450,
+      "tiltMax": 270
+    }
+  },
+  "availableChannels": {
+    "Color": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Color"
+      }
+    },
+    "Gobo rotation": {
+      "defaultValue": 42,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            85
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            86,
+            170
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off"
+        },
+        {
+          "dmxRange": [
+            171,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        }
+      ]
+    },
+    "Gobo": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Fixed Gobos"
+      }
+    },
+    "Shutter": {
+      "defaultValue": 42,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            85
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            86,
+            170
+          ],
+          "type": "Effect",
+          "effectName": "Flash"
+        },
+        {
+          "dmxRange": [
+            171,
+            255
+          ],
+          "type": "Intensity"
+        }
+      ]
+    },
+    "Pan": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Prism": {
+      "defaultValue": 128,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            85
+          ],
+          "type": "Effect",
+          "effectName": "No Prism"
+        },
+        {
+          "dmxRange": [
+            86,
+            170
+          ],
+          "type": "Effect",
+          "effectName": "Prism 3F"
+        },
+        {
+          "dmxRange": [
+            171,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Prism 5F"
+        }
+      ]
+    },
+    "Focus": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Focus"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "8-channel",
+      "shortName": "8ch",
+      "channels": [
+        "Color",
+        "Gobo rotation",
+        "Gobo",
+        "Shutter",
+        "Pan",
+        "Tilt",
+        "Prism",
+        "Focus"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LASER LAB100",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Starway"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      280,
+      240,
+      140
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Mode": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "Laser Off"
+        },
+        {
+          "dmxRange": [
+            11,
+            120
+          ],
+          "type": "Effect",
+          "effectName": "Figures Dynamiques"
+        },
+        {
+          "dmxRange": [
+            121,
+            250
+          ],
+          "type": "Effect",
+          "effectName": "Figures Statiques"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Mode Musical"
+        }
+      ]
+    },
+    "Selection Des Figures": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "choix parmis les 40 figures disponibles"
+      }
+    },
+    "Pan": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Resolution": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Resolution"
+      }
+    },
+    "Vitesse de Defilement des figures dynamiques": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "taille des figures statiques": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Taille"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "7-channel",
+      "shortName": "7ch",
+      "channels": [
+        "Mode",
+        "Selection Des Figures",
+        "Pan",
+        "Tilt",
+        "Resolution",
+        "Vitesse de Defilement des figures dynamiques",
+        "taille des figures statiques"
+      ]
+    }
+  ]
+}

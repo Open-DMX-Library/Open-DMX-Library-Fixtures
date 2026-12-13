@@ -1,0 +1,289 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "BT-SUNRAY 130R",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "Briteq"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      350,
+      370,
+      180
+    ],
+    "power": 130,
+    "bulb": {
+      "type": "led",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        35,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "White": {
+      "fineChannelAliases": [
+        "White fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "Amber": {
+      "fineChannelAliases": [
+        "Amber fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Amber"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            8,
+            126
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            127,
+            131
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            132,
+            250
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        }
+      ]
+    },
+    "Control Channel": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "Red Shift On"
+        },
+        {
+          "dmxRange": [
+            6,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "Red Shift Off"
+        },
+        {
+          "dmxRange": [
+            11,
+            26
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            27,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Speed"
+        },
+        {
+          "dmxRange": [
+            128,
+            151
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            152,
+            157
+          ],
+          "type": "Effect",
+          "effectName": "Fan Silent"
+        },
+        {
+          "dmxRange": [
+            158,
+            161
+          ],
+          "type": "Effect",
+          "effectName": "Fan Auto"
+        },
+        {
+          "dmxRange": [
+            162,
+            167
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            168,
+            173
+          ],
+          "type": "Effect",
+          "effectName": "Linear Dimmer Curve"
+        },
+        {
+          "dmxRange": [
+            174,
+            179
+          ],
+          "type": "Effect",
+          "effectName": "Square Dimmer Curve"
+        },
+        {
+          "dmxRange": [
+            180,
+            185
+          ],
+          "type": "Effect",
+          "effectName": "Inverse Square Dimmer Curve"
+        },
+        {
+          "dmxRange": [
+            186,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "S-Curve Dimmer Curve"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Dimmer Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "White",
+        "Amber",
+        "Strobe",
+        "Control Channel"
+      ]
+    },
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "White",
+        "White fine",
+        "Amber",
+        "Amber fine",
+        "Strobe",
+        "Control Channel"
+      ]
+    },
+    {
+      "name": "6-channel (2)",
+      "shortName": "6ch",
+      "channels": [
+        "White",
+        "Amber",
+        "Dimmer",
+        "Strobe",
+        "Dimmer Speed",
+        "Control Channel"
+      ]
+    },
+    {
+      "name": "8-channel",
+      "shortName": "8ch",
+      "channels": [
+        "White",
+        "White fine",
+        "Amber",
+        "Amber fine",
+        "Dimmer",
+        "Strobe",
+        "Dimmer Speed",
+        "Control Channel"
+      ]
+    },
+    {
+      "name": "1-channel",
+      "shortName": "1ch",
+      "channels": [
+        "White"
+      ]
+    },
+    {
+      "name": "1-channel (2)",
+      "shortName": "1ch",
+      "channels": [
+        "White"
+      ]
+    }
+  ]
+}

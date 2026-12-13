@@ -1,0 +1,213 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "VL550D",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "VariLite"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      480,
+      700,
+      540
+    ],
+    "power": 1200,
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        24,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 540,
+      "tiltMax": 270
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Cyan": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Cyan"
+      }
+    },
+    "Yellow": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Yellow"
+      }
+    },
+    "Magenta": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Magenta"
+      }
+    },
+    "Diffuser": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Diffuser"
+      }
+    },
+    "Focus Timing": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "Color Timing": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "Beam/Intensity Timing": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "Control": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            80
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            81,
+            87
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        },
+        {
+          "dmxRange": [
+            88,
+            164
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            165,
+            171
+          ],
+          "type": "Effect",
+          "effectName": "Lamp off"
+        },
+        {
+          "dmxRange": [
+            172,
+            248
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            249,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Lamp on"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "13-channel",
+      "shortName": "13ch",
+      "channels": [
+        "Dimmer",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Cyan",
+        "Yellow",
+        "Magenta",
+        "Diffuser",
+        "Focus Timing",
+        "Color Timing",
+        "Beam/Intensity Timing",
+        "Control"
+      ]
+    },
+    {
+      "name": "10-channel",
+      "shortName": "10ch",
+      "channels": [
+        "Dimmer",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Cyan",
+        "Yellow",
+        "Magenta",
+        "Diffuser",
+        "Control"
+      ]
+    },
+    {
+      "name": "8-channel",
+      "shortName": "8ch",
+      "channels": [
+        "Dimmer",
+        "Pan",
+        "Tilt",
+        "Cyan",
+        "Yellow",
+        "Magenta",
+        "Diffuser",
+        "Control"
+      ]
+    }
+  ]
+}

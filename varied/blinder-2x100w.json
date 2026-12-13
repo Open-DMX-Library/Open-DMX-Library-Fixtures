@@ -1,0 +1,141 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Blinder 2x100W",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Total Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 9,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            10,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Built-In Mode": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Built-In Mode Selection"
+        }
+      ]
+    },
+    "Built-In Mode Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "1. White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. White"
+      }
+    },
+    "1. Amber": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Amber"
+      }
+    },
+    "2. White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. White"
+      }
+    },
+    "2. Amber": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Amber"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "8-channel",
+      "shortName": "8ch",
+      "channels": [
+        "Total Dimmer",
+        "Strobe",
+        "Built-In Mode",
+        "Built-In Mode Speed",
+        "1. White",
+        "1. Amber",
+        "2. White",
+        "2. Amber"
+      ]
+    },
+    {
+      "name": "8-channel (2)",
+      "shortName": "8ch",
+      "channels": [
+        "Total Dimmer",
+        "1. White",
+        "1. Amber",
+        "2. White",
+        "2. Amber",
+        "Strobe",
+        "Built-In Mode",
+        "Built-In Mode Speed"
+      ]
+    }
+  ]
+}

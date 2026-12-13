@@ -1,0 +1,134 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "DJ LED220",
+  "categories": [
+    "Other"
+  ],
+  "meta": {
+    "authors": [
+      "Karma"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 75,
+    "bulb": {
+      "type": "led",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Effects": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "Off"
+        },
+        {
+          "dmxRange": [
+            1,
+            12
+          ],
+          "type": "Effect",
+          "effectName": "Effects Rotation"
+        },
+        {
+          "dmxRange": [
+            13,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Fixed Effect"
+        }
+      ]
+    },
+    "Effects Speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Macro": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode"
+        },
+        {
+          "dmxRange": [
+            1,
+            14
+          ],
+          "type": "Effect",
+          "effectName": "Sound Mode Effect Rotation",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            15,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Mode Fixed Effect",
+          "soundControlled": true
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Effects",
+        "Effects Speed",
+        "Strobe",
+        "Macro"
+      ]
+    }
+  ]
+}

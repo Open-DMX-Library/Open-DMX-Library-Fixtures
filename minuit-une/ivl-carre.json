@@ -1,0 +1,857 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "IVL Carre",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Minuit Une"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "type": "led",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        60,
+        180
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Control": {
+      "defaultValue": 152,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            23
+          ],
+          "type": "Effect",
+          "effectName": "Off"
+        },
+        {
+          "dmxRange": [
+            24,
+            49
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        },
+        {
+          "dmxRange": [
+            50,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "On"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Blades": {
+      "fineChannelAliases": [
+        "Blades fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Effect",
+        "effectName": "Iris"
+      }
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Shutter & Strobe": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            14
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            15,
+            27
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            28,
+            227
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            228,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Tilt All": {
+      "fineChannelAliases": [
+        "Tilt All fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "1.Tilt": {
+      "fineChannelAliases": [
+        "1.Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "2.Tilt": {
+      "fineChannelAliases": [
+        "2.Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "3.Tilt": {
+      "fineChannelAliases": [
+        "3.Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "4.Tilt": {
+      "fineChannelAliases": [
+        "4.Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Gobo": {
+      "defaultValue": 13,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            27
+          ],
+          "type": "Effect",
+          "effectName": "1 Beam"
+        },
+        {
+          "dmxRange": [
+            28,
+            55
+          ],
+          "type": "Effect",
+          "effectName": "2 Beams"
+        },
+        {
+          "dmxRange": [
+            56,
+            83
+          ],
+          "type": "Effect",
+          "effectName": "4 Beams"
+        },
+        {
+          "dmxRange": [
+            84,
+            111
+          ],
+          "type": "Effect",
+          "effectName": "8 Beams"
+        },
+        {
+          "dmxRange": [
+            112,
+            139
+          ],
+          "type": "Effect",
+          "effectName": "16 Beams"
+        },
+        {
+          "dmxRange": [
+            140,
+            167
+          ],
+          "type": "Effect",
+          "effectName": "32 Beams"
+        },
+        {
+          "dmxRange": [
+            168,
+            195
+          ],
+          "type": "Effect",
+          "effectName": "64 Beams"
+        },
+        {
+          "dmxRange": [
+            196,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "128 Beams"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "256 Beams"
+        }
+      ]
+    },
+    "Gobo Index": {
+      "fineChannelAliases": [
+        "Gobo Index fine"
+      ],
+      "capability": {
+        "type": "Effect",
+        "effectName": "Gobo Rotation Index"
+      }
+    },
+    "Gobo Rotation": {
+      "defaultValue": 6,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            12
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off"
+        },
+        {
+          "dmxRange": [
+            13,
+            122
+          ],
+          "type": "Effect",
+          "effectName": "Gobo Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            123,
+            133
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off Current Pos"
+        },
+        {
+          "dmxRange": [
+            134,
+            242
+          ],
+          "type": "Effect",
+          "effectName": "Gobo Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            243,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off"
+        }
+      ]
+    },
+    "Gobo Size": {
+      "fineChannelAliases": [
+        "Gobo Size fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom"
+      }
+    },
+    "Reserved": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Reserved"
+      }
+    },
+    "Red Gobo": {
+      "defaultValue": 13,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            27
+          ],
+          "type": "Effect",
+          "effectName": "1 Beam"
+        },
+        {
+          "dmxRange": [
+            28,
+            55
+          ],
+          "type": "Effect",
+          "effectName": "2 Beams"
+        },
+        {
+          "dmxRange": [
+            56,
+            83
+          ],
+          "type": "Effect",
+          "effectName": "4 Beams"
+        },
+        {
+          "dmxRange": [
+            84,
+            111
+          ],
+          "type": "Effect",
+          "effectName": "8 Beams"
+        },
+        {
+          "dmxRange": [
+            112,
+            139
+          ],
+          "type": "Effect",
+          "effectName": "16 Beams"
+        },
+        {
+          "dmxRange": [
+            140,
+            167
+          ],
+          "type": "Effect",
+          "effectName": "32 Beams"
+        },
+        {
+          "dmxRange": [
+            168,
+            195
+          ],
+          "type": "Effect",
+          "effectName": "64 Beams"
+        },
+        {
+          "dmxRange": [
+            196,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "128 Beams"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "256 Beams"
+        }
+      ]
+    },
+    "Red Gobo Index": {
+      "fineChannelAliases": [
+        "Red Gobo Index fine"
+      ],
+      "capability": {
+        "type": "Effect",
+        "effectName": "Gobo Rotation Index"
+      }
+    },
+    "Red Gobo Rotation": {
+      "fineChannelAliases": [
+        "Red Gobo Rotation fine"
+      ],
+      "defaultValue": "2%",
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            12
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off"
+        },
+        {
+          "dmxRange": [
+            13,
+            122
+          ],
+          "type": "Effect",
+          "effectName": "Gobo Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            123,
+            133
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off Current Pos"
+        },
+        {
+          "dmxRange": [
+            134,
+            242
+          ],
+          "type": "Effect",
+          "effectName": "Gobo Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            243,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off"
+        }
+      ]
+    },
+    "Red Gobo Size": {
+      "fineChannelAliases": [
+        "Red Gobo Size fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom"
+      }
+    },
+    "Green Gobo": {
+      "defaultValue": 13,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            27
+          ],
+          "type": "Effect",
+          "effectName": "1 Beam"
+        },
+        {
+          "dmxRange": [
+            28,
+            55
+          ],
+          "type": "Effect",
+          "effectName": "2 Beams"
+        },
+        {
+          "dmxRange": [
+            56,
+            83
+          ],
+          "type": "Effect",
+          "effectName": "4 Beams"
+        },
+        {
+          "dmxRange": [
+            84,
+            111
+          ],
+          "type": "Effect",
+          "effectName": "8 Beams"
+        },
+        {
+          "dmxRange": [
+            112,
+            139
+          ],
+          "type": "Effect",
+          "effectName": "16 Beams"
+        },
+        {
+          "dmxRange": [
+            140,
+            167
+          ],
+          "type": "Effect",
+          "effectName": "32 Beams"
+        },
+        {
+          "dmxRange": [
+            168,
+            195
+          ],
+          "type": "Effect",
+          "effectName": "64 Beams"
+        },
+        {
+          "dmxRange": [
+            196,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "128 Beams"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "256 Beams"
+        }
+      ]
+    },
+    "Green Gobo Index": {
+      "fineChannelAliases": [
+        "Green Gobo Index fine"
+      ],
+      "capability": {
+        "type": "Effect",
+        "effectName": "Gobo Rotation Index"
+      }
+    },
+    "Green Gobo Rotation": {
+      "fineChannelAliases": [
+        "Green Gobo Rotation fine"
+      ],
+      "defaultValue": "2%",
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            12
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off"
+        },
+        {
+          "dmxRange": [
+            13,
+            122
+          ],
+          "type": "Effect",
+          "effectName": "Gobo Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            123,
+            133
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off Current Pos"
+        },
+        {
+          "dmxRange": [
+            134,
+            242
+          ],
+          "type": "Effect",
+          "effectName": "Gobo Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            243,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off"
+        }
+      ]
+    },
+    "Green Gobo Size": {
+      "fineChannelAliases": [
+        "Green Gobo Size fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom"
+      }
+    },
+    "Blue Gobo": {
+      "defaultValue": 13,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            27
+          ],
+          "type": "Effect",
+          "effectName": "1 Beam"
+        },
+        {
+          "dmxRange": [
+            28,
+            55
+          ],
+          "type": "Effect",
+          "effectName": "2 Beams"
+        },
+        {
+          "dmxRange": [
+            56,
+            83
+          ],
+          "type": "Effect",
+          "effectName": "4 Beams"
+        },
+        {
+          "dmxRange": [
+            84,
+            111
+          ],
+          "type": "Effect",
+          "effectName": "8 Beams"
+        },
+        {
+          "dmxRange": [
+            112,
+            139
+          ],
+          "type": "Effect",
+          "effectName": "16 Beams"
+        },
+        {
+          "dmxRange": [
+            140,
+            167
+          ],
+          "type": "Effect",
+          "effectName": "32 Beams"
+        },
+        {
+          "dmxRange": [
+            168,
+            195
+          ],
+          "type": "Effect",
+          "effectName": "64 Beams"
+        },
+        {
+          "dmxRange": [
+            196,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "128 Beams"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "256 Beams"
+        }
+      ]
+    },
+    "Blue Gobo Index": {
+      "fineChannelAliases": [
+        "Blue Gobo Index fine"
+      ],
+      "capability": {
+        "type": "Effect",
+        "effectName": "Gobo Rotation Index"
+      }
+    },
+    "Blue Gobo Rotation": {
+      "fineChannelAliases": [
+        "Blue Gobo Rotation fine"
+      ],
+      "defaultValue": "2%",
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            12
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off"
+        },
+        {
+          "dmxRange": [
+            13,
+            122
+          ],
+          "type": "Effect",
+          "effectName": "Gobo Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            123,
+            133
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off Current Pos"
+        },
+        {
+          "dmxRange": [
+            134,
+            242
+          ],
+          "type": "Effect",
+          "effectName": "Gobo Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            243,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off"
+        }
+      ]
+    },
+    "Blue Gobo Size": {
+      "fineChannelAliases": [
+        "Blue Gobo Size fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "25-channel",
+      "shortName": "25ch",
+      "channels": [
+        "Control",
+        "Dimmer",
+        "Blades",
+        "Blades fine",
+        "Red",
+        "Green",
+        "Blue",
+        "Shutter & Strobe",
+        "Tilt All",
+        "Tilt All fine",
+        "1.Tilt",
+        "1.Tilt fine",
+        "2.Tilt",
+        "2.Tilt fine",
+        "3.Tilt",
+        "3.Tilt fine",
+        "4.Tilt",
+        "4.Tilt fine",
+        "Gobo",
+        "Gobo Index",
+        "Gobo Index fine",
+        "Gobo Rotation",
+        "Gobo Size",
+        "Gobo Size fine",
+        "Reserved"
+      ]
+    },
+    {
+      "name": "45-channel",
+      "shortName": "45ch",
+      "channels": [
+        "Control",
+        "Dimmer",
+        "Blades",
+        "Blades fine",
+        "Red",
+        "Green",
+        "Blue",
+        "Shutter & Strobe",
+        "Tilt All",
+        "Tilt All fine",
+        "1.Tilt",
+        "1.Tilt fine",
+        "2.Tilt",
+        "2.Tilt fine",
+        "3.Tilt",
+        "3.Tilt fine",
+        "4.Tilt",
+        "4.Tilt fine",
+        "Red Gobo",
+        "Red Gobo Index",
+        "Red Gobo Index fine",
+        "Red Gobo Rotation",
+        "Red Gobo Rotation fine",
+        "Red Gobo Size",
+        "Red Gobo Size fine",
+        "Green Gobo",
+        "Green Gobo Index",
+        "Green Gobo Index fine",
+        "Green Gobo Rotation",
+        "Green Gobo Rotation fine",
+        "Green Gobo Size",
+        "Green Gobo Size fine",
+        "Blue Gobo",
+        "Blue Gobo Index",
+        "Blue Gobo Index fine",
+        "Blue Gobo Rotation",
+        "Blue Gobo Rotation fine",
+        "Blue Gobo Size",
+        "Blue Gobo Size fine",
+        "Reserved",
+        "Reserved",
+        "Reserved",
+        "Reserved",
+        "Reserved",
+        "Reserved"
+      ]
+    }
+  ]
+}

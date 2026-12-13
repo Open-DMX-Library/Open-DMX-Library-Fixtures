@@ -1,0 +1,444 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Lightside Double Beam",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      160,
+      140,
+      230
+    ],
+    "weight": 3000,
+    "power": 60,
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        25,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Red Dimming": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red Dimming"
+      }
+    },
+    "Green Dimming": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green Dimming"
+      }
+    },
+    "Blue Dimming": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue Dimming"
+      }
+    },
+    "White Dimming": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White Dimming"
+      }
+    },
+    "Shutter": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            16,
+            131
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            132,
+            139
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            140,
+            181
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            182,
+            189
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            190,
+            231
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            232,
+            239
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            240,
+            247
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            248,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Macros": {
+      "defaultValue": 34,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            69
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            70,
+            89
+          ],
+          "type": "Effect",
+          "effectName": "BlackOut horiz or vert Moving"
+        },
+        {
+          "dmxRange": [
+            90,
+            109
+          ],
+          "type": "Effect",
+          "effectName": "BlackOut invalid xy axis Moving"
+        },
+        {
+          "dmxRange": [
+            110,
+            129
+          ],
+          "type": "Effect",
+          "effectName": "Close Light when coolor wheel moves"
+        },
+        {
+          "dmxRange": [
+            130,
+            149
+          ],
+          "type": "Effect",
+          "effectName": "invalid to close light when the color wheel move"
+        },
+        {
+          "dmxRange": [
+            150,
+            169
+          ],
+          "type": "Effect",
+          "effectName": "close light effectively when Gobo move"
+        },
+        {
+          "dmxRange": [
+            170,
+            189
+          ],
+          "type": "Effect",
+          "effectName": "close light invalidly when Gobo move"
+        },
+        {
+          "dmxRange": [
+            190,
+            199
+          ],
+          "type": "Effect",
+          "effectName": "NoFunction2"
+        },
+        {
+          "dmxRange": [
+            200,
+            209
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        },
+        {
+          "dmxRange": [
+            210,
+            249
+          ],
+          "type": "Effect",
+          "effectName": "NoFunction3"
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Control",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Level motor Travel": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Level motor Travel"
+      }
+    },
+    "Motor Tuning": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Motor Tuning"
+      }
+    },
+    "Vertical Motor": {
+      "defaultValue": 63,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "360 Stroke Positioning"
+        },
+        {
+          "dmxRange": [
+            128,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Forward Rotation"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Reverse Rotation"
+        }
+      ]
+    },
+    "Vertical Motor Trimming": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Vertical Motor Trimming"
+      }
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "Red2 Dimming": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red2 Dimming"
+      }
+    },
+    "Green2 Dimming": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green2 Dimming"
+      }
+    },
+    "Blue2 Dimming": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue2 Dimming"
+      }
+    },
+    "White2 Dimming": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White2 Dimming"
+      }
+    },
+    "Self Run": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            8,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Fixed Color 15kinds"
+        },
+        {
+          "dmxRange": [
+            128,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Color Transition"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Gradient"
+        }
+      ]
+    },
+    "Speed of Color": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "9-channel",
+      "shortName": "9ch",
+      "channels": [
+        "Pan",
+        "Tilt",
+        "Dimmer",
+        "Red Dimming",
+        "Green Dimming",
+        "Blue Dimming",
+        "White Dimming",
+        "Shutter",
+        "Macros"
+      ]
+    },
+    {
+      "name": "17-channel",
+      "shortName": "17ch",
+      "channels": [
+        "Level motor Travel",
+        "Motor Tuning",
+        "Vertical Motor",
+        "Vertical Motor Trimming",
+        "Macros",
+        "Dimmer",
+        "Shutter",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Red2 Dimming",
+        "Green2 Dimming",
+        "Blue2 Dimming",
+        "White2 Dimming",
+        "Self Run",
+        "Speed of Color"
+      ]
+    }
+  ]
+}

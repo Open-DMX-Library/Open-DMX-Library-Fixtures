@@ -1,0 +1,222 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "ERO Micro Beam FX",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Ayra"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 35,
+    "bulb": {
+      "type": "led",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        4,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 540,
+      "tiltMax": 270
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Pan/Tilt Speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Red Beam": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red Beam"
+      }
+    },
+    "Green Beam": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green Beam"
+      }
+    },
+    "Blue Beam": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue Beam"
+      }
+    },
+    "White Beam": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White Beam"
+      }
+    },
+    "Red Ring": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red Ring"
+      }
+    },
+    "Green Ring": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green Ring"
+      }
+    },
+    "Blue Ring": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue Ring"
+      }
+    },
+    "DMX Mode": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "Normal DMX Control"
+        },
+        {
+          "dmxRange": [
+            11,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Auto Run Mode 01"
+        },
+        {
+          "dmxRange": [
+            96,
+            180
+          ],
+          "type": "Effect",
+          "effectName": "Auto Run Mode 02"
+        },
+        {
+          "dmxRange": [
+            181,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Controlled Mode",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Auto Show Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "9-channel",
+      "shortName": "9ch",
+      "channels": [
+        "Dimmer",
+        "Strobe",
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Red Beam",
+        "Green Beam",
+        "Blue Beam",
+        "White Beam"
+      ]
+    },
+    {
+      "name": "16-channel",
+      "shortName": "16ch",
+      "channels": [
+        "Dimmer",
+        "Strobe",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Red Beam",
+        "Green Beam",
+        "Blue Beam",
+        "White Beam",
+        "Red Ring",
+        "Green Ring",
+        "Blue Ring",
+        "DMX Mode",
+        "Auto Show Speed"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "TriCorn",
+  "categories": [
+    "Other"
+  ],
+  "meta": {
+    "authors": [
+      "Stagg"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      230,
+      190,
+      200
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Rotation of the drum": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            100
+          ],
+          "type": "Effect",
+          "effectName": "Motor 0-360"
+        },
+        {
+          "dmxRange": [
+            101,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "RotLeft"
+        }
+      ]
+    },
+    "LED All Function": {
+      "defaultValue": 35,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            35
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            36,
+            70
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            71,
+            105
+          ],
+          "type": "Effect",
+          "effectName": "Shadow"
+        },
+        {
+          "dmxRange": [
+            106,
+            140
+          ],
+          "type": "Effect",
+          "effectName": "Color-Over"
+        },
+        {
+          "dmxRange": [
+            141,
+            175
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            176,
+            210
+          ],
+          "type": "Effect",
+          "effectName": "Glide"
+        },
+        {
+          "dmxRange": [
+            211,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Timing": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "Rotation of the drum",
+        "LED All Function",
+        "Timing",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    }
+  ]
+}

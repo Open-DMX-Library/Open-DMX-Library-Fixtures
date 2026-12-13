@@ -1,0 +1,174 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LED Theatre COB 100 UV Theatre Spot",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "Eurolite"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 85,
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        60,
+        70
+      ]
+    }
+  },
+  "availableChannels": {
+    "UV": {
+      "capability": {
+        "type": "Generic",
+        "comment": "UV"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 9,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            10,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Auto Mode/Sound Control": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            10,
+            39
+          ],
+          "type": "Effect",
+          "effectName": "Auto Program 01"
+        },
+        {
+          "dmxRange": [
+            40,
+            69
+          ],
+          "type": "Effect",
+          "effectName": "Auto Program 02"
+        },
+        {
+          "dmxRange": [
+            70,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Auto Program 03"
+        },
+        {
+          "dmxRange": [
+            100,
+            129
+          ],
+          "type": "Effect",
+          "effectName": "Auto Program 04"
+        },
+        {
+          "dmxRange": [
+            130,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Auto Program 05"
+        },
+        {
+          "dmxRange": [
+            160,
+            189
+          ],
+          "type": "Effect",
+          "effectName": "Sound Program 01",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            190,
+            219
+          ],
+          "type": "Effect",
+          "effectName": "Sound Program 02",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            220,
+            239
+          ],
+          "type": "Effect",
+          "effectName": "Sound Program 03",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            240,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Program 04",
+          "soundControlled": true
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "1-channel",
+      "shortName": "1ch",
+      "channels": [
+        "UV"
+      ]
+    },
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Dimmer",
+        "Strobe",
+        "UV",
+        "Auto Mode/Sound Control"
+      ]
+    }
+  ]
+}

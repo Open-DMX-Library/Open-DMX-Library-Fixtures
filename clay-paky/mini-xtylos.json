@@ -1,0 +1,712 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Mini Xtylos",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Clay Paky"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "type": "led",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 540,
+      "tiltMax": 265
+    }
+  },
+  "availableChannels": {
+    "Red": {
+      "fineChannelAliases": [
+        "Red fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "fineChannelAliases": [
+        "Green fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "fineChannelAliases": [
+        "Blue fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "CTO": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Linear CTO"
+        }
+      ]
+    },
+    "Show-Setup": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            11
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            12,
+            16
+          ],
+          "type": "Effect",
+          "effectName": "Limited Output On"
+        },
+        {
+          "dmxRange": [
+            17,
+            21
+          ],
+          "type": "Effect",
+          "effectName": "Limited Output Off"
+        },
+        {
+          "dmxRange": [
+            22,
+            42
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            43,
+            47
+          ],
+          "type": "Effect",
+          "effectName": "Check Start"
+        },
+        {
+          "dmxRange": [
+            48,
+            52
+          ],
+          "type": "Effect",
+          "effectName": "Check Stop"
+        },
+        {
+          "dmxRange": [
+            53,
+            57
+          ],
+          "type": "Effect",
+          "effectName": "BAZ - Symmetric"
+        },
+        {
+          "dmxRange": [
+            58,
+            62
+          ],
+          "type": "Effect",
+          "effectName": "BAZ - Pan 180"
+        },
+        {
+          "dmxRange": [
+            63,
+            67
+          ],
+          "type": "Effect",
+          "effectName": "BAZ - Custom - Tilt 1"
+        },
+        {
+          "dmxRange": [
+            68,
+            72
+          ],
+          "type": "Effect",
+          "effectName": "BAZ - Custom - Pan 1"
+        },
+        {
+          "dmxRange": [
+            73,
+            78
+          ],
+          "type": "Effect",
+          "effectName": "BAZ - Custom - Pan 2"
+        },
+        {
+          "dmxRange": [
+            79,
+            83
+          ],
+          "type": "Effect",
+          "effectName": "BAZ - Custom - Tilt 2"
+        },
+        {
+          "dmxRange": [
+            84,
+            93
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            94,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "BAZ - Invert Off"
+        },
+        {
+          "dmxRange": [
+            100,
+            104
+          ],
+          "type": "Effect",
+          "effectName": "BAZ - Invert On"
+        },
+        {
+          "dmxRange": [
+            105,
+            108
+          ],
+          "type": "Maintenance",
+          "comment": "BAZ - Reset"
+        },
+        {
+          "dmxRange": [
+            109,
+            165
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            166,
+            169
+          ],
+          "type": "Maintenance",
+          "comment": "Complete Channel Reset"
+        },
+        {
+          "dmxRange": [
+            170,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Dimmer": {
+      "fineChannelAliases": [
+        "Dimmer fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Shutter & Strobe": {
+      "defaultValue": 253,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            3
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            4,
+            103
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            104,
+            107
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            108,
+            207
+          ],
+          "type": "Effect",
+          "effectName": "Pulsation"
+        },
+        {
+          "dmxRange": [
+            208,
+            212
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            213,
+            225
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            226,
+            238
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            239,
+            251
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            252,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Prism": {
+      "defaultValue": 16,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            32
+          ],
+          "type": "Effect",
+          "effectName": "No Prism"
+        },
+        {
+          "dmxRange": [
+            33,
+            64
+          ],
+          "type": "Effect",
+          "effectName": "Frost"
+        },
+        {
+          "dmxRange": [
+            65,
+            97
+          ],
+          "type": "Effect",
+          "effectName": "Prism 1"
+        },
+        {
+          "dmxRange": [
+            98,
+            129
+          ],
+          "type": "Effect",
+          "effectName": "Prism 2"
+        },
+        {
+          "dmxRange": [
+            130,
+            171
+          ],
+          "type": "Effect",
+          "effectName": "Frost Shake"
+        },
+        {
+          "dmxRange": [
+            172,
+            214
+          ],
+          "type": "Effect",
+          "effectName": "Prism 1 Shake"
+        },
+        {
+          "dmxRange": [
+            215,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Prism 2 Shake"
+        }
+      ]
+    },
+    "Prism Rotation": {
+      "defaultValue": 10,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            21
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Index 0-90 Degrees"
+        },
+        {
+          "dmxRange": [
+            22,
+            42
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Index 91-180 Degrees"
+        },
+        {
+          "dmxRange": [
+            43,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Index 181-270 Degrees"
+        },
+        {
+          "dmxRange": [
+            64,
+            84
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Index 271-360 Degrees"
+        },
+        {
+          "dmxRange": [
+            85,
+            105
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Index 361-450 Degrees"
+        },
+        {
+          "dmxRange": [
+            106,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Index 451-540 Degrees"
+        },
+        {
+          "dmxRange": [
+            128,
+            190
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            191,
+            192
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off"
+        },
+        {
+          "dmxRange": [
+            193,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        }
+      ]
+    },
+    "Zoom": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom"
+      }
+    },
+    "Smart Fading": {
+      "capability": {
+        "type": "NoFunction"
+      }
+    },
+    "Baz Fading": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "Off"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Baz Fading"
+        }
+      ]
+    },
+    "Focus": {
+      "fineChannelAliases": [
+        "Focus fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Effect",
+        "effectName": "Focus"
+      }
+    },
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Pan Rotation": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Function": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            11
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            12,
+            24
+          ],
+          "type": "Effect",
+          "effectName": "Fast Pan/Tilt Speed"
+        },
+        {
+          "dmxRange": [
+            25,
+            37
+          ],
+          "type": "Effect",
+          "effectName": "Normal Pan/Tilt Speed"
+        },
+        {
+          "dmxRange": [
+            38,
+            50
+          ],
+          "type": "Effect",
+          "effectName": "Fast Pan Continuous Speed"
+        },
+        {
+          "dmxRange": [
+            51,
+            62
+          ],
+          "type": "Effect",
+          "effectName": "Slow Pan Continuous Speed"
+        },
+        {
+          "dmxRange": [
+            63,
+            75
+          ],
+          "type": "Effect",
+          "effectName": "Boost Mode Off"
+        },
+        {
+          "dmxRange": [
+            76,
+            88
+          ],
+          "type": "Effect",
+          "effectName": "Boost Mode On"
+        },
+        {
+          "dmxRange": [
+            89,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Free"
+        }
+      ]
+    },
+    "Reset": {
+      "defaultValue": 12,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            25
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            26,
+            76
+          ],
+          "type": "Maintenance",
+          "comment": "Effects Reset"
+        },
+        {
+          "dmxRange": [
+            77,
+            127
+          ],
+          "type": "Maintenance",
+          "comment": "Pan/Tilt Reset"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Complete Reset"
+        }
+      ]
+    },
+    "Function 2": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            11
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            12,
+            21
+          ],
+          "type": "Effect",
+          "effectName": "Base Frequency 4700 Hz - 22000 Hz"
+        },
+        {
+          "dmxRange": [
+            22,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Frequency": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Other"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "27-channel",
+      "shortName": "27ch",
+      "channels": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "CTO",
+        "Show-Setup",
+        "Dimmer",
+        "Dimmer fine",
+        "Shutter & Strobe",
+        "Prism",
+        "Prism Rotation",
+        "Zoom",
+        "Smart Fading",
+        "Baz Fading",
+        "Focus",
+        "Focus fine",
+        "Pan",
+        "Pan fine",
+        "Pan Rotation",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Function 2",
+        "Frequency"
+      ]
+    }
+  ]
+}

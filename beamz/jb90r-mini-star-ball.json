@@ -1,0 +1,187 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "JB90R Mini Star Ball",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "BeamZ"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "1. Color": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Colors"
+      }
+    },
+    "2. Color": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Colors"
+      }
+    },
+    "3. Color": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Colors"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            10,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Motor": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "Stop"
+        },
+        {
+          "dmxRange": [
+            6,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Random Speed"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Speed"
+        }
+      ]
+    },
+    "Program": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "Auto Color Program"
+        },
+        {
+          "dmxRange": [
+            10,
+            72
+          ],
+          "type": "Effect",
+          "effectName": "Auto Color Gradually Change"
+        },
+        {
+          "dmxRange": [
+            73,
+            134
+          ],
+          "type": "Effect",
+          "effectName": "Aut oColors Jump Changes"
+        },
+        {
+          "dmxRange": [
+            135,
+            197
+          ],
+          "type": "Effect",
+          "effectName": "RGB Jump Changes"
+        },
+        {
+          "dmxRange": [
+            198,
+            220
+          ],
+          "type": "Effect",
+          "effectName": "Sound Control Mode 01",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            221,
+            250
+          ],
+          "type": "Effect",
+          "effectName": "Sound Control Mode 02",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Control Mode 03",
+          "soundControlled": true
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "7-channel",
+      "shortName": "7ch",
+      "channels": [
+        "Dimmer",
+        "1. Color",
+        "2. Color",
+        "3. Color",
+        "Strobe",
+        "Motor",
+        "Program"
+      ]
+    }
+  ]
+}

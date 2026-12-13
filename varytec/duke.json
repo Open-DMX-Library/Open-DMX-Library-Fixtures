@@ -1,0 +1,200 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "DUKE",
+  "categories": [
+    "Color Changer"
+  ],
+  "meta": {
+    "authors": [
+      "Varytec"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      370,
+      250,
+      360
+    ],
+    "power": 33,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Color Wheel": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            4
+          ],
+          "type": "Effect",
+          "effectName": "Off"
+        },
+        {
+          "dmxRange": [
+            5,
+            28
+          ],
+          "type": "ColorPreset",
+          "comment": "R",
+          "colors": [
+            "#ff0004"
+          ]
+        },
+        {
+          "dmxRange": [
+            29,
+            56
+          ],
+          "type": "ColorPreset",
+          "comment": "G",
+          "colors": [
+            "#33ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            57,
+            84
+          ],
+          "type": "ColorPreset",
+          "comment": "B",
+          "colors": [
+            "#0019ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            85,
+            112
+          ],
+          "type": "ColorPreset",
+          "comment": "BG",
+          "colors": [
+            "#0019ff",
+            "#2aff05"
+          ]
+        },
+        {
+          "dmxRange": [
+            113,
+            140
+          ],
+          "type": "ColorPreset",
+          "comment": "RB",
+          "colors": [
+            "#ff0008",
+            "#0004ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            141,
+            168
+          ],
+          "type": "ColorPreset",
+          "comment": "GR",
+          "colors": [
+            "#2aff00",
+            "#ff0019"
+          ]
+        },
+        {
+          "dmxRange": [
+            169,
+            197
+          ],
+          "type": "ColorPreset",
+          "comment": "RGB",
+          "colors": [
+            "#ff000c",
+            "#37ff00",
+            "#0400ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            198,
+            224
+          ],
+          "type": "Effect",
+          "effectName": "Auto 3 Color Chase"
+        },
+        {
+          "dmxRange": [
+            225,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Auto 7 Color Chase"
+        }
+      ]
+    },
+    "Shutter": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            4
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            5,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Rotation": {
+      "defaultValue": 63,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "RotRight"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "RotLeft"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "3-channel",
+      "shortName": "3ch",
+      "channels": [
+        "Color Wheel",
+        "Shutter",
+        "Rotation"
+      ]
+    }
+  ]
+}

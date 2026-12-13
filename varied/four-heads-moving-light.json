@@ -1,0 +1,1928 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Four Heads Moving Light",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 200,
+    "bulb": {
+      "type": "led",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 540,
+      "tiltMax": 205
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Show/Sound Control Mode": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            8,
+            22
+          ],
+          "type": "Effect",
+          "effectName": "Macro 01"
+        },
+        {
+          "dmxRange": [
+            23,
+            37
+          ],
+          "type": "Effect",
+          "effectName": "Macro 02"
+        },
+        {
+          "dmxRange": [
+            38,
+            52
+          ],
+          "type": "Effect",
+          "effectName": "Macro 03"
+        },
+        {
+          "dmxRange": [
+            53,
+            67
+          ],
+          "type": "Effect",
+          "effectName": "Macro 04"
+        },
+        {
+          "dmxRange": [
+            68,
+            82
+          ],
+          "type": "Effect",
+          "effectName": "Macro 05"
+        },
+        {
+          "dmxRange": [
+            83,
+            97
+          ],
+          "type": "Effect",
+          "effectName": "Macro 06"
+        },
+        {
+          "dmxRange": [
+            98,
+            112
+          ],
+          "type": "Effect",
+          "effectName": "Macro 07"
+        },
+        {
+          "dmxRange": [
+            113,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Macro 08"
+        },
+        {
+          "dmxRange": [
+            128,
+            142
+          ],
+          "type": "Effect",
+          "effectName": "Macro 09"
+        },
+        {
+          "dmxRange": [
+            143,
+            157
+          ],
+          "type": "Effect",
+          "effectName": "Macro 10"
+        },
+        {
+          "dmxRange": [
+            158,
+            172
+          ],
+          "type": "Effect",
+          "effectName": "Macro 11"
+        },
+        {
+          "dmxRange": [
+            173,
+            187
+          ],
+          "type": "Effect",
+          "effectName": "Macro 12"
+        },
+        {
+          "dmxRange": [
+            188,
+            202
+          ],
+          "type": "Effect",
+          "effectName": "Macro 13"
+        },
+        {
+          "dmxRange": [
+            203,
+            217
+          ],
+          "type": "Effect",
+          "effectName": "Macro 14"
+        },
+        {
+          "dmxRange": [
+            218,
+            232
+          ],
+          "type": "Effect",
+          "effectName": "Macro 15"
+        },
+        {
+          "dmxRange": [
+            233,
+            247
+          ],
+          "type": "Effect",
+          "effectName": "Macro 16"
+        },
+        {
+          "dmxRange": [
+            248,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Control Mode",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Speed/Sensitivity": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "LED Color": {
+      "defaultValue": 15,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            30
+          ],
+          "type": "Effect",
+          "effectName": "Color Chasing"
+        },
+        {
+          "dmxRange": [
+            31,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Static Color Selection"
+        }
+      ]
+    },
+    "Color Chasing": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Color Chasing"
+      }
+    },
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "Pan 1": {
+      "fineChannelAliases": [
+        "Pan 1 fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt 1": {
+      "fineChannelAliases": [
+        "Tilt 1 fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Dimmer 1": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Pan 2": {
+      "fineChannelAliases": [
+        "Pan 2 fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt 2": {
+      "fineChannelAliases": [
+        "Tilt 2 fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Dimmer 2": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Pan 3": {
+      "fineChannelAliases": [
+        "Pan 3 fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt 3": {
+      "fineChannelAliases": [
+        "Tilt 3 fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Dimmer 3": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Pan 4": {
+      "fineChannelAliases": [
+        "Pan 4 fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt 4": {
+      "fineChannelAliases": [
+        "Tilt 4 fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Dimmer 4": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Pan/Tilt Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "Pan/Tilt 1 Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "Color 1": {
+      "defaultValue": 15,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            30
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            31,
+            45
+          ],
+          "type": "ColorPreset",
+          "comment": "R (Red)",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            46,
+            60
+          ],
+          "type": "ColorPreset",
+          "comment": "Green (Green)",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            61,
+            75
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue (Blue)",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            76,
+            90
+          ],
+          "type": "ColorPreset",
+          "comment": "White (White)",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            91,
+            105
+          ],
+          "type": "ColorPreset",
+          "comment": "RG",
+          "colors": [
+            "#ff0000",
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            106,
+            120
+          ],
+          "type": "ColorPreset",
+          "comment": "RB",
+          "colors": [
+            "#ff0000",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            121,
+            135
+          ],
+          "type": "ColorPreset",
+          "comment": "RW",
+          "colors": [
+            "#ff0000",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            136,
+            150
+          ],
+          "type": "ColorPreset",
+          "comment": "GB",
+          "colors": [
+            "#00ff00",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            151,
+            165
+          ],
+          "type": "ColorPreset",
+          "comment": "GW",
+          "colors": [
+            "#00ff00",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            166,
+            180
+          ],
+          "type": "ColorPreset",
+          "comment": "BW",
+          "colors": [
+            "#0000ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            181,
+            195
+          ],
+          "type": "ColorPreset",
+          "comment": "RGB",
+          "colors": [
+            "#ff0000",
+            "#00ff00",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            196,
+            210
+          ],
+          "type": "ColorPreset",
+          "comment": "RGW",
+          "colors": [
+            "#ff0000",
+            "#00ff00",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            211,
+            225
+          ],
+          "type": "ColorPreset",
+          "comment": "RBW",
+          "colors": [
+            "#ff0000",
+            "#0000ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            226,
+            240
+          ],
+          "type": "ColorPreset",
+          "comment": "GBW",
+          "colors": [
+            "#00ff00",
+            "#0000ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            241,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "RGBW",
+          "colors": [
+            "#ff0000",
+            "#00ff00",
+            "#0000ff",
+            "#ffffff"
+          ]
+        }
+      ]
+    },
+    "Pan/Tilt 2 Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "Color 2": {
+      "defaultValue": 15,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            30
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            31,
+            45
+          ],
+          "type": "ColorPreset",
+          "comment": "R (Red)",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            46,
+            60
+          ],
+          "type": "ColorPreset",
+          "comment": "Green (Green)",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            61,
+            75
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue (Blue)",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            76,
+            90
+          ],
+          "type": "ColorPreset",
+          "comment": "White (White)",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            91,
+            105
+          ],
+          "type": "ColorPreset",
+          "comment": "RG",
+          "colors": [
+            "#ff0000",
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            106,
+            120
+          ],
+          "type": "ColorPreset",
+          "comment": "RB",
+          "colors": [
+            "#ff0000",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            121,
+            135
+          ],
+          "type": "ColorPreset",
+          "comment": "RW",
+          "colors": [
+            "#ff0000",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            136,
+            150
+          ],
+          "type": "ColorPreset",
+          "comment": "GB",
+          "colors": [
+            "#00ff00",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            151,
+            165
+          ],
+          "type": "ColorPreset",
+          "comment": "GW",
+          "colors": [
+            "#00ff00",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            166,
+            180
+          ],
+          "type": "ColorPreset",
+          "comment": "BW",
+          "colors": [
+            "#0000ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            181,
+            195
+          ],
+          "type": "ColorPreset",
+          "comment": "RGB",
+          "colors": [
+            "#ff0000",
+            "#00ff00",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            196,
+            210
+          ],
+          "type": "ColorPreset",
+          "comment": "RGW",
+          "colors": [
+            "#ff0000",
+            "#00ff00",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            211,
+            225
+          ],
+          "type": "ColorPreset",
+          "comment": "RBW",
+          "colors": [
+            "#ff0000",
+            "#0000ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            226,
+            240
+          ],
+          "type": "ColorPreset",
+          "comment": "GBW",
+          "colors": [
+            "#00ff00",
+            "#0000ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            241,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "RGBW",
+          "colors": [
+            "#ff0000",
+            "#00ff00",
+            "#0000ff",
+            "#ffffff"
+          ]
+        }
+      ]
+    },
+    "Pan/Tilt 3 Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "Color 3": {
+      "defaultValue": 15,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            30
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            31,
+            45
+          ],
+          "type": "ColorPreset",
+          "comment": "R (Red)",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            46,
+            60
+          ],
+          "type": "ColorPreset",
+          "comment": "Green (Green)",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            61,
+            75
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue (Blue)",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            76,
+            90
+          ],
+          "type": "ColorPreset",
+          "comment": "White (White)",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            91,
+            105
+          ],
+          "type": "ColorPreset",
+          "comment": "RG",
+          "colors": [
+            "#ff0000",
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            106,
+            120
+          ],
+          "type": "ColorPreset",
+          "comment": "RB",
+          "colors": [
+            "#ff0000",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            121,
+            135
+          ],
+          "type": "ColorPreset",
+          "comment": "RW",
+          "colors": [
+            "#ff0000",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            136,
+            150
+          ],
+          "type": "ColorPreset",
+          "comment": "GB",
+          "colors": [
+            "#00ff00",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            151,
+            165
+          ],
+          "type": "ColorPreset",
+          "comment": "GW",
+          "colors": [
+            "#00ff00",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            166,
+            180
+          ],
+          "type": "ColorPreset",
+          "comment": "BW",
+          "colors": [
+            "#0000ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            181,
+            195
+          ],
+          "type": "ColorPreset",
+          "comment": "RGB",
+          "colors": [
+            "#ff0000",
+            "#00ff00",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            196,
+            210
+          ],
+          "type": "ColorPreset",
+          "comment": "RGW",
+          "colors": [
+            "#ff0000",
+            "#00ff00",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            211,
+            225
+          ],
+          "type": "ColorPreset",
+          "comment": "RBW",
+          "colors": [
+            "#ff0000",
+            "#0000ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            226,
+            240
+          ],
+          "type": "ColorPreset",
+          "comment": "GBW",
+          "colors": [
+            "#00ff00",
+            "#0000ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            241,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "RGBW",
+          "colors": [
+            "#ff0000",
+            "#00ff00",
+            "#0000ff",
+            "#ffffff"
+          ]
+        }
+      ]
+    },
+    "Pan/Tilt 4 Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "Color 4": {
+      "defaultValue": 15,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            30
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            31,
+            45
+          ],
+          "type": "ColorPreset",
+          "comment": "R (Red)",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            46,
+            60
+          ],
+          "type": "ColorPreset",
+          "comment": "Green (Green)",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            61,
+            75
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue (Blue)",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            76,
+            90
+          ],
+          "type": "ColorPreset",
+          "comment": "White (White)",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            91,
+            105
+          ],
+          "type": "ColorPreset",
+          "comment": "RG",
+          "colors": [
+            "#ff0000",
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            106,
+            120
+          ],
+          "type": "ColorPreset",
+          "comment": "RB",
+          "colors": [
+            "#ff0000",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            121,
+            135
+          ],
+          "type": "ColorPreset",
+          "comment": "RW",
+          "colors": [
+            "#ff0000",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            136,
+            150
+          ],
+          "type": "ColorPreset",
+          "comment": "GB",
+          "colors": [
+            "#00ff00",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            151,
+            165
+          ],
+          "type": "ColorPreset",
+          "comment": "GW",
+          "colors": [
+            "#00ff00",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            166,
+            180
+          ],
+          "type": "ColorPreset",
+          "comment": "BW",
+          "colors": [
+            "#0000ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            181,
+            195
+          ],
+          "type": "ColorPreset",
+          "comment": "RGB",
+          "colors": [
+            "#ff0000",
+            "#00ff00",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            196,
+            210
+          ],
+          "type": "ColorPreset",
+          "comment": "RGW",
+          "colors": [
+            "#ff0000",
+            "#00ff00",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            211,
+            225
+          ],
+          "type": "ColorPreset",
+          "comment": "RBW",
+          "colors": [
+            "#ff0000",
+            "#0000ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            226,
+            240
+          ],
+          "type": "ColorPreset",
+          "comment": "GBW",
+          "colors": [
+            "#00ff00",
+            "#0000ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            241,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "RGBW",
+          "colors": [
+            "#ff0000",
+            "#00ff00",
+            "#0000ff",
+            "#ffffff"
+          ]
+        }
+      ]
+    },
+    "Sound Control Mode": {
+      "defaultValue": 99,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            199
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            200,
+            209
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        },
+        {
+          "dmxRange": [
+            210,
+            240
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            241,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Control Mode",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Sensitivity": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Sensitivity"
+      }
+    },
+    "Strobe 1": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Show/Reset 1": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            8,
+            30
+          ],
+          "type": "Effect",
+          "effectName": "Show Mode 01"
+        },
+        {
+          "dmxRange": [
+            31,
+            53
+          ],
+          "type": "Effect",
+          "effectName": "Show Mode 02"
+        },
+        {
+          "dmxRange": [
+            54,
+            76
+          ],
+          "type": "Effect",
+          "effectName": "Show Mode 03"
+        },
+        {
+          "dmxRange": [
+            77,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Show Mode 04"
+        },
+        {
+          "dmxRange": [
+            100,
+            122
+          ],
+          "type": "Effect",
+          "effectName": "Sound Control Mode",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            123,
+            199
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            200,
+            224
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        },
+        {
+          "dmxRange": [
+            225,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Show 1 Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Red 1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red 1"
+      }
+    },
+    "Green 1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green 1"
+      }
+    },
+    "Blue 1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue 1"
+      }
+    },
+    "White 1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White 1"
+      }
+    },
+    "Strobe 2": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Show/Reset 2": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            8,
+            30
+          ],
+          "type": "Effect",
+          "effectName": "Show Mode 01"
+        },
+        {
+          "dmxRange": [
+            31,
+            53
+          ],
+          "type": "Effect",
+          "effectName": "Show Mode 02"
+        },
+        {
+          "dmxRange": [
+            54,
+            76
+          ],
+          "type": "Effect",
+          "effectName": "Show Mode 03"
+        },
+        {
+          "dmxRange": [
+            77,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Show Mode 04"
+        },
+        {
+          "dmxRange": [
+            100,
+            122
+          ],
+          "type": "Effect",
+          "effectName": "Sound Control Mode",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            123,
+            199
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            200,
+            224
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        },
+        {
+          "dmxRange": [
+            225,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Show 2 Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Red 2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red 2"
+      }
+    },
+    "Green 2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green 2"
+      }
+    },
+    "Blue 2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue 2"
+      }
+    },
+    "White 2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White 2"
+      }
+    },
+    "Strobe 3": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Show/Reset 3": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            8,
+            30
+          ],
+          "type": "Effect",
+          "effectName": "Show Mode 01"
+        },
+        {
+          "dmxRange": [
+            31,
+            53
+          ],
+          "type": "Effect",
+          "effectName": "Show Mode 02"
+        },
+        {
+          "dmxRange": [
+            54,
+            76
+          ],
+          "type": "Effect",
+          "effectName": "Show Mode 03"
+        },
+        {
+          "dmxRange": [
+            77,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Show Mode 04"
+        },
+        {
+          "dmxRange": [
+            100,
+            122
+          ],
+          "type": "Effect",
+          "effectName": "Sound Control Mode",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            123,
+            199
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            200,
+            224
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        },
+        {
+          "dmxRange": [
+            225,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Show 3 Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Red 3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red 3"
+      }
+    },
+    "Green 3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green 3"
+      }
+    },
+    "Blue 3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue 3"
+      }
+    },
+    "White 3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White 3"
+      }
+    },
+    "Strobe 4": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Show/Reset 4": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            8,
+            30
+          ],
+          "type": "Effect",
+          "effectName": "Show Mode 01"
+        },
+        {
+          "dmxRange": [
+            31,
+            53
+          ],
+          "type": "Effect",
+          "effectName": "Show Mode 02"
+        },
+        {
+          "dmxRange": [
+            54,
+            76
+          ],
+          "type": "Effect",
+          "effectName": "Show Mode 03"
+        },
+        {
+          "dmxRange": [
+            77,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Show Mode 04"
+        },
+        {
+          "dmxRange": [
+            100,
+            122
+          ],
+          "type": "Effect",
+          "effectName": "Sound Control Mode",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            123,
+            199
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            200,
+            224
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        },
+        {
+          "dmxRange": [
+            225,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Show 4 Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Red 4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red 4"
+      }
+    },
+    "Green 4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green 4"
+      }
+    },
+    "Blue 4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue 4"
+      }
+    },
+    "White 4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White 4"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "Dimmer",
+        "Strobe",
+        "Show/Sound Control Mode",
+        "Speed/Sensitivity",
+        "LED Color",
+        "Color Chasing"
+      ]
+    },
+    {
+      "name": "10-channel",
+      "shortName": "10ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Dimmer",
+        "Strobe",
+        "Show/Sound Control Mode",
+        "Speed/Sensitivity",
+        "LED Color",
+        "Color Chasing"
+      ]
+    },
+    {
+      "name": "19-channel",
+      "shortName": "19ch",
+      "channels": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Pan 1",
+        "Tilt 1",
+        "Dimmer 1",
+        "Pan 2",
+        "Tilt 2",
+        "Dimmer 2",
+        "Pan 3",
+        "Tilt 3",
+        "Dimmer 3",
+        "Pan 4",
+        "Tilt 4",
+        "Dimmer 4",
+        "Pan/Tilt Speed"
+      ]
+    },
+    {
+      "name": "32-channel",
+      "shortName": "32ch",
+      "channels": [
+        "Dimmer",
+        "Strobe",
+        "Pan 1",
+        "Pan 1 fine",
+        "Tilt 1",
+        "Tilt 1 fine",
+        "Pan/Tilt 1 Speed",
+        "Color 1",
+        "Pan 2",
+        "Pan 2 fine",
+        "Tilt 2",
+        "Tilt 2 fine",
+        "Pan/Tilt 2 Speed",
+        "Color 2",
+        "Pan 3",
+        "Pan 3 fine",
+        "Tilt 3",
+        "Tilt 3 fine",
+        "Pan/Tilt 3 Speed",
+        "Color 3",
+        "Pan 4",
+        "Pan 4 fine",
+        "Tilt 4",
+        "Tilt 4 fine",
+        "Pan/Tilt 4 Speed",
+        "Color 4",
+        "Sound Control Mode",
+        "Sensitivity",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "56-channel",
+      "shortName": "56ch",
+      "channels": [
+        "Pan 1",
+        "Pan 1 fine",
+        "Tilt 1",
+        "Tilt 1 fine",
+        "Pan/Tilt 1 Speed",
+        "Dimmer 1",
+        "Strobe 1",
+        "Color 1",
+        "Show/Reset 1",
+        "Show 1 Speed",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Pan 2",
+        "Pan 2 fine",
+        "Tilt 2",
+        "Tilt 2 fine",
+        "Pan/Tilt 2 Speed",
+        "Dimmer 2",
+        "Strobe 2",
+        "Color 2",
+        "Show/Reset 2",
+        "Show 2 Speed",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Pan 3",
+        "Pan 3 fine",
+        "Tilt 3",
+        "Tilt 3 fine",
+        "Pan/Tilt 3 Speed",
+        "Dimmer 3",
+        "Strobe 3",
+        "Color 3",
+        "Show/Reset 3",
+        "Show 3 Speed",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Pan 4",
+        "Pan 4 fine",
+        "Tilt 4",
+        "Tilt 4 fine",
+        "Pan/Tilt 4 Speed",
+        "Dimmer 4",
+        "Strobe 4",
+        "Color 4",
+        "Show/Reset 4",
+        "Show 4 Speed",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "White 4"
+      ]
+    }
+  ]
+}

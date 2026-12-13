@@ -1,0 +1,116 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "COLORbar 5channel mode",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "Chauvet"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      120,
+      200
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        1,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Config": {
+      "defaultValue": 15,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            30
+          ],
+          "type": "Effect",
+          "effectName": "Close"
+        },
+        {
+          "dmxRange": [
+            31,
+            100
+          ],
+          "type": "Effect",
+          "effectName": "17 Channel Mode"
+        },
+        {
+          "dmxRange": [
+            101,
+            180
+          ],
+          "type": "Effect",
+          "effectName": "5 Channel Mode"
+        },
+        {
+          "dmxRange": [
+            181,
+            240
+          ],
+          "type": "Effect",
+          "effectName": "Auto 6 Channel"
+        },
+        {
+          "dmxRange": [
+            241,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound 6 Channel",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "5-channel",
+      "shortName": "5ch",
+      "channels": [
+        "Config",
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer"
+      ]
+    }
+  ]
+}

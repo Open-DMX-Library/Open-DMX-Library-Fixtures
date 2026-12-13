@@ -1,0 +1,239 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "BEAMbar",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "Chauvet"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      220,
+      340,
+      220
+    ],
+    "power": 44,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        4,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "1. White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. White"
+      }
+    },
+    "2. White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. White"
+      }
+    },
+    "3. White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. White"
+      }
+    },
+    "4. White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. White"
+      }
+    },
+    "5. White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. White"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Shutter": {
+      "defaultValue": 10,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            11,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Chase": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            11,
+            30
+          ],
+          "type": "Effect",
+          "effectName": "Chase 01"
+        },
+        {
+          "dmxRange": [
+            31,
+            50
+          ],
+          "type": "Effect",
+          "effectName": "Chase 02"
+        },
+        {
+          "dmxRange": [
+            51,
+            70
+          ],
+          "type": "Effect",
+          "effectName": "Chase 03"
+        },
+        {
+          "dmxRange": [
+            71,
+            90
+          ],
+          "type": "Effect",
+          "effectName": "Chase 04"
+        },
+        {
+          "dmxRange": [
+            91,
+            110
+          ],
+          "type": "Effect",
+          "effectName": "Chase 05"
+        },
+        {
+          "dmxRange": [
+            111,
+            130
+          ],
+          "type": "Effect",
+          "effectName": "Chase 06"
+        },
+        {
+          "dmxRange": [
+            131,
+            150
+          ],
+          "type": "Effect",
+          "effectName": "Chase 07"
+        },
+        {
+          "dmxRange": [
+            151,
+            170
+          ],
+          "type": "Effect",
+          "effectName": "Chase 08"
+        },
+        {
+          "dmxRange": [
+            171,
+            190
+          ],
+          "type": "Effect",
+          "effectName": "Chase 09"
+        },
+        {
+          "dmxRange": [
+            191,
+            210
+          ],
+          "type": "Effect",
+          "effectName": "Chase 10"
+        },
+        {
+          "dmxRange": [
+            211,
+            230
+          ],
+          "type": "Effect",
+          "effectName": "Chase 11"
+        },
+        {
+          "dmxRange": [
+            231,
+            250
+          ],
+          "type": "Effect",
+          "effectName": "Chase 12"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound-Active Mode",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "5-channel",
+      "shortName": "5ch",
+      "channels": [
+        "1. White",
+        "2. White",
+        "3. White",
+        "4. White",
+        "5. White"
+      ]
+    },
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Dimmer",
+        "Shutter",
+        "Chase",
+        "Speed"
+      ]
+    }
+  ]
+}

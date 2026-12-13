@@ -1,0 +1,114 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "8CH LED Derby 9x3W LED 9 Color Effect",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      350,
+      370,
+      180
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Red+Orange": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red+Orange"
+      }
+    },
+    "Green+Purple": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green+Purple"
+      }
+    },
+    "Blue+White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue+White"
+      }
+    },
+    "Green+Yellow": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Green+Yellow"
+      }
+    },
+    "Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Light": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Light"
+      }
+    },
+    "Sound Mode": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Sound Mode",
+        "soundControlled": true
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "8-channel",
+      "shortName": "8ch",
+      "channels": [
+        "Dimmer",
+        "Red+Orange",
+        "Green+Purple",
+        "Blue+White",
+        "Green+Yellow",
+        "Strobe",
+        "Light",
+        "Sound Mode"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Par Stage RGB70",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "IMG Stage Line"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Hue": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Hue"
+      }
+    },
+    "Saturation": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Saturation"
+      }
+    },
+    "Virtual Damper": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "Effect",
+          "effectName": "Off"
+        },
+        {
+          "dmxRange": [
+            8,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Strobe (Other)"
+        },
+        {
+          "dmxRange": [
+            128,
+            135
+          ],
+          "type": "Effect",
+          "effectName": "Damper Open (Light Module On)"
+        },
+        {
+          "dmxRange": [
+            136,
+            136
+          ],
+          "type": "Effect",
+          "effectName": "Random Gating Min Speed"
+        },
+        {
+          "dmxRange": [
+            137,
+            190
+          ],
+          "type": "Effect",
+          "effectName": "Random Gating"
+        },
+        {
+          "dmxRange": [
+            191,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Random Gating Max Speed"
+        },
+        {
+          "dmxRange": [
+            192,
+            247
+          ],
+          "type": "Effect",
+          "effectName": "Special Functions"
+        },
+        {
+          "dmxRange": [
+            248,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Damper Open (Light Module On)"
+        }
+      ]
+    },
+    "Decay Time": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "Off"
+        },
+        {
+          "dmxRange": [
+            1,
+            249
+          ],
+          "type": "Effect",
+          "effectName": "Decay Time Changes"
+        },
+        {
+          "dmxRange": [
+            250,
+            250
+          ],
+          "type": "Effect",
+          "effectName": "Decay Time 60ms"
+        },
+        {
+          "dmxRange": [
+            251,
+            251
+          ],
+          "type": "Effect",
+          "effectName": "Decay Time 80ms"
+        },
+        {
+          "dmxRange": [
+            252,
+            252
+          ],
+          "type": "Effect",
+          "effectName": "Decay Time 100ms"
+        },
+        {
+          "dmxRange": [
+            253,
+            253
+          ],
+          "type": "Effect",
+          "effectName": "Decay Time 120ms"
+        },
+        {
+          "dmxRange": [
+            254,
+            254
+          ],
+          "type": "Effect",
+          "effectName": "Decay Time 140ms"
+        },
+        {
+          "dmxRange": [
+            255,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Decay Time 160ms"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "5-channel",
+      "shortName": "5ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Hue",
+        "Saturation",
+        "Dimmer",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer",
+        "Virtual Damper",
+        "Decay Time"
+      ]
+    },
+    {
+      "name": "5-channel (2)",
+      "shortName": "5ch",
+      "channels": [
+        "Hue",
+        "Saturation",
+        "Dimmer",
+        "Virtual Damper",
+        "Decay Time"
+      ]
+    }
+  ]
+}

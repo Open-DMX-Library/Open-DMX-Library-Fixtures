@@ -1,0 +1,809 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "onAir IP",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Chauvet"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      170,
+      230,
+      110
+    ],
+    "bulb": {
+      "type": "led",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "fineChannelAliases": [
+        "Dimmer fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Shutter & Strobe": {
+      "defaultValue": 133,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            11,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Macro": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            11,
+            39
+          ],
+          "type": "Effect",
+          "effectName": "Color Chase"
+        },
+        {
+          "dmxRange": [
+            40,
+            68
+          ],
+          "type": "Effect",
+          "effectName": "Police Car"
+        },
+        {
+          "dmxRange": [
+            69,
+            96
+          ],
+          "type": "Effect",
+          "effectName": "Firetruck"
+        },
+        {
+          "dmxRange": [
+            97,
+            125
+          ],
+          "type": "Effect",
+          "effectName": "Fire"
+        },
+        {
+          "dmxRange": [
+            126,
+            154
+          ],
+          "type": "Effect",
+          "effectName": "Clouds"
+        },
+        {
+          "dmxRange": [
+            155,
+            182
+          ],
+          "type": "Effect",
+          "effectName": "Fireworks"
+        },
+        {
+          "dmxRange": [
+            183,
+            211
+          ],
+          "type": "Effect",
+          "effectName": "Paparazzi"
+        },
+        {
+          "dmxRange": [
+            212,
+            240
+          ],
+          "type": "Effect",
+          "effectName": "Lightning"
+        },
+        {
+          "dmxRange": [
+            241,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Macro Speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Control": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            8,
+            15
+          ],
+          "type": "Maintenance",
+          "comment": "Reset Dimmer"
+        },
+        {
+          "dmxRange": [
+            16,
+            23
+          ],
+          "type": "Effect",
+          "effectName": "Red Shift On"
+        },
+        {
+          "dmxRange": [
+            24,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "Red Shift Off"
+        },
+        {
+          "dmxRange": [
+            32,
+            39
+          ],
+          "type": "Effect",
+          "effectName": "S-Curve Dimmer"
+        },
+        {
+          "dmxRange": [
+            40,
+            47
+          ],
+          "type": "Effect",
+          "effectName": "Linear Dimmer"
+        },
+        {
+          "dmxRange": [
+            48,
+            55
+          ],
+          "type": "Effect",
+          "effectName": "Square Dimmer"
+        },
+        {
+          "dmxRange": [
+            56,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Inverse Square Dimmer"
+        },
+        {
+          "dmxRange": [
+            64,
+            71
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Mode Off"
+        },
+        {
+          "dmxRange": [
+            72,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Mode 1"
+        },
+        {
+          "dmxRange": [
+            80,
+            87
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Mode 2"
+        },
+        {
+          "dmxRange": [
+            88,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Mode 3"
+        },
+        {
+          "dmxRange": [
+            96,
+            104
+          ],
+          "type": "Effect",
+          "effectName": "Fan Mode Auto"
+        },
+        {
+          "dmxRange": [
+            105,
+            111
+          ],
+          "type": "Effect",
+          "effectName": "Fan Mode On"
+        },
+        {
+          "dmxRange": [
+            112,
+            119
+          ],
+          "type": "Effect",
+          "effectName": "Fan Mode Off"
+        },
+        {
+          "dmxRange": [
+            120,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Fan Mode Silent"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "1.Red": {
+      "fineChannelAliases": [
+        "1.Red fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "1.Red"
+      }
+    },
+    "1.Green": {
+      "fineChannelAliases": [
+        "1.Green fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "1.Green"
+      }
+    },
+    "1.Blue": {
+      "fineChannelAliases": [
+        "1.Blue fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "1.Blue"
+      }
+    },
+    "1.White": {
+      "fineChannelAliases": [
+        "1.White fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "1.White"
+      }
+    },
+    "2.Red": {
+      "fineChannelAliases": [
+        "2.Red fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "2.Red"
+      }
+    },
+    "2.Green": {
+      "fineChannelAliases": [
+        "2.Green fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "2.Green"
+      }
+    },
+    "2.Blue": {
+      "fineChannelAliases": [
+        "2.Blue fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "2.Blue"
+      }
+    },
+    "2.White": {
+      "fineChannelAliases": [
+        "2.White fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "2.White"
+      }
+    },
+    "3.Red": {
+      "fineChannelAliases": [
+        "3.Red fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "3.Red"
+      }
+    },
+    "3.Green": {
+      "fineChannelAliases": [
+        "3.Green fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "3.Green"
+      }
+    },
+    "3.Blue": {
+      "fineChannelAliases": [
+        "3.Blue fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "3.Blue"
+      }
+    },
+    "3.White": {
+      "fineChannelAliases": [
+        "3.White fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "3.White"
+      }
+    },
+    "4.Red": {
+      "fineChannelAliases": [
+        "4.Red fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "4.Red"
+      }
+    },
+    "4.Green": {
+      "fineChannelAliases": [
+        "4.Green fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "4.Green"
+      }
+    },
+    "4.Blue": {
+      "fineChannelAliases": [
+        "4.Blue fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "4.Blue"
+      }
+    },
+    "4.White": {
+      "fineChannelAliases": [
+        "4.White fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "4.White"
+      }
+    },
+    "Filter": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            6,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Filter"
+        }
+      ]
+    },
+    "Hue": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            1
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            2,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Hue"
+        }
+      ]
+    },
+    "Red": {
+      "fineChannelAliases": [
+        "Red fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "fineChannelAliases": [
+        "Green fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "fineChannelAliases": [
+        "Blue fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "White": {
+      "fineChannelAliases": [
+        "White fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "10-channel",
+      "shortName": "10ch",
+      "channels": [
+        "Dimmer",
+        "Dimmer fine",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Shutter & Strobe",
+        "Macro",
+        "Macro Speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "Dimmer",
+        "Dimmer fine",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine"
+      ]
+    },
+    {
+      "name": "32-channel",
+      "shortName": "32ch",
+      "channels": [
+        "1.Red",
+        "1.Red fine",
+        "1.Green",
+        "1.Green fine",
+        "1.Blue",
+        "1.Blue fine",
+        "1.White",
+        "1.White fine",
+        "2.Red",
+        "2.Red fine",
+        "2.Green",
+        "2.Green fine",
+        "2.Blue",
+        "2.Blue fine",
+        "2.White",
+        "2.White fine",
+        "3.Red",
+        "3.Red fine",
+        "3.Green",
+        "3.Green fine",
+        "3.Blue",
+        "3.Blue fine",
+        "3.White",
+        "3.White fine",
+        "4.Red",
+        "4.Red fine",
+        "4.Green",
+        "4.Green fine",
+        "4.Blue",
+        "4.Blue fine",
+        "4.White",
+        "4.White fine"
+      ]
+    },
+    {
+      "name": "23-channel",
+      "shortName": "23ch",
+      "channels": [
+        "Dimmer",
+        "1.Red",
+        "1.Green",
+        "1.Blue",
+        "1.White",
+        "2.Red",
+        "2.Green",
+        "2.Blue",
+        "2.White",
+        "3.Red",
+        "3.Green",
+        "3.Blue",
+        "3.White",
+        "4.Red",
+        "4.Green",
+        "4.Blue",
+        "4.White",
+        "Shutter & Strobe",
+        "Filter",
+        "Hue",
+        "Macro",
+        "Macro Speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "18-channel",
+      "shortName": "18ch",
+      "channels": [
+        "Dimmer",
+        "1.Red",
+        "1.Green",
+        "1.Blue",
+        "1.White",
+        "2.Red",
+        "2.Green",
+        "2.Blue",
+        "2.White",
+        "3.Red",
+        "3.Green",
+        "3.Blue",
+        "3.White",
+        "4.Red",
+        "4.Green",
+        "4.Blue",
+        "4.White",
+        "Shutter & Strobe"
+      ]
+    },
+    {
+      "name": "18-channel (2)",
+      "shortName": "18ch",
+      "channels": [
+        "Dimmer",
+        "1.Red",
+        "1.Green",
+        "1.Blue",
+        "1.White",
+        "2.Red",
+        "2.Green",
+        "2.Blue",
+        "2.White",
+        "3.Red",
+        "3.Green",
+        "3.Blue",
+        "3.White",
+        "4.Red",
+        "4.Green",
+        "4.Blue",
+        "4.White",
+        "Shutter & Strobe"
+      ]
+    },
+    {
+      "name": "16-channel",
+      "shortName": "16ch",
+      "channels": [
+        "1.Red",
+        "1.Green",
+        "1.Blue",
+        "1.White",
+        "2.Red",
+        "2.Green",
+        "2.Blue",
+        "2.White",
+        "3.Red",
+        "3.Green",
+        "3.Blue",
+        "3.White",
+        "4.Red",
+        "4.Green",
+        "4.Blue",
+        "4.White"
+      ]
+    },
+    {
+      "name": "15-channel",
+      "shortName": "15ch",
+      "channels": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Shutter & Strobe",
+        "Filter",
+        "Hue",
+        "Macro",
+        "Macro Speed"
+      ]
+    },
+    {
+      "name": "11-channel",
+      "shortName": "11ch",
+      "channels": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shutter & Strobe",
+        "Filter",
+        "Hue",
+        "Macro",
+        "Macro Speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "8-channel",
+      "shortName": "8ch",
+      "channels": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine"
+      ]
+    },
+    {
+      "name": "6-channel (2)",
+      "shortName": "6ch",
+      "channels": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shutter & Strobe"
+      ]
+    },
+    {
+      "name": "5-channel",
+      "shortName": "5ch",
+      "channels": [
+        "Dimmer",
+        "Dimmer fine",
+        "Filter",
+        "Hue",
+        "Shutter & Strobe"
+      ]
+    },
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "3-channel",
+      "shortName": "3ch",
+      "channels": [
+        "Dimmer",
+        "Filter",
+        "Hue"
+      ]
+    },
+    {
+      "name": "1-channel",
+      "shortName": "1ch",
+      "channels": [
+        "Dimmer"
+      ]
+    }
+  ]
+}

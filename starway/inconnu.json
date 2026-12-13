@@ -1,0 +1,766 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "INCONNU",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Starway"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      290,
+      430,
+      290
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "XY Speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 253,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            8,
+            250
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Color": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "Effect",
+          "effectName": "Color01"
+        },
+        {
+          "dmxRange": [
+            16,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "Color02"
+        },
+        {
+          "dmxRange": [
+            32,
+            47
+          ],
+          "type": "Effect",
+          "effectName": "Color03"
+        },
+        {
+          "dmxRange": [
+            48,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Color04"
+        },
+        {
+          "dmxRange": [
+            64,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "Color05"
+        },
+        {
+          "dmxRange": [
+            80,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Color06"
+        },
+        {
+          "dmxRange": [
+            96,
+            111
+          ],
+          "type": "Effect",
+          "effectName": "Color07"
+        },
+        {
+          "dmxRange": [
+            112,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Color08"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "CW Rotation"
+        }
+      ]
+    },
+    "Gobo": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "Effect",
+          "effectName": "White"
+        },
+        {
+          "dmxRange": [
+            16,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "Gobo01"
+        },
+        {
+          "dmxRange": [
+            32,
+            47
+          ],
+          "type": "Effect",
+          "effectName": "Gobo02"
+        },
+        {
+          "dmxRange": [
+            48,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Gobo03"
+        },
+        {
+          "dmxRange": [
+            64,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "Gobo04"
+        },
+        {
+          "dmxRange": [
+            80,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Gobo05"
+        },
+        {
+          "dmxRange": [
+            96,
+            111
+          ],
+          "type": "Effect",
+          "effectName": "Gobo06"
+        },
+        {
+          "dmxRange": [
+            112,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "CW Rotation S-F"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "CCW Rotation S-F"
+        }
+      ]
+    },
+    "Zoom": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Zoom linear"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Zoom linear"
+        }
+      ]
+    },
+    "Focus": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Focus linear"
+      }
+    },
+    "Gobo rotation": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "Effect",
+          "effectName": "No Rotation"
+        },
+        {
+          "dmxRange": [
+            16,
+            136
+          ],
+          "type": "Effect",
+          "effectName": "CW Rotation S-F"
+        },
+        {
+          "dmxRange": [
+            137,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "CCW Rotation S-F"
+        }
+      ]
+    },
+    "Programs": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            16,
+            45
+          ],
+          "type": "Effect",
+          "effectName": "Built in 1"
+        },
+        {
+          "dmxRange": [
+            46,
+            75
+          ],
+          "type": "Effect",
+          "effectName": "Built in 2"
+        },
+        {
+          "dmxRange": [
+            76,
+            105
+          ],
+          "type": "Effect",
+          "effectName": "Built in 3"
+        },
+        {
+          "dmxRange": [
+            106,
+            135
+          ],
+          "type": "Effect",
+          "effectName": "Built in 4"
+        },
+        {
+          "dmxRange": [
+            136,
+            165
+          ],
+          "type": "Effect",
+          "effectName": "Built in 5"
+        },
+        {
+          "dmxRange": [
+            166,
+            195
+          ],
+          "type": "Effect",
+          "effectName": "Built in 6"
+        },
+        {
+          "dmxRange": [
+            196,
+            225
+          ],
+          "type": "Effect",
+          "effectName": "Built in 7"
+        },
+        {
+          "dmxRange": [
+            226,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Built in 8"
+        }
+      ]
+    },
+    "Reset": {
+      "defaultValue": 124,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            249
+          ],
+          "type": "Effect",
+          "effectName": "Undef"
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        }
+      ]
+    },
+    "LED Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Red1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red1"
+      }
+    },
+    "Green1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green1"
+      }
+    },
+    "Blue1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue1"
+      }
+    },
+    "Red2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red2"
+      }
+    },
+    "Green2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green2"
+      }
+    },
+    "Blue2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue2"
+      }
+    },
+    "Red3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red3"
+      }
+    },
+    "Green3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green3"
+      }
+    },
+    "Blue3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue3"
+      }
+    },
+    "Red4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red4"
+      }
+    },
+    "Green4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green4"
+      }
+    },
+    "Blue4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue4"
+      }
+    },
+    "RGB Color": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            8,
+            15
+          ],
+          "type": "Effect",
+          "effectName": "Color01"
+        },
+        {
+          "dmxRange": [
+            16,
+            23
+          ],
+          "type": "Effect",
+          "effectName": "Color02"
+        },
+        {
+          "dmxRange": [
+            24,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "Color03"
+        },
+        {
+          "dmxRange": [
+            32,
+            39
+          ],
+          "type": "Effect",
+          "effectName": "Color04"
+        },
+        {
+          "dmxRange": [
+            40,
+            47
+          ],
+          "type": "Effect",
+          "effectName": "Color05"
+        },
+        {
+          "dmxRange": [
+            48,
+            55
+          ],
+          "type": "Effect",
+          "effectName": "Color06"
+        },
+        {
+          "dmxRange": [
+            56,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Color07"
+        },
+        {
+          "dmxRange": [
+            64,
+            71
+          ],
+          "type": "Effect",
+          "effectName": "Color08"
+        },
+        {
+          "dmxRange": [
+            72,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "Color09"
+        },
+        {
+          "dmxRange": [
+            80,
+            87
+          ],
+          "type": "Effect",
+          "effectName": "Color10"
+        },
+        {
+          "dmxRange": [
+            88,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Color11"
+        },
+        {
+          "dmxRange": [
+            96,
+            103
+          ],
+          "type": "Effect",
+          "effectName": "Color12"
+        },
+        {
+          "dmxRange": [
+            104,
+            111
+          ],
+          "type": "Effect",
+          "effectName": "Color13"
+        },
+        {
+          "dmxRange": [
+            112,
+            119
+          ],
+          "type": "Effect",
+          "effectName": "Color14"
+        },
+        {
+          "dmxRange": [
+            120,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Color15"
+        },
+        {
+          "dmxRange": [
+            128,
+            135
+          ],
+          "type": "Effect",
+          "effectName": "Color16"
+        },
+        {
+          "dmxRange": [
+            136,
+            195
+          ],
+          "type": "Effect",
+          "effectName": "Color Grad Change S-F"
+        },
+        {
+          "dmxRange": [
+            196,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Hop Change S-F"
+        }
+      ]
+    },
+    "LED Strobe": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "ShutterStrobe",
+        "shutterEffect": "Strobe",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "14-channel",
+      "shortName": "14ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "XY Speed",
+        "Dimmer",
+        "Strobe",
+        "Color",
+        "Gobo",
+        "Zoom",
+        "Focus",
+        "Gobo rotation",
+        "Programs",
+        "Reset"
+      ]
+    },
+    {
+      "name": "27-channel",
+      "shortName": "27ch",
+      "channels": [
+        "Pan",
+        "Tilt",
+        "XY Speed",
+        "Dimmer",
+        "Strobe",
+        "Color",
+        "Gobo",
+        "Gobo rotation",
+        "Zoom",
+        "Focus",
+        "LED Dimmer",
+        "Red1",
+        "Green1",
+        "Blue1",
+        "Red2",
+        "Green2",
+        "Blue2",
+        "Red3",
+        "Green3",
+        "Blue3",
+        "Red4",
+        "Green4",
+        "Blue4",
+        "RGB Color",
+        "LED Strobe",
+        "Reset",
+        "Programs"
+      ]
+    },
+    {
+      "name": "32-channel",
+      "shortName": "32ch",
+      "channels": [
+        "Programs",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "XY Speed",
+        "Dimmer",
+        "Strobe",
+        "Color",
+        "Gobo",
+        "Gobo rotation",
+        "Zoom",
+        "Focus",
+        "LED Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "RGB Color",
+        "LED Strobe",
+        "Red1",
+        "Green1",
+        "Blue1",
+        "Red2",
+        "Green2",
+        "Blue2",
+        "Red3",
+        "Green3",
+        "Blue3",
+        "Red4",
+        "Green4",
+        "Blue4",
+        "Reset"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3498 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "OTOS L16",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Cameo"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      1010,
+      300,
+      190
+    ],
+    "power": 730,
+    "bulb": {
+      "colorTemperature": 7000,
+      "lumens": 9000
+    },
+    "lens": {
+      "degreesMinMax": [
+        37,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "tiltMax": 208
+    }
+  },
+  "availableChannels": {
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Dimmer": {
+      "fineChannelAliases": [
+        "Dimmer fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe Functions": {
+      "defaultValue": 255,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            6,
+            10
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            11,
+            22
+          ],
+          "type": "Effect",
+          "effectName": "Ramp Up/Down"
+        },
+        {
+          "dmxRange": [
+            23,
+            33
+          ],
+          "type": "Effect",
+          "effectName": "Ramp Up/Down Random"
+        },
+        {
+          "dmxRange": [
+            34,
+            45
+          ],
+          "type": "Effect",
+          "effectName": "Ramp Up"
+        },
+        {
+          "dmxRange": [
+            46,
+            56
+          ],
+          "type": "Effect",
+          "effectName": "Ramp Up Random"
+        },
+        {
+          "dmxRange": [
+            57,
+            68
+          ],
+          "type": "Effect",
+          "effectName": "Ramp Down"
+        },
+        {
+          "dmxRange": [
+            69,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "Ramp Down Random"
+        },
+        {
+          "dmxRange": [
+            80,
+            102
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            103,
+            127
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            128,
+            250
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Red": {
+      "fineChannelAliases": [
+        "Red fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "fineChannelAliases": [
+        "Green fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "fineChannelAliases": [
+        "Blue fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Lime": {
+      "fineChannelAliases": [
+        "Lime fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Lime"
+      }
+    },
+    "Color Temperature": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            6,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Warm White to Cold White"
+        }
+      ]
+    },
+    "Tint": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "Off"
+        },
+        {
+          "dmxRange": [
+            1,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Magenta to Neutral"
+        },
+        {
+          "dmxRange": [
+            128,
+            128
+          ],
+          "type": "Effect",
+          "effectName": "Neutral"
+        },
+        {
+          "dmxRange": [
+            129,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Neutral to Green"
+        }
+      ]
+    },
+    "Color Presets": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            6,
+            201
+          ],
+          "type": "Maintenance",
+          "comment": "Color Presets"
+        },
+        {
+          "dmxRange": [
+            202,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Color Crossfade": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "Off"
+        },
+        {
+          "dmxRange": [
+            6,
+            105
+          ],
+          "type": "Effect",
+          "effectName": "0.1s to 10s"
+        },
+        {
+          "dmxRange": [
+            106,
+            214
+          ],
+          "type": "Effect",
+          "effectName": "11s to 119s"
+        },
+        {
+          "dmxRange": [
+            215,
+            244
+          ],
+          "type": "Effect",
+          "effectName": "2m to 4m50s"
+        },
+        {
+          "dmxRange": [
+            245,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "5m to 15m"
+        }
+      ]
+    },
+    "Line Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Line Strobe Functions": {
+      "defaultValue": 255,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            6,
+            10
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            11,
+            22
+          ],
+          "type": "Effect",
+          "effectName": "Ramp Up/Down"
+        },
+        {
+          "dmxRange": [
+            23,
+            33
+          ],
+          "type": "Effect",
+          "effectName": "Ramp Up/Down Random"
+        },
+        {
+          "dmxRange": [
+            34,
+            45
+          ],
+          "type": "Effect",
+          "effectName": "Ramp Up"
+        },
+        {
+          "dmxRange": [
+            46,
+            56
+          ],
+          "type": "Effect",
+          "effectName": "Ramp Up Random"
+        },
+        {
+          "dmxRange": [
+            57,
+            68
+          ],
+          "type": "Effect",
+          "effectName": "Ramp Down"
+        },
+        {
+          "dmxRange": [
+            69,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "Ramp Down Random"
+        },
+        {
+          "dmxRange": [
+            80,
+            102
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            103,
+            127
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            128,
+            250
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Line Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Line Red"
+      }
+    },
+    "Line Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Line Green"
+      }
+    },
+    "Line Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Line Blue"
+      }
+    },
+    "Line Pattern Selection": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "Off"
+        },
+        {
+          "dmxRange": [
+            6,
+            26
+          ],
+          "type": "Effect",
+          "effectName": "Pattern 01"
+        },
+        {
+          "dmxRange": [
+            27,
+            47
+          ],
+          "type": "Effect",
+          "effectName": "Pattern 02"
+        },
+        {
+          "dmxRange": [
+            48,
+            68
+          ],
+          "type": "Effect",
+          "effectName": "Pattern 03"
+        },
+        {
+          "dmxRange": [
+            69,
+            89
+          ],
+          "type": "Effect",
+          "effectName": "Pattern 04"
+        },
+        {
+          "dmxRange": [
+            90,
+            110
+          ],
+          "type": "Effect",
+          "effectName": "Pattern 05"
+        },
+        {
+          "dmxRange": [
+            111,
+            131
+          ],
+          "type": "Effect",
+          "effectName": "Pattern 06"
+        },
+        {
+          "dmxRange": [
+            132,
+            152
+          ],
+          "type": "Effect",
+          "effectName": "Pattern 07"
+        },
+        {
+          "dmxRange": [
+            153,
+            173
+          ],
+          "type": "Effect",
+          "effectName": "Pattern 08"
+        },
+        {
+          "dmxRange": [
+            174,
+            194
+          ],
+          "type": "Effect",
+          "effectName": "Pattern 09"
+        },
+        {
+          "dmxRange": [
+            195,
+            215
+          ],
+          "type": "Effect",
+          "effectName": "Pattern 10"
+        },
+        {
+          "dmxRange": [
+            216,
+            236
+          ],
+          "type": "Effect",
+          "effectName": "Pattern 11"
+        },
+        {
+          "dmxRange": [
+            237,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Pattern 12"
+        }
+      ]
+    },
+    "Line Pattern Speed": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "Off"
+        },
+        {
+          "dmxRange": [
+            1,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Line Pattern Speed (Chase)"
+        },
+        {
+          "dmxRange": [
+            64,
+            64
+          ],
+          "type": "Effect",
+          "effectName": "Line Pattern Stop"
+        },
+        {
+          "dmxRange": [
+            65,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Line Pattern Speed (Chase) (Backwards)"
+        },
+        {
+          "dmxRange": [
+            128,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Line Pattern Speed (Fade)"
+        },
+        {
+          "dmxRange": [
+            192,
+            192
+          ],
+          "type": "Effect",
+          "effectName": "Line Pattern Stop"
+        },
+        {
+          "dmxRange": [
+            193,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Line Pattern Speed (Fade) (Backwards)"
+        }
+      ]
+    },
+    "Pattern Selection": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "Off"
+        },
+        {
+          "dmxRange": [
+            6,
+            26
+          ],
+          "type": "Effect",
+          "effectName": "Pattern 01"
+        },
+        {
+          "dmxRange": [
+            27,
+            47
+          ],
+          "type": "Effect",
+          "effectName": "Pattern 02"
+        },
+        {
+          "dmxRange": [
+            48,
+            68
+          ],
+          "type": "Effect",
+          "effectName": "Pattern 03"
+        },
+        {
+          "dmxRange": [
+            69,
+            89
+          ],
+          "type": "Effect",
+          "effectName": "Pattern 04"
+        },
+        {
+          "dmxRange": [
+            90,
+            110
+          ],
+          "type": "Effect",
+          "effectName": "Pattern 05"
+        },
+        {
+          "dmxRange": [
+            111,
+            131
+          ],
+          "type": "Effect",
+          "effectName": "Pattern 06"
+        },
+        {
+          "dmxRange": [
+            132,
+            152
+          ],
+          "type": "Effect",
+          "effectName": "Pattern 07"
+        },
+        {
+          "dmxRange": [
+            153,
+            173
+          ],
+          "type": "Effect",
+          "effectName": "Pattern 08"
+        },
+        {
+          "dmxRange": [
+            174,
+            194
+          ],
+          "type": "Effect",
+          "effectName": "Pattern 09"
+        },
+        {
+          "dmxRange": [
+            195,
+            215
+          ],
+          "type": "Effect",
+          "effectName": "Pattern 10"
+        },
+        {
+          "dmxRange": [
+            216,
+            236
+          ],
+          "type": "Effect",
+          "effectName": "Pattern 11"
+        },
+        {
+          "dmxRange": [
+            237,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Pattern 12"
+        }
+      ]
+    },
+    "Pattern Speed": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "Off"
+        },
+        {
+          "dmxRange": [
+            1,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Pattern Speed (Chase)"
+        },
+        {
+          "dmxRange": [
+            64,
+            64
+          ],
+          "type": "Effect",
+          "effectName": "Pattern Stop"
+        },
+        {
+          "dmxRange": [
+            65,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Pattern Speed (Chase) (Backwards)"
+        },
+        {
+          "dmxRange": [
+            128,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Pattern Speed (Fade)"
+        },
+        {
+          "dmxRange": [
+            192,
+            192
+          ],
+          "type": "Effect",
+          "effectName": "Pattern Stop"
+        },
+        {
+          "dmxRange": [
+            193,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Pattern Speed (Fade) (Backwards)"
+        }
+      ]
+    },
+    "Background Dimmer": {
+      "fineChannelAliases": [
+        "Background Dimmer fine"
+      ],
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Background Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            6,
+            10
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            11,
+            22
+          ],
+          "type": "Effect",
+          "effectName": "Ramp Up/Down"
+        },
+        {
+          "dmxRange": [
+            23,
+            33
+          ],
+          "type": "Effect",
+          "effectName": "Ramp Up/Down Random"
+        },
+        {
+          "dmxRange": [
+            34,
+            45
+          ],
+          "type": "Effect",
+          "effectName": "Ramp Up"
+        },
+        {
+          "dmxRange": [
+            46,
+            56
+          ],
+          "type": "Effect",
+          "effectName": "Ramp Up Random"
+        },
+        {
+          "dmxRange": [
+            57,
+            68
+          ],
+          "type": "Effect",
+          "effectName": "Ramp Down"
+        },
+        {
+          "dmxRange": [
+            69,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "Ramp Down Random"
+        },
+        {
+          "dmxRange": [
+            80,
+            102
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            103,
+            127
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            128,
+            250
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Background Red": {
+      "fineChannelAliases": [
+        "Background Red fine"
+      ],
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Background Green": {
+      "fineChannelAliases": [
+        "Background Green fine"
+      ],
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Background Blue": {
+      "fineChannelAliases": [
+        "Background Blue fine"
+      ],
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Background Lime": {
+      "fineChannelAliases": [
+        "Background Lime fine"
+      ],
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Background Color Temperature": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            6,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Warm White to Cold White"
+        }
+      ]
+    },
+    "Background Tint": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "Off"
+        },
+        {
+          "dmxRange": [
+            1,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Magenta to Neutral"
+        },
+        {
+          "dmxRange": [
+            128,
+            128
+          ],
+          "type": "Effect",
+          "effectName": "Neutral"
+        },
+        {
+          "dmxRange": [
+            129,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Neutral to Green"
+        }
+      ]
+    },
+    "Background Color Presets": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            6,
+            201
+          ],
+          "type": "Maintenance",
+          "comment": "Color Presets"
+        },
+        {
+          "dmxRange": [
+            202,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Background Color Crossfade": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "Off"
+        },
+        {
+          "dmxRange": [
+            6,
+            105
+          ],
+          "type": "Effect",
+          "effectName": "0.1s to 10s"
+        },
+        {
+          "dmxRange": [
+            106,
+            214
+          ],
+          "type": "Effect",
+          "effectName": "11s to 119s"
+        },
+        {
+          "dmxRange": [
+            215,
+            244
+          ],
+          "type": "Effect",
+          "effectName": "2m to 4m50s"
+        },
+        {
+          "dmxRange": [
+            245,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "5m to 15m"
+        }
+      ]
+    },
+    "Zoom": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom"
+      }
+    },
+    "Device Settings": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            6,
+            7
+          ],
+          "type": "Effect",
+          "effectName": "Blackout while moving"
+        },
+        {
+          "dmxRange": [
+            8,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "Blackout while moving Off"
+        },
+        {
+          "dmxRange": [
+            10,
+            13
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            14,
+            15
+          ],
+          "type": "Effect",
+          "effectName": "Sun Protection On"
+        },
+        {
+          "dmxRange": [
+            16,
+            17
+          ],
+          "type": "Effect",
+          "effectName": "Sun Protection Off"
+        },
+        {
+          "dmxRange": [
+            18,
+            19
+          ],
+          "type": "Effect",
+          "effectName": "Sleep Mode On"
+        },
+        {
+          "dmxRange": [
+            20,
+            21
+          ],
+          "type": "Effect",
+          "effectName": "Sleep Mode Off/Wake Up"
+        },
+        {
+          "dmxRange": [
+            22,
+            24
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            25,
+            25
+          ],
+          "type": "Effect",
+          "effectName": "Record User Scene 01"
+        },
+        {
+          "dmxRange": [
+            26,
+            26
+          ],
+          "type": "Effect",
+          "effectName": "Record User Scene 02"
+        },
+        {
+          "dmxRange": [
+            27,
+            27
+          ],
+          "type": "Effect",
+          "effectName": "Record User Scene 03"
+        },
+        {
+          "dmxRange": [
+            28,
+            28
+          ],
+          "type": "Effect",
+          "effectName": "Record User Scene 04"
+        },
+        {
+          "dmxRange": [
+            29,
+            29
+          ],
+          "type": "Effect",
+          "effectName": "Record User Scene 05"
+        },
+        {
+          "dmxRange": [
+            30,
+            30
+          ],
+          "type": "Effect",
+          "effectName": "Record User Scene 06"
+        },
+        {
+          "dmxRange": [
+            31,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "Record User Scene 07"
+        },
+        {
+          "dmxRange": [
+            32,
+            32
+          ],
+          "type": "Effect",
+          "effectName": "Record User Scene 08"
+        },
+        {
+          "dmxRange": [
+            33,
+            45
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            46,
+            47
+          ],
+          "type": "Effect",
+          "effectName": "Invert Tilt On"
+        },
+        {
+          "dmxRange": [
+            48,
+            49
+          ],
+          "type": "Effect",
+          "effectName": "Invert Tilt Off"
+        },
+        {
+          "dmxRange": [
+            50,
+            57
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            58,
+            59
+          ],
+          "type": "Effect",
+          "effectName": "Pixel Mirroring Off"
+        },
+        {
+          "dmxRange": [
+            60,
+            61
+          ],
+          "type": "Effect",
+          "effectName": "Pixel Mirroring On"
+        },
+        {
+          "dmxRange": [
+            62,
+            73
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            74,
+            75
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Response LED"
+        },
+        {
+          "dmxRange": [
+            76,
+            77
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Response Halogen"
+        },
+        {
+          "dmxRange": [
+            78,
+            81
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            82,
+            83
+          ],
+          "type": "Effect",
+          "effectName": "DTW (Redshift) On"
+        },
+        {
+          "dmxRange": [
+            84,
+            85
+          ],
+          "type": "Effect",
+          "effectName": "DTW (Redshift) Off"
+        },
+        {
+          "dmxRange": [
+            86,
+            93
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            94,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Silent Movement On"
+        },
+        {
+          "dmxRange": [
+            96,
+            97
+          ],
+          "type": "Effect",
+          "effectName": "Silent Movement Off"
+        },
+        {
+          "dmxRange": [
+            98,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Fan Auto"
+        },
+        {
+          "dmxRange": [
+            100,
+            101
+          ],
+          "type": "Effect",
+          "effectName": "Fan Off"
+        },
+        {
+          "dmxRange": [
+            102,
+            103
+          ],
+          "type": "Effect",
+          "effectName": "Fan Constant Low"
+        },
+        {
+          "dmxRange": [
+            104,
+            105
+          ],
+          "type": "Effect",
+          "effectName": "Fan Constant Medium"
+        },
+        {
+          "dmxRange": [
+            106,
+            107
+          ],
+          "type": "Effect",
+          "effectName": "Fan Constant High"
+        },
+        {
+          "dmxRange": [
+            108,
+            119
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            120,
+            121
+          ],
+          "type": "Effect",
+          "effectName": "PWM 01"
+        },
+        {
+          "dmxRange": [
+            122,
+            123
+          ],
+          "type": "Effect",
+          "effectName": "PWM 02"
+        },
+        {
+          "dmxRange": [
+            124,
+            125
+          ],
+          "type": "Effect",
+          "effectName": "PWM 03"
+        },
+        {
+          "dmxRange": [
+            126,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "PWM 04"
+        },
+        {
+          "dmxRange": [
+            128,
+            129
+          ],
+          "type": "Effect",
+          "effectName": "PWM 05"
+        },
+        {
+          "dmxRange": [
+            130,
+            131
+          ],
+          "type": "Effect",
+          "effectName": "PWM 06"
+        },
+        {
+          "dmxRange": [
+            132,
+            135
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            136,
+            137
+          ],
+          "type": "Effect",
+          "effectName": "User Calibration"
+        },
+        {
+          "dmxRange": [
+            138,
+            139
+          ],
+          "type": "Effect",
+          "effectName": "Smart Calibration"
+        },
+        {
+          "dmxRange": [
+            140,
+            141
+          ],
+          "type": "Effect",
+          "effectName": "Display Always On"
+        },
+        {
+          "dmxRange": [
+            142,
+            143
+          ],
+          "type": "Effect",
+          "effectName": "Display Off After 20s"
+        },
+        {
+          "dmxRange": [
+            144,
+            163
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            164,
+            165
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Curve Linear"
+        },
+        {
+          "dmxRange": [
+            166,
+            167
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Curve Exponential"
+        },
+        {
+          "dmxRange": [
+            168,
+            169
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Curve Logarithmic"
+        },
+        {
+          "dmxRange": [
+            170,
+            171
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Curve S-Curve"
+        },
+        {
+          "dmxRange": [
+            172,
+            173
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            174,
+            175
+          ],
+          "type": "Effect",
+          "effectName": "Zoomlink On"
+        },
+        {
+          "dmxRange": [
+            176,
+            177
+          ],
+          "type": "Effect",
+          "effectName": "Zoomlink Off"
+        },
+        {
+          "dmxRange": [
+            178,
+            221
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            222,
+            223
+          ],
+          "type": "Maintenance",
+          "comment": "Reset Pan/Tilt"
+        },
+        {
+          "dmxRange": [
+            224,
+            233
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            234,
+            235
+          ],
+          "type": "Maintenance",
+          "comment": "Reset Head"
+        },
+        {
+          "dmxRange": [
+            236,
+            237
+          ],
+          "type": "Maintenance",
+          "comment": "Reset All"
+        },
+        {
+          "dmxRange": [
+            238,
+            239
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            240,
+            241
+          ],
+          "type": "Effect",
+          "effectName": "Load Factory Defaults"
+        },
+        {
+          "dmxRange": [
+            242,
+            243
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            244,
+            245
+          ],
+          "type": "Effect",
+          "effectName": "Load User Default A"
+        },
+        {
+          "dmxRange": [
+            246,
+            247
+          ],
+          "type": "Effect",
+          "effectName": "Load User Default B"
+        },
+        {
+          "dmxRange": [
+            248,
+            249
+          ],
+          "type": "Effect",
+          "effectName": "Load User Default C"
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "1. Zoom": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom"
+      }
+    },
+    "2. Zoom": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom"
+      }
+    },
+    "LED Control Crossfade": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "Pixel Controlled by Channels 6 to 9 and 14 to 16"
+        },
+        {
+          "dmxRange": [
+            6,
+            249
+          ],
+          "type": "Effect",
+          "effectName": "Linear Crossfade to Second Input"
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Pixel Controlled by Second Protocol"
+        }
+      ]
+    },
+    "1. Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Red"
+      }
+    },
+    "1. Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Green"
+      }
+    },
+    "1. Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Blue"
+      }
+    },
+    "1. Lime": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Lime"
+      }
+    },
+    "2. Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Red"
+      }
+    },
+    "2. Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Green"
+      }
+    },
+    "2. Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Blue"
+      }
+    },
+    "2. Lime": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Lime"
+      }
+    },
+    "3. Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Red"
+      }
+    },
+    "3. Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Green"
+      }
+    },
+    "3. Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Blue"
+      }
+    },
+    "3. Lime": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Lime"
+      }
+    },
+    "4. Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Red"
+      }
+    },
+    "4. Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Green"
+      }
+    },
+    "4. Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Blue"
+      }
+    },
+    "4. Lime": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Lime"
+      }
+    },
+    "5. Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. Red"
+      }
+    },
+    "5. Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. Green"
+      }
+    },
+    "5. Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. Blue"
+      }
+    },
+    "5. Lime": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. Lime"
+      }
+    },
+    "6. Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6. Red"
+      }
+    },
+    "6. Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6. Green"
+      }
+    },
+    "6. Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6. Blue"
+      }
+    },
+    "6. Lime": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6. Lime"
+      }
+    },
+    "7. Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7. Red"
+      }
+    },
+    "7. Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7. Green"
+      }
+    },
+    "7. Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7. Blue"
+      }
+    },
+    "7. Lime": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7. Lime"
+      }
+    },
+    "8. Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "8. Red"
+      }
+    },
+    "8. Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "8. Green"
+      }
+    },
+    "8. Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "8. Blue"
+      }
+    },
+    "8. Lime": {
+      "capability": {
+        "type": "Generic",
+        "comment": "8. Lime"
+      }
+    },
+    "9. Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "9. Red"
+      }
+    },
+    "9. Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "9. Green"
+      }
+    },
+    "9. Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "9. Blue"
+      }
+    },
+    "9. Lime": {
+      "capability": {
+        "type": "Generic",
+        "comment": "9. Lime"
+      }
+    },
+    "10. Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "10. Red"
+      }
+    },
+    "10. Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "10. Green"
+      }
+    },
+    "10. Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "10. Blue"
+      }
+    },
+    "10. Lime": {
+      "capability": {
+        "type": "Generic",
+        "comment": "10. Lime"
+      }
+    },
+    "11. Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "11. Red"
+      }
+    },
+    "11. Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "11. Green"
+      }
+    },
+    "11. Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "11. Blue"
+      }
+    },
+    "11. Lime": {
+      "capability": {
+        "type": "Generic",
+        "comment": "11. Lime"
+      }
+    },
+    "12. Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "12. Red"
+      }
+    },
+    "12. Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "12. Green"
+      }
+    },
+    "12. Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "12. Blue"
+      }
+    },
+    "12. Lime": {
+      "capability": {
+        "type": "Generic",
+        "comment": "12. Lime"
+      }
+    },
+    "13. Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "13. Red"
+      }
+    },
+    "13. Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "13. Green"
+      }
+    },
+    "13. Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "13. Blue"
+      }
+    },
+    "13. Lime": {
+      "capability": {
+        "type": "Generic",
+        "comment": "13. Lime"
+      }
+    },
+    "14. Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "14. Red"
+      }
+    },
+    "14. Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "14. Green"
+      }
+    },
+    "14. Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "14. Blue"
+      }
+    },
+    "14. Lime": {
+      "capability": {
+        "type": "Generic",
+        "comment": "14. Lime"
+      }
+    },
+    "15. Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "15. Red"
+      }
+    },
+    "15. Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "15. Green"
+      }
+    },
+    "15. Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "15. Blue"
+      }
+    },
+    "15. Lime": {
+      "capability": {
+        "type": "Generic",
+        "comment": "15. Lime"
+      }
+    },
+    "16. Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "16. Red"
+      }
+    },
+    "16. Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "16. Green"
+      }
+    },
+    "16. Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "16. Blue"
+      }
+    },
+    "16. Lime": {
+      "capability": {
+        "type": "Generic",
+        "comment": "16. Lime"
+      }
+    },
+    "1. Line Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Line Red"
+      }
+    },
+    "1. Line Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Line Green"
+      }
+    },
+    "1. Line Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Line Blue"
+      }
+    },
+    "2. Line Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Line Red"
+      }
+    },
+    "2. Line Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Line Green"
+      }
+    },
+    "2. Line Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Line Blue"
+      }
+    },
+    "3. Line Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Line Red"
+      }
+    },
+    "3. Line Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Line Green"
+      }
+    },
+    "3. Line Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Line Blue"
+      }
+    },
+    "4. Line Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Line Red"
+      }
+    },
+    "4. Line Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Line Green"
+      }
+    },
+    "4. Line Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Line Blue"
+      }
+    },
+    "5. Line Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. Line Red"
+      }
+    },
+    "5. Line Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. Line Green"
+      }
+    },
+    "5. Line Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. Line Blue"
+      }
+    },
+    "6. Line Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6. Line Red"
+      }
+    },
+    "6. Line Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6. Line Green"
+      }
+    },
+    "6. Line Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6. Line Blue"
+      }
+    },
+    "7. Line Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7. Line Red"
+      }
+    },
+    "7. Line Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7. Line Green"
+      }
+    },
+    "7. Line Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7. Line Blue"
+      }
+    },
+    "8. Line Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "8. Line Red"
+      }
+    },
+    "8. Line Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "8. Line Green"
+      }
+    },
+    "8. Line Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "8. Line Blue"
+      }
+    },
+    "9. Line Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "9. Line Red"
+      }
+    },
+    "9. Line Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "9. Line Green"
+      }
+    },
+    "9. Line Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "9. Line Blue"
+      }
+    },
+    "10. Line Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "10. Line Red"
+      }
+    },
+    "10. Line Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "10. Line Green"
+      }
+    },
+    "10. Line Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "10. Line Blue"
+      }
+    },
+    "11. Line Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "11. Line Red"
+      }
+    },
+    "11. Line Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "11. Line Green"
+      }
+    },
+    "11. Line Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "11. Line Blue"
+      }
+    },
+    "12. Line Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "12. Line Red"
+      }
+    },
+    "12. Line Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "12. Line Green"
+      }
+    },
+    "12. Line Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "12. Line Blue"
+      }
+    },
+    "13. Line Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "13. Line Red"
+      }
+    },
+    "13. Line Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "13. Line Green"
+      }
+    },
+    "13. Line Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "13. Line Blue"
+      }
+    },
+    "14. Line Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "14. Line Red"
+      }
+    },
+    "14. Line Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "14. Line Green"
+      }
+    },
+    "14. Line Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "14. Line Blue"
+      }
+    },
+    "15. Line Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "15. Line Red"
+      }
+    },
+    "15. Line Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "15. Line Green"
+      }
+    },
+    "15. Line Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "15. Line Blue"
+      }
+    },
+    "16. Line Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "16. Line Red"
+      }
+    },
+    "16. Line Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "16. Line Green"
+      }
+    },
+    "16. Line Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "16. Line Blue"
+      }
+    },
+    "17. Line Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "17. Line Red"
+      }
+    },
+    "17. Line Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "17. Line Green"
+      }
+    },
+    "17. Line Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "17. Line Blue"
+      }
+    },
+    "18. Line Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "18. Line Red"
+      }
+    },
+    "18. Line Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "18. Line Green"
+      }
+    },
+    "18. Line Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "18. Line Blue"
+      }
+    },
+    "19. Line Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "19. Line Red"
+      }
+    },
+    "19. Line Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "19. Line Green"
+      }
+    },
+    "19. Line Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "19. Line Blue"
+      }
+    },
+    "20. Line Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "20. Line Red"
+      }
+    },
+    "20. Line Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "20. Line Green"
+      }
+    },
+    "20. Line Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "20. Line Blue"
+      }
+    },
+    "21. Line Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "21. Line Red"
+      }
+    },
+    "21. Line Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "21. Line Green"
+      }
+    },
+    "21. Line Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "21. Line Blue"
+      }
+    },
+    "22. Line Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "22. Line Red"
+      }
+    },
+    "22. Line Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "22. Line Green"
+      }
+    },
+    "22. Line Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "22. Line Blue"
+      }
+    },
+    "23. Line Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "23. Line Red"
+      }
+    },
+    "23. Line Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "23. Line Green"
+      }
+    },
+    "23. Line Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "23. Line Blue"
+      }
+    },
+    "24. Line Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "24. Line Red"
+      }
+    },
+    "24. Line Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "24. Line Green"
+      }
+    },
+    "24. Line Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "24. Line Blue"
+      }
+    },
+    "25. Line Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "25. Line Red"
+      }
+    },
+    "25. Line Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "25. Line Green"
+      }
+    },
+    "25. Line Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "25. Line Blue"
+      }
+    },
+    "26. Line Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "26. Line Red"
+      }
+    },
+    "26. Line Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "26. Line Green"
+      }
+    },
+    "26. Line Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "26. Line Blue"
+      }
+    },
+    "27. Line Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "27. Line Red"
+      }
+    },
+    "27. Line Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "27. Line Green"
+      }
+    },
+    "27. Line Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "27. Line Blue"
+      }
+    },
+    "28. Line Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "28. Line Red"
+      }
+    },
+    "28. Line Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "28. Line Green"
+      }
+    },
+    "28. Line Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "28. Line Blue"
+      }
+    },
+    "29. Line Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "29. Line Red"
+      }
+    },
+    "29. Line Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "29. Line Green"
+      }
+    },
+    "29. Line Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "29. Line Blue"
+      }
+    },
+    "30. Line Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "30. Line Red"
+      }
+    },
+    "30. Line Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "30. Line Green"
+      }
+    },
+    "30. Line Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "30. Line Blue"
+      }
+    },
+    "31. Line Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "31. Line Red"
+      }
+    },
+    "31. Line Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "31. Line Green"
+      }
+    },
+    "31. Line Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "31. Line Blue"
+      }
+    },
+    "32. Line Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "32. Line Red"
+      }
+    },
+    "32. Line Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "32. Line Green"
+      }
+    },
+    "32. Line Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "32. Line Blue"
+      }
+    },
+    "Red (2)": {
+      "fineChannelAliases": [
+        "Red (2) fine"
+      ],
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Green (2)": {
+      "fineChannelAliases": [
+        "Green (2) fine"
+      ],
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Blue (2)": {
+      "fineChannelAliases": [
+        "Blue (2) fine"
+      ],
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Lime (2)": {
+      "fineChannelAliases": [
+        "Lime (2) fine"
+      ],
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Line Red (2)": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Line Green (2)": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    },
+    "Line Blue (2)": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dimmer"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "43-channel",
+      "shortName": "43ch",
+      "channels": [
+        "Tilt",
+        "Tilt fine",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe Functions",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Lime",
+        "Lime fine",
+        "Color Temperature",
+        "Tint",
+        "Color Presets",
+        "Color Crossfade",
+        "Line Dimmer",
+        "Line Strobe Functions",
+        "Line Red",
+        "Line Green",
+        "Line Blue",
+        "Line Pattern Selection",
+        "Line Pattern Speed",
+        "Pattern Selection",
+        "Pattern Speed",
+        "Background Dimmer",
+        "Background Dimmer fine",
+        "Background Strobe",
+        "Background Red",
+        "Background Red fine",
+        "Background Green",
+        "Background Green fine",
+        "Background Blue",
+        "Background Blue fine",
+        "Background Lime",
+        "Background Lime fine",
+        "Background Color Temperature",
+        "Background Tint",
+        "Background Color Presets",
+        "Background Color Crossfade",
+        "Zoom",
+        "Device Settings"
+      ]
+    },
+    {
+      "name": "10-channel",
+      "shortName": "10ch",
+      "channels": [
+        "Tilt",
+        "Tilt fine",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe Functions",
+        "Line Dimmer",
+        "Line Strobe Functions",
+        "1. Zoom",
+        "2. Zoom",
+        "Device Settings"
+      ]
+    },
+    {
+      "name": "20-channel",
+      "shortName": "20ch",
+      "channels": [
+        "Tilt",
+        "Tilt fine",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe Functions",
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Color Temperature",
+        "Tint",
+        "Line Dimmer",
+        "Line Strobe Functions",
+        "Line Red",
+        "Line Green",
+        "Line Blue",
+        "1. Zoom",
+        "2. Zoom",
+        "LED Control Crossfade",
+        "Device Settings"
+      ]
+    },
+    {
+      "name": "170-channel",
+      "shortName": "170ch",
+      "channels": [
+        "Tilt",
+        "Tilt fine",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe Functions",
+        "Line Dimmer",
+        "Line Strobe Functions",
+        "1. Zoom",
+        "2. Zoom",
+        "Device Settings",
+        "1. Red",
+        "1. Green",
+        "1. Blue",
+        "1. Lime",
+        "2. Red",
+        "2. Green",
+        "2. Blue",
+        "2. Lime",
+        "3. Red",
+        "3. Green",
+        "3. Blue",
+        "3. Lime",
+        "4. Red",
+        "4. Green",
+        "4. Blue",
+        "4. Lime",
+        "5. Red",
+        "5. Green",
+        "5. Blue",
+        "5. Lime",
+        "6. Red",
+        "6. Green",
+        "6. Blue",
+        "6. Lime",
+        "7. Red",
+        "7. Green",
+        "7. Blue",
+        "7. Lime",
+        "8. Red",
+        "8. Green",
+        "8. Blue",
+        "8. Lime",
+        "9. Red",
+        "9. Green",
+        "9. Blue",
+        "9. Lime",
+        "10. Red",
+        "10. Green",
+        "10. Blue",
+        "10. Lime",
+        "11. Red",
+        "11. Green",
+        "11. Blue",
+        "11. Lime",
+        "12. Red",
+        "12. Green",
+        "12. Blue",
+        "12. Lime",
+        "13. Red",
+        "13. Green",
+        "13. Blue",
+        "13. Lime",
+        "14. Red",
+        "14. Green",
+        "14. Blue",
+        "14. Lime",
+        "15. Red",
+        "15. Green",
+        "15. Blue",
+        "15. Lime",
+        "16. Red",
+        "16. Green",
+        "16. Blue",
+        "16. Lime",
+        "1. Line Red",
+        "1. Line Green",
+        "1. Line Blue",
+        "2. Line Red",
+        "2. Line Green",
+        "2. Line Blue",
+        "3. Line Red",
+        "3. Line Green",
+        "3. Line Blue",
+        "4. Line Red",
+        "4. Line Green",
+        "4. Line Blue",
+        "5. Line Red",
+        "5. Line Green",
+        "5. Line Blue",
+        "6. Line Red",
+        "6. Line Green",
+        "6. Line Blue",
+        "7. Line Red",
+        "7. Line Green",
+        "7. Line Blue",
+        "8. Line Red",
+        "8. Line Green",
+        "8. Line Blue",
+        "9. Line Red",
+        "9. Line Green",
+        "9. Line Blue",
+        "10. Line Red",
+        "10. Line Green",
+        "10. Line Blue",
+        "11. Line Red",
+        "11. Line Green",
+        "11. Line Blue",
+        "12. Line Red",
+        "12. Line Green",
+        "12. Line Blue",
+        "13. Line Red",
+        "13. Line Green",
+        "13. Line Blue",
+        "14. Line Red",
+        "14. Line Green",
+        "14. Line Blue",
+        "15. Line Red",
+        "15. Line Green",
+        "15. Line Blue",
+        "16. Line Red",
+        "16. Line Green",
+        "16. Line Blue",
+        "17. Line Red",
+        "17. Line Green",
+        "17. Line Blue",
+        "18. Line Red",
+        "18. Line Green",
+        "18. Line Blue",
+        "19. Line Red",
+        "19. Line Green",
+        "19. Line Blue",
+        "20. Line Red",
+        "20. Line Green",
+        "20. Line Blue",
+        "21. Line Red",
+        "21. Line Green",
+        "21. Line Blue",
+        "22. Line Red",
+        "22. Line Green",
+        "22. Line Blue",
+        "23. Line Red",
+        "23. Line Green",
+        "23. Line Blue",
+        "24. Line Red",
+        "24. Line Green",
+        "24. Line Blue",
+        "25. Line Red",
+        "25. Line Green",
+        "25. Line Blue",
+        "26. Line Red",
+        "26. Line Green",
+        "26. Line Blue",
+        "27. Line Red",
+        "27. Line Green",
+        "27. Line Blue",
+        "28. Line Red",
+        "28. Line Green",
+        "28. Line Blue",
+        "29. Line Red",
+        "29. Line Green",
+        "29. Line Blue",
+        "30. Line Red",
+        "30. Line Green",
+        "30. Line Blue",
+        "31. Line Red",
+        "31. Line Green",
+        "31. Line Blue",
+        "32. Line Red",
+        "32. Line Green",
+        "32. Line Blue"
+      ]
+    },
+    {
+      "name": "180-channel",
+      "shortName": "180ch",
+      "channels": [
+        "Tilt",
+        "Tilt fine",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe Functions",
+        "Red (2)",
+        "Green (2)",
+        "Blue (2)",
+        "Lime (2)",
+        "Color Temperature",
+        "Tint",
+        "Line Dimmer",
+        "Line Strobe Functions",
+        "Line Red (2)",
+        "Line Green (2)",
+        "Line Blue (2)",
+        "1. Zoom",
+        "2. Zoom",
+        "LED Control Crossfade",
+        "Device Settings",
+        "1. Red",
+        "1. Green",
+        "1. Blue",
+        "1. Lime",
+        "2. Red",
+        "2. Green",
+        "2. Blue",
+        "2. Lime",
+        "3. Red",
+        "3. Green",
+        "3. Blue",
+        "3. Lime",
+        "4. Red",
+        "4. Green",
+        "4. Blue",
+        "4. Lime",
+        "5. Red",
+        "5. Green",
+        "5. Blue",
+        "5. Lime",
+        "6. Red",
+        "6. Green",
+        "6. Blue",
+        "6. Lime",
+        "7. Red",
+        "7. Green",
+        "7. Blue",
+        "7. Lime",
+        "8. Red",
+        "8. Green",
+        "8. Blue",
+        "8. Lime",
+        "9. Red",
+        "9. Green",
+        "9. Blue",
+        "9. Lime",
+        "10. Red",
+        "10. Green",
+        "10. Blue",
+        "10. Lime",
+        "11. Red",
+        "11. Green",
+        "11. Blue",
+        "11. Lime",
+        "12. Red",
+        "12. Green",
+        "12. Blue",
+        "12. Lime",
+        "13. Red",
+        "13. Green",
+        "13. Blue",
+        "13. Lime",
+        "14. Red",
+        "14. Green",
+        "14. Blue",
+        "14. Lime",
+        "15. Red",
+        "15. Green",
+        "15. Blue",
+        "15. Lime",
+        "16. Red",
+        "16. Green",
+        "16. Blue",
+        "16. Lime",
+        "1. Line Red",
+        "1. Line Green",
+        "1. Line Blue",
+        "2. Line Red",
+        "2. Line Green",
+        "2. Line Blue",
+        "3. Line Red",
+        "3. Line Green",
+        "3. Line Blue",
+        "4. Line Red",
+        "4. Line Green",
+        "4. Line Blue",
+        "5. Line Red",
+        "5. Line Green",
+        "5. Line Blue",
+        "6. Line Red",
+        "6. Line Green",
+        "6. Line Blue",
+        "7. Line Red",
+        "7. Line Green",
+        "7. Line Blue",
+        "8. Line Red",
+        "8. Line Green",
+        "8. Line Blue",
+        "9. Line Red",
+        "9. Line Green",
+        "9. Line Blue",
+        "10. Line Red",
+        "10. Line Green",
+        "10. Line Blue",
+        "11. Line Red",
+        "11. Line Green",
+        "11. Line Blue",
+        "12. Line Red",
+        "12. Line Green",
+        "12. Line Blue",
+        "13. Line Red",
+        "13. Line Green",
+        "13. Line Blue",
+        "14. Line Red",
+        "14. Line Green",
+        "14. Line Blue",
+        "15. Line Red",
+        "15. Line Green",
+        "15. Line Blue",
+        "16. Line Red",
+        "16. Line Green",
+        "16. Line Blue",
+        "17. Line Red",
+        "17. Line Green",
+        "17. Line Blue",
+        "18. Line Red",
+        "18. Line Green",
+        "18. Line Blue",
+        "19. Line Red",
+        "19. Line Green",
+        "19. Line Blue",
+        "20. Line Red",
+        "20. Line Green",
+        "20. Line Blue",
+        "21. Line Red",
+        "21. Line Green",
+        "21. Line Blue",
+        "22. Line Red",
+        "22. Line Green",
+        "22. Line Blue",
+        "23. Line Red",
+        "23. Line Green",
+        "23. Line Blue",
+        "24. Line Red",
+        "24. Line Green",
+        "24. Line Blue",
+        "25. Line Red",
+        "25. Line Green",
+        "25. Line Blue",
+        "26. Line Red",
+        "26. Line Green",
+        "26. Line Blue",
+        "27. Line Red",
+        "27. Line Green",
+        "27. Line Blue",
+        "28. Line Red",
+        "28. Line Green",
+        "28. Line Blue",
+        "29. Line Red",
+        "29. Line Green",
+        "29. Line Blue",
+        "30. Line Red",
+        "30. Line Green",
+        "30. Line Blue",
+        "31. Line Red",
+        "31. Line Green",
+        "31. Line Blue",
+        "32. Line Red",
+        "32. Line Green",
+        "32. Line Blue"
+      ]
+    },
+    {
+      "name": "20-channel (2)",
+      "shortName": "20ch",
+      "channels": [
+        "Tilt",
+        "Tilt fine",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe Functions",
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Line Dimmer",
+        "Line Strobe Functions",
+        "Line Red",
+        "Line Green",
+        "Line Blue",
+        "Line Pattern Selection",
+        "Line Pattern Speed",
+        "Pattern Selection",
+        "Pattern Speed",
+        "Zoom",
+        "Device Settings"
+      ]
+    },
+    {
+      "name": "24-channel",
+      "shortName": "24ch",
+      "channels": [
+        "Tilt",
+        "Tilt fine",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe Functions",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Lime",
+        "Lime fine",
+        "Color Temperature",
+        "Tint",
+        "Color Presets",
+        "Color Crossfade",
+        "Line Dimmer",
+        "Line Strobe Functions",
+        "Line Red",
+        "Line Green",
+        "Line Blue",
+        "Zoom",
+        "Device Settings"
+      ]
+    },
+    {
+      "name": "122-channel",
+      "shortName": "122ch",
+      "channels": [
+        "Tilt",
+        "Tilt fine",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe Functions",
+        "Line Dimmer",
+        "Line Strobe Functions",
+        "1. Zoom",
+        "2. Zoom",
+        "Device Settings",
+        "1. Red",
+        "1. Green",
+        "1. Blue",
+        "1. Lime",
+        "2. Red",
+        "2. Green",
+        "2. Blue",
+        "2. Lime",
+        "3. Red",
+        "3. Green",
+        "3. Blue",
+        "3. Lime",
+        "4. Red",
+        "4. Green",
+        "4. Blue",
+        "4. Lime",
+        "5. Red",
+        "5. Green",
+        "5. Blue",
+        "5. Lime",
+        "6. Red",
+        "6. Green",
+        "6. Blue",
+        "6. Lime",
+        "7. Red",
+        "7. Green",
+        "7. Blue",
+        "7. Lime",
+        "8. Red",
+        "8. Green",
+        "8. Blue",
+        "8. Lime",
+        "9. Red",
+        "9. Green",
+        "9. Blue",
+        "9. Lime",
+        "10. Red",
+        "10. Green",
+        "10. Blue",
+        "10. Lime",
+        "11. Red",
+        "11. Green",
+        "11. Blue",
+        "11. Lime",
+        "12. Red",
+        "12. Green",
+        "12. Blue",
+        "12. Lime",
+        "13. Red",
+        "13. Green",
+        "13. Blue",
+        "13. Lime",
+        "14. Red",
+        "14. Green",
+        "14. Blue",
+        "14. Lime",
+        "15. Red",
+        "15. Green",
+        "15. Blue",
+        "15. Lime",
+        "16. Red",
+        "16. Green",
+        "16. Blue",
+        "16. Lime",
+        "Line Red",
+        "Line Green",
+        "Line Blue",
+        "Line Red",
+        "Line Green",
+        "Line Blue",
+        "Line Red",
+        "Line Green",
+        "Line Blue",
+        "Line Red",
+        "Line Green",
+        "Line Blue",
+        "Line Red",
+        "Line Green",
+        "Line Blue",
+        "Line Red",
+        "Line Green",
+        "Line Blue",
+        "Line Red",
+        "Line Green",
+        "Line Blue",
+        "Line Red",
+        "Line Green",
+        "Line Blue",
+        "Line Red",
+        "Line Green",
+        "Line Blue",
+        "Line Red",
+        "Line Green",
+        "Line Blue",
+        "Line Red",
+        "Line Green",
+        "Line Blue",
+        "Line Red",
+        "Line Green",
+        "Line Blue",
+        "Line Red",
+        "Line Green",
+        "Line Blue",
+        "Line Red",
+        "Line Green",
+        "Line Blue",
+        "Line Red",
+        "Line Green",
+        "Line Blue",
+        "Line Red",
+        "Line Green",
+        "Line Blue"
+      ]
+    },
+    {
+      "name": "183-channel",
+      "shortName": "183ch",
+      "channels": [
+        "Tilt",
+        "Tilt fine",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe Functions",
+        "Red (2)",
+        "Red (2) fine",
+        "Green (2)",
+        "Green (2) fine",
+        "Blue (2)",
+        "Blue (2) fine",
+        "Lime (2)",
+        "Lime (2) fine",
+        "Color Temperature",
+        "Tint",
+        "Line Dimmer",
+        "Line Strobe Functions",
+        "Line Red (2)",
+        "Line Green (2)",
+        "Line Blue (2)",
+        "1. Zoom",
+        "2. Zoom",
+        "Device Settings",
+        "1. Red",
+        "1. Green",
+        "1. Blue",
+        "1. Lime",
+        "2. Red",
+        "2. Green",
+        "2. Blue",
+        "2. Lime",
+        "3. Red",
+        "3. Green",
+        "3. Blue",
+        "3. Lime",
+        "4. Red",
+        "4. Green",
+        "4. Blue",
+        "4. Lime",
+        "5. Red",
+        "5. Green",
+        "5. Blue",
+        "5. Lime",
+        "6. Red",
+        "6. Green",
+        "6. Blue",
+        "6. Lime",
+        "7. Red",
+        "7. Green",
+        "7. Blue",
+        "7. Lime",
+        "8. Red",
+        "8. Green",
+        "8. Blue",
+        "8. Lime",
+        "9. Red",
+        "9. Green",
+        "9. Blue",
+        "9. Lime",
+        "10. Red",
+        "10. Green",
+        "10. Blue",
+        "10. Lime",
+        "11. Red",
+        "11. Green",
+        "11. Blue",
+        "11. Lime",
+        "12. Red",
+        "12. Green",
+        "12. Blue",
+        "12. Lime",
+        "13. Red",
+        "13. Green",
+        "13. Blue",
+        "13. Lime",
+        "14. Red",
+        "14. Green",
+        "14. Blue",
+        "14. Lime",
+        "15. Red",
+        "15. Green",
+        "15. Blue",
+        "15. Lime",
+        "16. Red",
+        "16. Green",
+        "16. Blue",
+        "16. Lime",
+        "1. Line Red",
+        "1. Line Green",
+        "1. Line Blue",
+        "2. Line Red",
+        "2. Line Green",
+        "2. Line Blue",
+        "3. Line Red",
+        "3. Line Green",
+        "3. Line Blue",
+        "4. Line Red",
+        "4. Line Green",
+        "4. Line Blue",
+        "5. Line Red",
+        "5. Line Green",
+        "5. Line Blue",
+        "6. Line Red",
+        "6. Line Green",
+        "6. Line Blue",
+        "7. Line Red",
+        "7. Line Green",
+        "7. Line Blue",
+        "8. Line Red",
+        "8. Line Green",
+        "8. Line Blue",
+        "9. Line Red",
+        "9. Line Green",
+        "9. Line Blue",
+        "10. Line Red",
+        "10. Line Green",
+        "10. Line Blue",
+        "11. Line Red",
+        "11. Line Green",
+        "11. Line Blue",
+        "12. Line Red",
+        "12. Line Green",
+        "12. Line Blue",
+        "13. Line Red",
+        "13. Line Green",
+        "13. Line Blue",
+        "14. Line Red",
+        "14. Line Green",
+        "14. Line Blue",
+        "15. Line Red",
+        "15. Line Green",
+        "15. Line Blue",
+        "16. Line Red",
+        "16. Line Green",
+        "16. Line Blue",
+        "17. Line Red",
+        "17. Line Green",
+        "17. Line Blue",
+        "18. Line Red",
+        "18. Line Green",
+        "18. Line Blue",
+        "19. Line Red",
+        "19. Line Green",
+        "19. Line Blue",
+        "20. Line Red",
+        "20. Line Green",
+        "20. Line Blue",
+        "21. Line Red",
+        "21. Line Green",
+        "21. Line Blue",
+        "22. Line Red",
+        "22. Line Green",
+        "22. Line Blue",
+        "23. Line Red",
+        "23. Line Green",
+        "23. Line Blue",
+        "24. Line Red",
+        "24. Line Green",
+        "24. Line Blue",
+        "25. Line Red",
+        "25. Line Green",
+        "25. Line Blue",
+        "26. Line Red",
+        "26. Line Green",
+        "26. Line Blue",
+        "27. Line Red",
+        "27. Line Green",
+        "27. Line Blue",
+        "28. Line Red",
+        "28. Line Green",
+        "28. Line Blue",
+        "29. Line Red",
+        "29. Line Green",
+        "29. Line Blue",
+        "30. Line Red",
+        "30. Line Green",
+        "30. Line Blue",
+        "31. Line Red",
+        "31. Line Green",
+        "31. Line Blue",
+        "32. Line Red",
+        "32. Line Green",
+        "32. Line Blue"
+      ]
+    }
+  ]
+}

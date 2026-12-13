@@ -1,0 +1,2650 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "ORON H2",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Cameo"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 460,
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        32,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 540,
+      "tiltMax": 270
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Dimmer": {
+      "fineChannelAliases": [
+        "Dimmer fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe Functions": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            6,
+            10
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            11,
+            22
+          ],
+          "type": "Effect",
+          "effectName": "Ramp Up/Down"
+        },
+        {
+          "dmxRange": [
+            23,
+            33
+          ],
+          "type": "Effect",
+          "effectName": "Ramp Up/Down Random"
+        },
+        {
+          "dmxRange": [
+            34,
+            45
+          ],
+          "type": "Effect",
+          "effectName": "Ramp Up"
+        },
+        {
+          "dmxRange": [
+            46,
+            56
+          ],
+          "type": "Effect",
+          "effectName": "Ramp Up Random"
+        },
+        {
+          "dmxRange": [
+            57,
+            68
+          ],
+          "type": "Effect",
+          "effectName": "Ramp Down"
+        },
+        {
+          "dmxRange": [
+            69,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "Ramp Down Random"
+        },
+        {
+          "dmxRange": [
+            80,
+            102
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            103,
+            127
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            128,
+            250
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Cyan": {
+      "fineChannelAliases": [
+        "Cyan fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Cyan"
+      }
+    },
+    "Magenta": {
+      "fineChannelAliases": [
+        "Magenta fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Magenta"
+      }
+    },
+    "Yellow": {
+      "fineChannelAliases": [
+        "Yellow fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Yellow"
+      }
+    },
+    "CTO": {
+      "fineChannelAliases": [
+        "CTO fine"
+      ],
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "CTO"
+        }
+      ]
+    },
+    "Color Wheel": {
+      "fineChannelAliases": [
+        "Color Wheel fine"
+      ],
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            1,
+            8
+          ],
+          "type": "ColorPreset",
+          "comment": "White to Deep Red",
+          "colors": [
+            "#ffffff",
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            9,
+            9
+          ],
+          "type": "ColorPreset",
+          "comment": "Deep Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            10,
+            17
+          ],
+          "type": "ColorPreset",
+          "comment": "Deep Red to Medium Blue",
+          "colors": [
+            "#ff0000",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            18,
+            18
+          ],
+          "type": "ColorPreset",
+          "comment": "Medium Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            19,
+            26
+          ],
+          "type": "ColorPreset",
+          "comment": "Medium Blue to Yellow",
+          "colors": [
+            "#0000ff",
+            "#ffff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            27,
+            27
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow",
+          "colors": [
+            "#ffff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            28,
+            35
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow to Magenta",
+          "colors": [
+            "#ffff00",
+            "#ff00ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            36,
+            36
+          ],
+          "type": "ColorPreset",
+          "comment": "Magenta",
+          "colors": [
+            "#ff00ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            37,
+            44
+          ],
+          "type": "ColorPreset",
+          "comment": "Magenta to Blue-Green",
+          "colors": [
+            "#ff00ff",
+            "#00c8b9"
+          ]
+        },
+        {
+          "dmxRange": [
+            45,
+            45
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue-Green",
+          "colors": [
+            "#00c8b9"
+          ]
+        },
+        {
+          "dmxRange": [
+            46,
+            53
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue-Green to Lavender",
+          "colors": [
+            "#00c8b9",
+            "#b46ef0"
+          ]
+        },
+        {
+          "dmxRange": [
+            54,
+            54
+          ],
+          "type": "ColorPreset",
+          "comment": "Lavender",
+          "colors": [
+            "#b46ef0"
+          ]
+        },
+        {
+          "dmxRange": [
+            55,
+            62
+          ],
+          "type": "ColorPreset",
+          "comment": "Lavender to Half Minus Green",
+          "colors": [
+            "#b46ef0",
+            "#ffe2e4"
+          ]
+        },
+        {
+          "dmxRange": [
+            63,
+            63
+          ],
+          "type": "ColorPreset",
+          "comment": "Half Minus Green",
+          "colors": [
+            "#ffe2e4"
+          ]
+        },
+        {
+          "dmxRange": [
+            64,
+            71
+          ],
+          "type": "ColorPreset",
+          "comment": "Half Minus Green to CTO 5600K",
+          "colors": [
+            "#ffe2e4",
+            "#ffefe1"
+          ]
+        },
+        {
+          "dmxRange": [
+            72,
+            72
+          ],
+          "type": "ColorPreset",
+          "comment": "CTO 5600K",
+          "colors": [
+            "#ffefe1"
+          ]
+        },
+        {
+          "dmxRange": [
+            73,
+            80
+          ],
+          "type": "ColorPreset",
+          "comment": "CTO 5600K to CTB 7800K",
+          "colors": [
+            "#ffefe1",
+            "#e0e8ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            81,
+            81
+          ],
+          "type": "ColorPreset",
+          "comment": "CTB 7800K",
+          "colors": [
+            "#e0e8ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            82,
+            89
+          ],
+          "type": "ColorPreset",
+          "comment": "CTB 7800K to Deep Green",
+          "colors": [
+            "#e0e8ff",
+            "#008c50"
+          ]
+        },
+        {
+          "dmxRange": [
+            90,
+            90
+          ],
+          "type": "ColorPreset",
+          "comment": "Deep Green",
+          "colors": [
+            "#008c50"
+          ]
+        },
+        {
+          "dmxRange": [
+            91,
+            98
+          ],
+          "type": "ColorPreset",
+          "comment": "Deep Green to Pink",
+          "colors": [
+            "#008c50",
+            "#ff0080"
+          ]
+        },
+        {
+          "dmxRange": [
+            99,
+            99
+          ],
+          "type": "ColorPreset",
+          "comment": "Pink",
+          "colors": [
+            "#ff0080"
+          ]
+        },
+        {
+          "dmxRange": [
+            100,
+            107
+          ],
+          "type": "ColorPreset",
+          "comment": "Pink to Deep Orange",
+          "colors": [
+            "#ff0080",
+            "#ff3f00"
+          ]
+        },
+        {
+          "dmxRange": [
+            108,
+            108
+          ],
+          "type": "ColorPreset",
+          "comment": "Deep Orange",
+          "colors": [
+            "#ff3f00"
+          ]
+        },
+        {
+          "dmxRange": [
+            109,
+            116
+          ],
+          "type": "ColorPreset",
+          "comment": "Deep Orange to Light Orange",
+          "colors": [
+            "#ff3f00",
+            "#ff7f00"
+          ]
+        },
+        {
+          "dmxRange": [
+            117,
+            117
+          ],
+          "type": "ColorPreset",
+          "comment": "Light Orange",
+          "colors": [
+            "#ff7f00"
+          ]
+        },
+        {
+          "dmxRange": [
+            118,
+            125
+          ],
+          "type": "ColorPreset",
+          "comment": "Light Orange to Lime",
+          "colors": [
+            "#ff7f00",
+            "#7fff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            126,
+            126
+          ],
+          "type": "ColorPreset",
+          "comment": "Lime",
+          "colors": [
+            "#7fff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            127,
+            134
+          ],
+          "type": "ColorPreset",
+          "comment": "Lime to Deep Blue",
+          "colors": [
+            "#7fff00",
+            "#0000b4"
+          ]
+        },
+        {
+          "dmxRange": [
+            135,
+            135
+          ],
+          "type": "ColorPreset",
+          "comment": "Deep Blue",
+          "colors": [
+            "#0000b4"
+          ]
+        },
+        {
+          "dmxRange": [
+            136,
+            143
+          ],
+          "type": "ColorPreset",
+          "comment": "Deep Blue to CTO 2600K",
+          "colors": [
+            "#0000b4",
+            "#ffa34f"
+          ]
+        },
+        {
+          "dmxRange": [
+            144,
+            144
+          ],
+          "type": "ColorPreset",
+          "comment": "CTO 2600K",
+          "colors": [
+            "#ffa34f"
+          ]
+        },
+        {
+          "dmxRange": [
+            145,
+            152
+          ],
+          "type": "ColorPreset",
+          "comment": "CTO 2600K to Amber",
+          "colors": [
+            "#ffa34f",
+            "#ffbe55"
+          ]
+        },
+        {
+          "dmxRange": [
+            153,
+            153
+          ],
+          "type": "ColorPreset",
+          "comment": "Amber",
+          "colors": [
+            "#ffbe55"
+          ]
+        },
+        {
+          "dmxRange": [
+            154,
+            161
+          ],
+          "type": "ColorPreset",
+          "comment": "Amber to CTO 3200K",
+          "colors": [
+            "#ffbe55",
+            "#ffb87b"
+          ]
+        },
+        {
+          "dmxRange": [
+            162,
+            162
+          ],
+          "type": "ColorPreset",
+          "comment": "CTO 3200K",
+          "colors": [
+            "#ffb87b"
+          ]
+        },
+        {
+          "dmxRange": [
+            163,
+            170
+          ],
+          "type": "ColorPreset",
+          "comment": "CTO 3200K to Congo Blue",
+          "colors": [
+            "#ffb87b",
+            "#5000aa"
+          ]
+        },
+        {
+          "dmxRange": [
+            171,
+            171
+          ],
+          "type": "ColorPreset",
+          "comment": "Congo Blue",
+          "colors": [
+            "#5000aa"
+          ]
+        },
+        {
+          "dmxRange": [
+            172,
+            179
+          ],
+          "type": "ColorPreset",
+          "comment": "Congo Blue to White",
+          "colors": [
+            "#5000aa",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            180,
+            192
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            193,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            224,
+            224
+          ],
+          "type": "Effect",
+          "effectName": "Rotation off"
+        },
+        {
+          "dmxRange": [
+            225,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        }
+      ]
+    },
+    "Rotating Gobo Wheel": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "GOpen"
+        },
+        {
+          "dmxRange": [
+            6,
+            14
+          ],
+          "type": "Effect",
+          "effectName": "GOpen to GGobo01"
+        },
+        {
+          "dmxRange": [
+            15,
+            15
+          ],
+          "type": "Effect",
+          "effectName": "GGobo01"
+        },
+        {
+          "dmxRange": [
+            16,
+            24
+          ],
+          "type": "Effect",
+          "effectName": "GGobo01 to GGobo02"
+        },
+        {
+          "dmxRange": [
+            25,
+            25
+          ],
+          "type": "Effect",
+          "effectName": "GGobo02"
+        },
+        {
+          "dmxRange": [
+            26,
+            34
+          ],
+          "type": "Effect",
+          "effectName": "GGobo02 to GGobo03"
+        },
+        {
+          "dmxRange": [
+            35,
+            35
+          ],
+          "type": "Effect",
+          "effectName": "GGobo03"
+        },
+        {
+          "dmxRange": [
+            36,
+            44
+          ],
+          "type": "Effect",
+          "effectName": "GGobo03 to GGobo04"
+        },
+        {
+          "dmxRange": [
+            45,
+            45
+          ],
+          "type": "Effect",
+          "effectName": "GGobo04"
+        },
+        {
+          "dmxRange": [
+            46,
+            54
+          ],
+          "type": "Effect",
+          "effectName": "GGobo04 to GGobo05"
+        },
+        {
+          "dmxRange": [
+            55,
+            55
+          ],
+          "type": "Effect",
+          "effectName": "GGobo05"
+        },
+        {
+          "dmxRange": [
+            56,
+            64
+          ],
+          "type": "Effect",
+          "effectName": "GGobo05 to GGobo06"
+        },
+        {
+          "dmxRange": [
+            65,
+            65
+          ],
+          "type": "Effect",
+          "effectName": "GGobo06"
+        },
+        {
+          "dmxRange": [
+            66,
+            74
+          ],
+          "type": "Effect",
+          "effectName": "GGobo06 to GGobo07"
+        },
+        {
+          "dmxRange": [
+            75,
+            75
+          ],
+          "type": "Effect",
+          "effectName": "GGobo07"
+        },
+        {
+          "dmxRange": [
+            76,
+            84
+          ],
+          "type": "Effect",
+          "effectName": "GGobo07 to GGobo08"
+        },
+        {
+          "dmxRange": [
+            85,
+            85
+          ],
+          "type": "Effect",
+          "effectName": "GGobo08"
+        },
+        {
+          "dmxRange": [
+            86,
+            94
+          ],
+          "type": "Effect",
+          "effectName": "GGobo08 to GGobo09"
+        },
+        {
+          "dmxRange": [
+            95,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "GGobo09"
+        },
+        {
+          "dmxRange": [
+            96,
+            104
+          ],
+          "type": "Effect",
+          "effectName": "GGobo09 to GGobo10"
+        },
+        {
+          "dmxRange": [
+            105,
+            105
+          ],
+          "type": "Effect",
+          "effectName": "GGobo10"
+        },
+        {
+          "dmxRange": [
+            106,
+            114
+          ],
+          "type": "Effect",
+          "effectName": "GGobo10 to GGobo11"
+        },
+        {
+          "dmxRange": [
+            115,
+            115
+          ],
+          "type": "Effect",
+          "effectName": "GGobo11"
+        },
+        {
+          "dmxRange": [
+            116,
+            124
+          ],
+          "type": "Effect",
+          "effectName": "GGobo11 to GGobo12"
+        },
+        {
+          "dmxRange": [
+            125,
+            125
+          ],
+          "type": "Effect",
+          "effectName": "GGobo12"
+        },
+        {
+          "dmxRange": [
+            126,
+            134
+          ],
+          "type": "Effect",
+          "effectName": "GGobo12 to GOpen"
+        },
+        {
+          "dmxRange": [
+            135,
+            139
+          ],
+          "type": "Effect",
+          "effectName": "GOpen"
+        },
+        {
+          "dmxRange": [
+            140,
+            143
+          ],
+          "type": "Effect",
+          "effectName": "GGobo01 Shake"
+        },
+        {
+          "dmxRange": [
+            144,
+            147
+          ],
+          "type": "Effect",
+          "effectName": "GGobo02 Shake"
+        },
+        {
+          "dmxRange": [
+            148,
+            151
+          ],
+          "type": "Effect",
+          "effectName": "GGobo03 Shake"
+        },
+        {
+          "dmxRange": [
+            152,
+            155
+          ],
+          "type": "Effect",
+          "effectName": "GGobo04 Shake"
+        },
+        {
+          "dmxRange": [
+            156,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "GGobo05 Shake"
+        },
+        {
+          "dmxRange": [
+            160,
+            163
+          ],
+          "type": "Effect",
+          "effectName": "GGobo06 Shake"
+        },
+        {
+          "dmxRange": [
+            164,
+            167
+          ],
+          "type": "Effect",
+          "effectName": "GGobo07 Shake"
+        },
+        {
+          "dmxRange": [
+            168,
+            171
+          ],
+          "type": "Effect",
+          "effectName": "GGobo08 Shake"
+        },
+        {
+          "dmxRange": [
+            172,
+            175
+          ],
+          "type": "Effect",
+          "effectName": "GGobo09 Shake"
+        },
+        {
+          "dmxRange": [
+            176,
+            179
+          ],
+          "type": "Effect",
+          "effectName": "GGobo10 Shake"
+        },
+        {
+          "dmxRange": [
+            180,
+            183
+          ],
+          "type": "Effect",
+          "effectName": "GGobo11 Shake"
+        },
+        {
+          "dmxRange": [
+            184,
+            187
+          ],
+          "type": "Effect",
+          "effectName": "GGobo12 Shake"
+        },
+        {
+          "dmxRange": [
+            188,
+            192
+          ],
+          "type": "Effect",
+          "effectName": "GOpen"
+        },
+        {
+          "dmxRange": [
+            193,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            224,
+            224
+          ],
+          "type": "Effect",
+          "effectName": "Rotation off"
+        },
+        {
+          "dmxRange": [
+            225,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        }
+      ]
+    },
+    "Gobo Rotation": {
+      "fineChannelAliases": [
+        "Gobo Rotation fine"
+      ],
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            128
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Index"
+        },
+        {
+          "dmxRange": [
+            129,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            192,
+            192
+          ],
+          "type": "Effect",
+          "effectName": "Rotation off"
+        },
+        {
+          "dmxRange": [
+            193,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        }
+      ]
+    },
+    "Static Gobo Wheel": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "GOpen"
+        },
+        {
+          "dmxRange": [
+            6,
+            6
+          ],
+          "type": "Effect",
+          "effectName": "GGobo01"
+        },
+        {
+          "dmxRange": [
+            7,
+            11
+          ],
+          "type": "Effect",
+          "effectName": "GGobo01 to GGobo02"
+        },
+        {
+          "dmxRange": [
+            12,
+            12
+          ],
+          "type": "Effect",
+          "effectName": "GGobo02"
+        },
+        {
+          "dmxRange": [
+            13,
+            17
+          ],
+          "type": "Effect",
+          "effectName": "GGobo02 to GGobo03"
+        },
+        {
+          "dmxRange": [
+            18,
+            18
+          ],
+          "type": "Effect",
+          "effectName": "GGobo03"
+        },
+        {
+          "dmxRange": [
+            19,
+            23
+          ],
+          "type": "Effect",
+          "effectName": "GGobo03 to GGobo04"
+        },
+        {
+          "dmxRange": [
+            24,
+            24
+          ],
+          "type": "Effect",
+          "effectName": "GGobo04"
+        },
+        {
+          "dmxRange": [
+            25,
+            29
+          ],
+          "type": "Effect",
+          "effectName": "GGobo04 to GGobo05"
+        },
+        {
+          "dmxRange": [
+            30,
+            30
+          ],
+          "type": "Effect",
+          "effectName": "GGobo05"
+        },
+        {
+          "dmxRange": [
+            31,
+            35
+          ],
+          "type": "Effect",
+          "effectName": "GGobo05 to GGobo06"
+        },
+        {
+          "dmxRange": [
+            36,
+            36
+          ],
+          "type": "Effect",
+          "effectName": "GGobo06"
+        },
+        {
+          "dmxRange": [
+            37,
+            41
+          ],
+          "type": "Effect",
+          "effectName": "GGobo06 to GGobo07"
+        },
+        {
+          "dmxRange": [
+            42,
+            42
+          ],
+          "type": "Effect",
+          "effectName": "GGobo07"
+        },
+        {
+          "dmxRange": [
+            43,
+            47
+          ],
+          "type": "Effect",
+          "effectName": "GGobo07 to GGobo08"
+        },
+        {
+          "dmxRange": [
+            48,
+            48
+          ],
+          "type": "Effect",
+          "effectName": "GGobo08"
+        },
+        {
+          "dmxRange": [
+            49,
+            53
+          ],
+          "type": "Effect",
+          "effectName": "GGobo08 to GGobo09"
+        },
+        {
+          "dmxRange": [
+            54,
+            54
+          ],
+          "type": "Effect",
+          "effectName": "GGobo09"
+        },
+        {
+          "dmxRange": [
+            55,
+            59
+          ],
+          "type": "Effect",
+          "effectName": "GGobo09 to GGobo10"
+        },
+        {
+          "dmxRange": [
+            60,
+            60
+          ],
+          "type": "Effect",
+          "effectName": "GGobo10"
+        },
+        {
+          "dmxRange": [
+            61,
+            65
+          ],
+          "type": "Effect",
+          "effectName": "GGobo10 to GGobo11"
+        },
+        {
+          "dmxRange": [
+            66,
+            66
+          ],
+          "type": "Effect",
+          "effectName": "GGobo11"
+        },
+        {
+          "dmxRange": [
+            67,
+            71
+          ],
+          "type": "Effect",
+          "effectName": "GGobo11 to GGobo12"
+        },
+        {
+          "dmxRange": [
+            72,
+            72
+          ],
+          "type": "Effect",
+          "effectName": "GGobo12"
+        },
+        {
+          "dmxRange": [
+            73,
+            77
+          ],
+          "type": "Effect",
+          "effectName": "GGobo12 to GGobo13"
+        },
+        {
+          "dmxRange": [
+            78,
+            78
+          ],
+          "type": "Effect",
+          "effectName": "GGobo13"
+        },
+        {
+          "dmxRange": [
+            79,
+            83
+          ],
+          "type": "Effect",
+          "effectName": "GGobo13 to GGobo14"
+        },
+        {
+          "dmxRange": [
+            84,
+            84
+          ],
+          "type": "Effect",
+          "effectName": "GGobo14"
+        },
+        {
+          "dmxRange": [
+            85,
+            89
+          ],
+          "type": "Effect",
+          "effectName": "GGobo14 to GGobo15"
+        },
+        {
+          "dmxRange": [
+            90,
+            90
+          ],
+          "type": "Effect",
+          "effectName": "GGobo15"
+        },
+        {
+          "dmxRange": [
+            91,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "GGobo15 to GGobo16"
+        },
+        {
+          "dmxRange": [
+            96,
+            96
+          ],
+          "type": "Effect",
+          "effectName": "GGobo16"
+        },
+        {
+          "dmxRange": [
+            97,
+            101
+          ],
+          "type": "Effect",
+          "effectName": "GGobo16 to GGobo17"
+        },
+        {
+          "dmxRange": [
+            102,
+            102
+          ],
+          "type": "Effect",
+          "effectName": "GGobo17"
+        },
+        {
+          "dmxRange": [
+            103,
+            107
+          ],
+          "type": "Effect",
+          "effectName": "GGobo17 to GGobo18"
+        },
+        {
+          "dmxRange": [
+            108,
+            108
+          ],
+          "type": "Effect",
+          "effectName": "GGobo18"
+        },
+        {
+          "dmxRange": [
+            109,
+            113
+          ],
+          "type": "Effect",
+          "effectName": "GGobo18 to GGobo19"
+        },
+        {
+          "dmxRange": [
+            114,
+            114
+          ],
+          "type": "Effect",
+          "effectName": "GGobo19"
+        },
+        {
+          "dmxRange": [
+            115,
+            119
+          ],
+          "type": "Effect",
+          "effectName": "GGobo19 to GOpen"
+        },
+        {
+          "dmxRange": [
+            120,
+            131
+          ],
+          "type": "Effect",
+          "effectName": "GOpen"
+        },
+        {
+          "dmxRange": [
+            132,
+            134
+          ],
+          "type": "Effect",
+          "effectName": "GGobo01 Shake"
+        },
+        {
+          "dmxRange": [
+            135,
+            137
+          ],
+          "type": "Effect",
+          "effectName": "GGobo02 Shake"
+        },
+        {
+          "dmxRange": [
+            138,
+            140
+          ],
+          "type": "Effect",
+          "effectName": "GGobo03 Shake"
+        },
+        {
+          "dmxRange": [
+            141,
+            143
+          ],
+          "type": "Effect",
+          "effectName": "GGobo04 Shake"
+        },
+        {
+          "dmxRange": [
+            144,
+            146
+          ],
+          "type": "Effect",
+          "effectName": "GGobo05 Shake"
+        },
+        {
+          "dmxRange": [
+            147,
+            149
+          ],
+          "type": "Effect",
+          "effectName": "GGobo06 Shake"
+        },
+        {
+          "dmxRange": [
+            150,
+            152
+          ],
+          "type": "Effect",
+          "effectName": "GGobo07 Shake"
+        },
+        {
+          "dmxRange": [
+            153,
+            155
+          ],
+          "type": "Effect",
+          "effectName": "GGobo08 Shake"
+        },
+        {
+          "dmxRange": [
+            156,
+            158
+          ],
+          "type": "Effect",
+          "effectName": "GGobo09 Shake"
+        },
+        {
+          "dmxRange": [
+            159,
+            161
+          ],
+          "type": "Effect",
+          "effectName": "GGobo10 Shake"
+        },
+        {
+          "dmxRange": [
+            162,
+            164
+          ],
+          "type": "Effect",
+          "effectName": "GGobo11 Shake"
+        },
+        {
+          "dmxRange": [
+            165,
+            167
+          ],
+          "type": "Effect",
+          "effectName": "GGobo12 Shake"
+        },
+        {
+          "dmxRange": [
+            168,
+            170
+          ],
+          "type": "Effect",
+          "effectName": "GGobo13 Shake"
+        },
+        {
+          "dmxRange": [
+            171,
+            173
+          ],
+          "type": "Effect",
+          "effectName": "GGobo14 Shake"
+        },
+        {
+          "dmxRange": [
+            174,
+            176
+          ],
+          "type": "Effect",
+          "effectName": "GGobo15 Shake"
+        },
+        {
+          "dmxRange": [
+            177,
+            179
+          ],
+          "type": "Effect",
+          "effectName": "GGobo16 Shake"
+        },
+        {
+          "dmxRange": [
+            180,
+            182
+          ],
+          "type": "Effect",
+          "effectName": "GGobo17 Shake"
+        },
+        {
+          "dmxRange": [
+            183,
+            185
+          ],
+          "type": "Effect",
+          "effectName": "GGobo18 Shake"
+        },
+        {
+          "dmxRange": [
+            186,
+            188
+          ],
+          "type": "Effect",
+          "effectName": "GGobo19 Shake"
+        },
+        {
+          "dmxRange": [
+            189,
+            192
+          ],
+          "type": "Effect",
+          "effectName": "GOpen"
+        },
+        {
+          "dmxRange": [
+            193,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            224,
+            224
+          ],
+          "type": "Effect",
+          "effectName": "Rotation off"
+        },
+        {
+          "dmxRange": [
+            225,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        }
+      ]
+    },
+    "Zoom": {
+      "fineChannelAliases": [
+        "Zoom fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom"
+      }
+    },
+    "Focus": {
+      "fineChannelAliases": [
+        "Focus fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Effect",
+        "effectName": "Focus"
+      }
+    },
+    "Effect Wheel 1": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "No prism"
+        },
+        {
+          "dmxRange": [
+            6,
+            55
+          ],
+          "type": "Effect",
+          "effectName": "Prism 5F"
+        },
+        {
+          "dmxRange": [
+            56,
+            105
+          ],
+          "type": "Effect",
+          "effectName": "Prism 8F"
+        },
+        {
+          "dmxRange": [
+            106,
+            155
+          ],
+          "type": "Effect",
+          "effectName": "Prism 2F"
+        },
+        {
+          "dmxRange": [
+            156,
+            205
+          ],
+          "type": "Effect",
+          "effectName": "Prism 4FL"
+        },
+        {
+          "dmxRange": [
+            206,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Prism 6FL"
+        }
+      ]
+    },
+    "Effect Wheel 1 Rotation": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            128
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Index"
+        },
+        {
+          "dmxRange": [
+            129,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            192,
+            192
+          ],
+          "type": "Effect",
+          "effectName": "Rotation off"
+        },
+        {
+          "dmxRange": [
+            193,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        }
+      ]
+    },
+    "Effect Wheel 2": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "No prism"
+        },
+        {
+          "dmxRange": [
+            6,
+            55
+          ],
+          "type": "Effect",
+          "effectName": "Prism 4FC"
+        },
+        {
+          "dmxRange": [
+            56,
+            105
+          ],
+          "type": "Effect",
+          "effectName": "Ovalizer"
+        },
+        {
+          "dmxRange": [
+            106,
+            155
+          ],
+          "type": "Effect",
+          "effectName": "Light Frost"
+        },
+        {
+          "dmxRange": [
+            156,
+            205
+          ],
+          "type": "Effect",
+          "effectName": "Medium Frost"
+        },
+        {
+          "dmxRange": [
+            206,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Heavy Frost"
+        }
+      ]
+    },
+    "Effect Wheel 2 Rotation": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            128
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Index"
+        },
+        {
+          "dmxRange": [
+            129,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            192,
+            192
+          ],
+          "type": "Effect",
+          "effectName": "Rotation off"
+        },
+        {
+          "dmxRange": [
+            193,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        }
+      ]
+    },
+    "Animation Wheel": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Animation Wheel Insertion"
+        }
+      ]
+    },
+    "Animation Wheel Rotation": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            128
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Index"
+        },
+        {
+          "dmxRange": [
+            129,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            192,
+            192
+          ],
+          "type": "Effect",
+          "effectName": "Rotation off"
+        },
+        {
+          "dmxRange": [
+            193,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        }
+      ]
+    },
+    "Blackout Zone": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "Blackout Zone Deactived"
+        },
+        {
+          "dmxRange": [
+            6,
+            46
+          ],
+          "type": "Effect",
+          "effectName": "Save Position 01"
+        },
+        {
+          "dmxRange": [
+            47,
+            87
+          ],
+          "type": "Effect",
+          "effectName": "Save Position 02"
+        },
+        {
+          "dmxRange": [
+            88,
+            108
+          ],
+          "type": "Effect",
+          "effectName": "Save Position 03"
+        },
+        {
+          "dmxRange": [
+            109,
+            129
+          ],
+          "type": "Effect",
+          "effectName": "Save Position 04"
+        },
+        {
+          "dmxRange": [
+            130,
+            150
+          ],
+          "type": "Effect",
+          "effectName": "Save Positions to Zone A"
+        },
+        {
+          "dmxRange": [
+            151,
+            171
+          ],
+          "type": "Effect",
+          "effectName": "Save Positions to Zone B"
+        },
+        {
+          "dmxRange": [
+            172,
+            192
+          ],
+          "type": "Effect",
+          "effectName": "Save Positions to Zone C"
+        },
+        {
+          "dmxRange": [
+            193,
+            213
+          ],
+          "type": "Effect",
+          "effectName": "Blackout Zone A Active"
+        },
+        {
+          "dmxRange": [
+            214,
+            234
+          ],
+          "type": "Effect",
+          "effectName": "Blackout Zone B Active"
+        },
+        {
+          "dmxRange": [
+            235,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Blackout Zone C Active"
+        }
+      ]
+    },
+    "Device Settings": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            3
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            4,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "Enable Savings BO Zone"
+        },
+        {
+          "dmxRange": [
+            6,
+            7
+          ],
+          "type": "Effect",
+          "effectName": "Blackout while moving"
+        },
+        {
+          "dmxRange": [
+            8,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "Blackout while moving Off"
+        },
+        {
+          "dmxRange": [
+            10,
+            11
+          ],
+          "type": "Effect",
+          "effectName": "Blackout while wheel changing"
+        },
+        {
+          "dmxRange": [
+            12,
+            13
+          ],
+          "type": "Effect",
+          "effectName": "Blackout while wheel changing Off"
+        },
+        {
+          "dmxRange": [
+            14,
+            15
+          ],
+          "type": "Effect",
+          "effectName": "Sun Protection On"
+        },
+        {
+          "dmxRange": [
+            16,
+            17
+          ],
+          "type": "Effect",
+          "effectName": "Sun Protection Off"
+        },
+        {
+          "dmxRange": [
+            18,
+            19
+          ],
+          "type": "Effect",
+          "effectName": "Sleep Mode On"
+        },
+        {
+          "dmxRange": [
+            20,
+            21
+          ],
+          "type": "Effect",
+          "effectName": "Sleep Mode Off"
+        },
+        {
+          "dmxRange": [
+            22,
+            24
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            25,
+            25
+          ],
+          "type": "Effect",
+          "effectName": "Record User Scene 01"
+        },
+        {
+          "dmxRange": [
+            26,
+            26
+          ],
+          "type": "Effect",
+          "effectName": "Record User Scene 02"
+        },
+        {
+          "dmxRange": [
+            27,
+            27
+          ],
+          "type": "Effect",
+          "effectName": "Record User Scene 03"
+        },
+        {
+          "dmxRange": [
+            28,
+            28
+          ],
+          "type": "Effect",
+          "effectName": "Record User Scene 04"
+        },
+        {
+          "dmxRange": [
+            29,
+            29
+          ],
+          "type": "Effect",
+          "effectName": "Record User Scene 05"
+        },
+        {
+          "dmxRange": [
+            30,
+            30
+          ],
+          "type": "Effect",
+          "effectName": "Record User Scene 06"
+        },
+        {
+          "dmxRange": [
+            31,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "Record User Scene 07"
+        },
+        {
+          "dmxRange": [
+            32,
+            32
+          ],
+          "type": "Effect",
+          "effectName": "Record User Scene 08"
+        },
+        {
+          "dmxRange": [
+            33,
+            41
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            42,
+            43
+          ],
+          "type": "Effect",
+          "effectName": "Invert Pan On"
+        },
+        {
+          "dmxRange": [
+            44,
+            45
+          ],
+          "type": "Effect",
+          "effectName": "Invert Pan Off"
+        },
+        {
+          "dmxRange": [
+            46,
+            47
+          ],
+          "type": "Effect",
+          "effectName": "Invert Tilt On"
+        },
+        {
+          "dmxRange": [
+            48,
+            49
+          ],
+          "type": "Effect",
+          "effectName": "Invert Tilt Off"
+        },
+        {
+          "dmxRange": [
+            50,
+            51
+          ],
+          "type": "Effect",
+          "effectName": "Pan Angle 540 Degrees"
+        },
+        {
+          "dmxRange": [
+            52,
+            53
+          ],
+          "type": "Effect",
+          "effectName": "Pan Angle 630 Degrees"
+        },
+        {
+          "dmxRange": [
+            54,
+            73
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            74,
+            75
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Response LED"
+        },
+        {
+          "dmxRange": [
+            76,
+            77
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Response Halogen"
+        },
+        {
+          "dmxRange": [
+            78,
+            93
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            94,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Silent Movement On"
+        },
+        {
+          "dmxRange": [
+            96,
+            97
+          ],
+          "type": "Effect",
+          "effectName": "Silent Movement Off"
+        },
+        {
+          "dmxRange": [
+            98,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Fan Auto"
+        },
+        {
+          "dmxRange": [
+            100,
+            101
+          ],
+          "type": "Effect",
+          "effectName": "Fan Off"
+        },
+        {
+          "dmxRange": [
+            102,
+            103
+          ],
+          "type": "Effect",
+          "effectName": "Fan Constant Low"
+        },
+        {
+          "dmxRange": [
+            104,
+            105
+          ],
+          "type": "Effect",
+          "effectName": "Fan Constant Medium"
+        },
+        {
+          "dmxRange": [
+            106,
+            107
+          ],
+          "type": "Effect",
+          "effectName": "Fan Constant High"
+        },
+        {
+          "dmxRange": [
+            108,
+            119
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            120,
+            121
+          ],
+          "type": "Effect",
+          "effectName": "PWM 01"
+        },
+        {
+          "dmxRange": [
+            122,
+            123
+          ],
+          "type": "Effect",
+          "effectName": "PWM 02"
+        },
+        {
+          "dmxRange": [
+            124,
+            125
+          ],
+          "type": "Effect",
+          "effectName": "PWM 03"
+        },
+        {
+          "dmxRange": [
+            126,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "PWM 04"
+        },
+        {
+          "dmxRange": [
+            128,
+            129
+          ],
+          "type": "Effect",
+          "effectName": "PWM 05"
+        },
+        {
+          "dmxRange": [
+            130,
+            131
+          ],
+          "type": "Effect",
+          "effectName": "PWM 06"
+        },
+        {
+          "dmxRange": [
+            132,
+            139
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            140,
+            141
+          ],
+          "type": "Effect",
+          "effectName": "Display Always On"
+        },
+        {
+          "dmxRange": [
+            142,
+            143
+          ],
+          "type": "Effect",
+          "effectName": "Display Off after 20s"
+        },
+        {
+          "dmxRange": [
+            144,
+            147
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            148,
+            149
+          ],
+          "type": "Effect",
+          "effectName": "Color Wheel Snap"
+        },
+        {
+          "dmxRange": [
+            150,
+            151
+          ],
+          "type": "Effect",
+          "effectName": "Color Wheel Scroll"
+        },
+        {
+          "dmxRange": [
+            152,
+            153
+          ],
+          "type": "Effect",
+          "effectName": "Gobo Wheel Snap"
+        },
+        {
+          "dmxRange": [
+            154,
+            155
+          ],
+          "type": "Effect",
+          "effectName": "Gobo Wheel Scroll"
+        },
+        {
+          "dmxRange": [
+            156,
+            163
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            164,
+            165
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Curve Linear"
+        },
+        {
+          "dmxRange": [
+            166,
+            167
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Curve Exponential"
+        },
+        {
+          "dmxRange": [
+            168,
+            169
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Curve Logarithmic"
+        },
+        {
+          "dmxRange": [
+            170,
+            171
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer Curve S-Curve"
+        },
+        {
+          "dmxRange": [
+            172,
+            209
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            210,
+            211
+          ],
+          "type": "Effect",
+          "effectName": "Color Wheel Shortest Way"
+        },
+        {
+          "dmxRange": [
+            212,
+            213
+          ],
+          "type": "Effect",
+          "effectName": "Color Wheel Clockwise"
+        },
+        {
+          "dmxRange": [
+            214,
+            215
+          ],
+          "type": "Effect",
+          "effectName": "Gobo Wheel Shortest Way"
+        },
+        {
+          "dmxRange": [
+            216,
+            217
+          ],
+          "type": "Effect",
+          "effectName": "Gobo Wheel Clockwise"
+        },
+        {
+          "dmxRange": [
+            218,
+            221
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            222,
+            223
+          ],
+          "type": "Maintenance",
+          "comment": "Reset Pan/Tilt "
+        },
+        {
+          "dmxRange": [
+            224,
+            233
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            234,
+            235
+          ],
+          "type": "Maintenance",
+          "comment": "Reset Head"
+        },
+        {
+          "dmxRange": [
+            236,
+            237
+          ],
+          "type": "Maintenance",
+          "comment": "Reset All"
+        },
+        {
+          "dmxRange": [
+            238,
+            239
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            240,
+            241
+          ],
+          "type": "Effect",
+          "effectName": "Load Factory Defaults"
+        },
+        {
+          "dmxRange": [
+            242,
+            243
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            244,
+            245
+          ],
+          "type": "Effect",
+          "effectName": "Load User Default A"
+        },
+        {
+          "dmxRange": [
+            246,
+            247
+          ],
+          "type": "Effect",
+          "effectName": "Load User Default B"
+        },
+        {
+          "dmxRange": [
+            248,
+            249
+          ],
+          "type": "Effect",
+          "effectName": "Load User Default C"
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "24-channel",
+      "shortName": "24ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Dimmer",
+        "Strobe Functions",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Rotation",
+        "Static Gobo Wheel",
+        "Zoom",
+        "Focus",
+        "Effect Wheel 1",
+        "Effect Wheel 1 Rotation",
+        "Effect Wheel 2",
+        "Effect Wheel 2 Rotation",
+        "Animation Wheel",
+        "Animation Wheel Rotation",
+        "Blackout Zone",
+        "Device Settings"
+      ]
+    },
+    {
+      "name": "27-channel",
+      "shortName": "27ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe Functions",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Rotation",
+        "Gobo Rotation fine",
+        "Static Gobo Wheel",
+        "Zoom",
+        "Focus",
+        "Focus fine",
+        "Effect Wheel 1",
+        "Effect Wheel 1 Rotation",
+        "Effect Wheel 2",
+        "Effect Wheel 2 Rotation",
+        "Animation Wheel",
+        "Animation Wheel Rotation",
+        "Blackout Zone",
+        "Device Settings"
+      ]
+    },
+    {
+      "name": "33-channel",
+      "shortName": "33ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe Functions",
+        "Cyan",
+        "Cyan fine",
+        "Magenta",
+        "Magenta fine",
+        "Yellow",
+        "Yellow fine",
+        "CTO",
+        "CTO fine",
+        "Color Wheel",
+        "Color Wheel fine",
+        "Rotating Gobo Wheel",
+        "Gobo Rotation",
+        "Gobo Rotation fine",
+        "Static Gobo Wheel",
+        "Zoom",
+        "Zoom fine",
+        "Focus",
+        "Focus fine",
+        "Effect Wheel 1",
+        "Effect Wheel 1 Rotation",
+        "Effect Wheel 2",
+        "Effect Wheel 2 Rotation",
+        "Animation Wheel",
+        "Animation Wheel Rotation",
+        "Blackout Zone",
+        "Device Settings"
+      ]
+    }
+  ]
+}

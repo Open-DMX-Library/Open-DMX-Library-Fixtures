@@ -1,0 +1,303 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "MiniSpider FX 8x3 RGBW",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Fun Generation"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 35,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        3,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Tilt 1": {
+      "fineChannelAliases": [
+        "Tilt 1 fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt 2": {
+      "fineChannelAliases": [
+        "Tilt 2 fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Motor Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            10,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Auto Mode/Reset/Sound Control": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            139
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            140,
+            229
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode"
+        },
+        {
+          "dmxRange": [
+            230,
+            233
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            234,
+            236
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        },
+        {
+          "dmxRange": [
+            237,
+            249
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Control",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Speed/Sensitivity": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "Strobe (2)": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "No Stroboscope"
+        },
+        {
+          "dmxRange": [
+            10,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Red1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red1"
+      }
+    },
+    "Green1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green1"
+      }
+    },
+    "Blue1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue1"
+      }
+    },
+    "White1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White1"
+      }
+    },
+    "Red2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red2"
+      }
+    },
+    "Green2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green2"
+      }
+    },
+    "Blue2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue2"
+      }
+    },
+    "White2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White2"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "7-channel",
+      "shortName": "7ch",
+      "channels": [
+        "Tilt 1",
+        "Tilt 2",
+        "Motor Speed",
+        "Dimmer",
+        "Strobe",
+        "Auto Mode/Reset/Sound Control",
+        "Speed/Sensitivity"
+      ]
+    },
+    {
+      "name": "11-channel",
+      "shortName": "11ch",
+      "channels": [
+        "Tilt 1",
+        "Tilt 2",
+        "Motor Speed",
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Auto Mode/Reset/Sound Control",
+        "Speed/Sensitivity"
+      ]
+    },
+    {
+      "name": "17-channel",
+      "shortName": "17ch",
+      "channels": [
+        "Tilt 1",
+        "Tilt 1 fine",
+        "Tilt 2",
+        "Tilt 2 fine",
+        "Motor Speed",
+        "Dimmer",
+        "Strobe (2)",
+        "Red1",
+        "Green1",
+        "Blue1",
+        "White1",
+        "Red2",
+        "Green2",
+        "Blue2",
+        "White2",
+        "Auto Mode/Reset/Sound Control",
+        "Speed/Sensitivity"
+      ]
+    }
+  ]
+}

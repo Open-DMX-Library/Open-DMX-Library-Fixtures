@@ -1,0 +1,915 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Comet Sip LED - 1000W LED Moving Strobe Light",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      350,
+      370,
+      180
+    ],
+    "power": 1000,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Beam Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Beam Mode": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "No Strobe"
+        },
+        {
+          "dmxRange": [
+            6,
+            42
+          ],
+          "type": "Effect",
+          "effectName": "Strobe Mode 01"
+        },
+        {
+          "dmxRange": [
+            43,
+            85
+          ],
+          "type": "Effect",
+          "effectName": "Strobe Mode 02"
+        },
+        {
+          "dmxRange": [
+            86,
+            128
+          ],
+          "type": "Effect",
+          "effectName": "Strobe Mode 03"
+        },
+        {
+          "dmxRange": [
+            129,
+            171
+          ],
+          "type": "Effect",
+          "effectName": "Strobe Mode 04"
+        },
+        {
+          "dmxRange": [
+            172,
+            214
+          ],
+          "type": "Effect",
+          "effectName": "Strobe Mode 05"
+        },
+        {
+          "dmxRange": [
+            215,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Strobe Mode 06"
+        }
+      ]
+    },
+    "Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Plate Red"
+      }
+    },
+    "Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Plate Green"
+      }
+    },
+    "Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Plate Blue"
+      }
+    },
+    "Plate Strobe": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            10,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Beam Duration": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Beam Duration"
+      }
+    },
+    "Beam Macro": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "Effect",
+          "effectName": "Tube Macro Off"
+        },
+        {
+          "dmxRange": [
+            16,
+            57
+          ],
+          "type": "Effect",
+          "effectName": "Tube Macro 01"
+        },
+        {
+          "dmxRange": [
+            58,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Tube Macro 02"
+        },
+        {
+          "dmxRange": [
+            100,
+            141
+          ],
+          "type": "Effect",
+          "effectName": "Tube Macro 03"
+        },
+        {
+          "dmxRange": [
+            142,
+            183
+          ],
+          "type": "Effect",
+          "effectName": "Tube Macro 04"
+        },
+        {
+          "dmxRange": [
+            184,
+            225
+          ],
+          "type": "Effect",
+          "effectName": "Tube Macro 05"
+        },
+        {
+          "dmxRange": [
+            226,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Tube Macro 06"
+        }
+      ]
+    },
+    "Plate Macro": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            4
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro Off"
+        },
+        {
+          "dmxRange": [
+            5,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 01"
+        },
+        {
+          "dmxRange": [
+            10,
+            14
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 02"
+        },
+        {
+          "dmxRange": [
+            15,
+            19
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 03"
+        },
+        {
+          "dmxRange": [
+            20,
+            24
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 04"
+        },
+        {
+          "dmxRange": [
+            25,
+            29
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 05"
+        },
+        {
+          "dmxRange": [
+            30,
+            34
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 06"
+        },
+        {
+          "dmxRange": [
+            35,
+            39
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 07"
+        },
+        {
+          "dmxRange": [
+            40,
+            44
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 08"
+        },
+        {
+          "dmxRange": [
+            45,
+            49
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 09"
+        },
+        {
+          "dmxRange": [
+            50,
+            54
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 10"
+        },
+        {
+          "dmxRange": [
+            55,
+            59
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 11"
+        },
+        {
+          "dmxRange": [
+            60,
+            64
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 12"
+        },
+        {
+          "dmxRange": [
+            65,
+            69
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 13"
+        },
+        {
+          "dmxRange": [
+            70,
+            74
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 14"
+        },
+        {
+          "dmxRange": [
+            75,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 15"
+        },
+        {
+          "dmxRange": [
+            80,
+            84
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 16"
+        },
+        {
+          "dmxRange": [
+            85,
+            89
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 17"
+        },
+        {
+          "dmxRange": [
+            90,
+            94
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 18"
+        },
+        {
+          "dmxRange": [
+            95,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 19"
+        },
+        {
+          "dmxRange": [
+            100,
+            104
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 20"
+        },
+        {
+          "dmxRange": [
+            105,
+            109
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 21"
+        },
+        {
+          "dmxRange": [
+            110,
+            114
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 22"
+        },
+        {
+          "dmxRange": [
+            115,
+            119
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 23"
+        },
+        {
+          "dmxRange": [
+            120,
+            124
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 24"
+        },
+        {
+          "dmxRange": [
+            125,
+            129
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 25"
+        },
+        {
+          "dmxRange": [
+            130,
+            134
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 26"
+        },
+        {
+          "dmxRange": [
+            135,
+            139
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 27"
+        },
+        {
+          "dmxRange": [
+            140,
+            144
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 28"
+        },
+        {
+          "dmxRange": [
+            145,
+            149
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 29"
+        },
+        {
+          "dmxRange": [
+            150,
+            154
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 30"
+        },
+        {
+          "dmxRange": [
+            155,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 31"
+        },
+        {
+          "dmxRange": [
+            160,
+            164
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 32"
+        },
+        {
+          "dmxRange": [
+            165,
+            169
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 33"
+        },
+        {
+          "dmxRange": [
+            170,
+            174
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 34"
+        },
+        {
+          "dmxRange": [
+            175,
+            179
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 35"
+        },
+        {
+          "dmxRange": [
+            180,
+            184
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 36"
+        },
+        {
+          "dmxRange": [
+            185,
+            189
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 37"
+        },
+        {
+          "dmxRange": [
+            190,
+            194
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 38"
+        },
+        {
+          "dmxRange": [
+            195,
+            199
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 39"
+        },
+        {
+          "dmxRange": [
+            200,
+            204
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 40"
+        },
+        {
+          "dmxRange": [
+            205,
+            209
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 41"
+        },
+        {
+          "dmxRange": [
+            210,
+            214
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 42"
+        },
+        {
+          "dmxRange": [
+            215,
+            219
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 43"
+        },
+        {
+          "dmxRange": [
+            220,
+            224
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 44"
+        },
+        {
+          "dmxRange": [
+            225,
+            229
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 45"
+        },
+        {
+          "dmxRange": [
+            230,
+            234
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 46"
+        },
+        {
+          "dmxRange": [
+            235,
+            239
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 47"
+        },
+        {
+          "dmxRange": [
+            240,
+            244
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 48"
+        },
+        {
+          "dmxRange": [
+            245,
+            249
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 49"
+        },
+        {
+          "dmxRange": [
+            250,
+            254
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 50"
+        },
+        {
+          "dmxRange": [
+            255,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Plate Macro 51"
+        }
+      ]
+    },
+    "Plate Macro Color": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Plate Macro Color"
+      }
+    },
+    "Plate Macro Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Reserved": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Reserved"
+      }
+    },
+    "Beam Pixel 1": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Beam Pixel 2": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Beam Pixel 3": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Beam Pixel 4": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Plate Red 1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Plate Red 1"
+      }
+    },
+    "Plate Green 1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Plate Green 1"
+      }
+    },
+    "Plate Blue 1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Plate Blue 1"
+      }
+    },
+    "Plate Red 2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Plate Red 2"
+      }
+    },
+    "Plate Green 2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Plate Green 2"
+      }
+    },
+    "Plate Blue 2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Plate Blue 2"
+      }
+    },
+    "Plate Red 3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Plate Red 3"
+      }
+    },
+    "Plate Green 3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Plate Green 3"
+      }
+    },
+    "Plate Blue 3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Plate Blue 3"
+      }
+    },
+    "Plate Red 4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Plate Red 4"
+      }
+    },
+    "Plate Green 4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Plate Green 4"
+      }
+    },
+    "Plate Blue 4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Plate Blue 4"
+      }
+    },
+    "Plate Red 5": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Plate Red 5"
+      }
+    },
+    "Plate Green 5": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Plate Green 5"
+      }
+    },
+    "Plate Blue 5": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Plate Blue 5"
+      }
+    },
+    "Plate Red 6": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Plate Red 6"
+      }
+    },
+    "Plate Green 6": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Plate Green 6"
+      }
+    },
+    "Plate Blue 6": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Plate Blue 6"
+      }
+    },
+    "Plate Red 7": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Plate Red 7"
+      }
+    },
+    "Plate Green 7": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Plate Green 7"
+      }
+    },
+    "Plate Blue 7": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Plate Blue 7"
+      }
+    },
+    "Plate Red 8": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Plate Red 8"
+      }
+    },
+    "Plate Green 8": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Plate Green 8"
+      }
+    },
+    "Plate Blue 8": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Plate Blue 8"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "7-channel",
+      "shortName": "7ch",
+      "channels": [
+        "Tilt",
+        "Beam Dimmer",
+        "Beam Mode",
+        "Plate Red",
+        "Plate Green",
+        "Plate Blue",
+        "Plate Strobe"
+      ]
+    },
+    {
+      "name": "14-channel",
+      "shortName": "14ch",
+      "channels": [
+        "Tilt",
+        "Tilt fine",
+        "Beam Dimmer",
+        "Beam Mode",
+        "Beam Duration",
+        "Beam Macro",
+        "Plate Red",
+        "Plate Green",
+        "Plate Blue",
+        "Plate Strobe",
+        "Plate Macro",
+        "Plate Macro Color",
+        "Plate Macro Speed",
+        "Reserved"
+      ]
+    },
+    {
+      "name": "42-channel",
+      "shortName": "42ch",
+      "channels": [
+        "Tilt",
+        "Tilt fine",
+        "Beam Dimmer",
+        "Beam Mode",
+        "Beam Duration",
+        "Beam Macro",
+        "Plate Red",
+        "Plate Green",
+        "Plate Blue",
+        "Plate Strobe",
+        "Plate Macro",
+        "Plate Macro Color",
+        "Plate Macro Speed",
+        "Reserved",
+        "Beam Pixel 1",
+        "Beam Pixel 2",
+        "Beam Pixel 3",
+        "Beam Pixel 4",
+        "Plate Red 1",
+        "Plate Green 1",
+        "Plate Blue 1",
+        "Plate Red 2",
+        "Plate Green 2",
+        "Plate Blue 2",
+        "Plate Red 3",
+        "Plate Green 3",
+        "Plate Blue 3",
+        "Plate Red 4",
+        "Plate Green 4",
+        "Plate Blue 4",
+        "Plate Red 5",
+        "Plate Green 5",
+        "Plate Blue 5",
+        "Plate Red 6",
+        "Plate Green 6",
+        "Plate Blue 6",
+        "Plate Red 7",
+        "Plate Green 7",
+        "Plate Blue 7",
+        "Plate Red 8",
+        "Plate Green 8",
+        "Plate Blue 8"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,612 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Cosmos HP",
+  "categories": [
+    "Color Changer"
+  ],
+  "meta": {
+    "authors": [
+      "Chauvet"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 149,
+    "bulb": {
+      "type": "led",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        60,
+        180
+      ]
+    }
+  },
+  "availableChannels": {
+    "Auto Programs": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            6,
+            250
+          ],
+          "type": "Effect",
+          "effectName": "Auto Program"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound-Active Program",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Program Speed/Sensitivity": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Color Macros": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            16,
+            31
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            32,
+            47
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            48,
+            63
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            64,
+            79
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            80,
+            95
+          ],
+          "type": "ColorPreset",
+          "comment": "Green+Yellow",
+          "colors": [
+            "#00ff00",
+            "#ffff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            96,
+            111
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Blue",
+          "colors": [
+            "#ff0000",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            112,
+            127
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+White",
+          "colors": [
+            "#ff0000",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            128,
+            143
+          ],
+          "type": "ColorPreset",
+          "comment": "Green+Blue",
+          "colors": [
+            "#00ff00",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            144,
+            159
+          ],
+          "type": "ColorPreset",
+          "comment": "Green+White",
+          "colors": [
+            "#00ff00",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            160,
+            175
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue+White",
+          "colors": [
+            "#0000ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            176,
+            191
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Green+Blue",
+          "colors": [
+            "#ff0000",
+            "#00ff00",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            192,
+            207
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Green+White",
+          "colors": [
+            "#ff0000",
+            "#00ff00",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            208,
+            223
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Blue+White",
+          "colors": [
+            "#ff0000",
+            "#0000ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            224,
+            239
+          ],
+          "type": "ColorPreset",
+          "comment": "Green+Blue+White",
+          "colors": [
+            "#00ff00",
+            "#0000ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            240,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Green+Blue+White",
+          "colors": [
+            "#ff0000",
+            "#00ff00",
+            "#0000ff",
+            "#ffffff"
+          ]
+        }
+      ]
+    },
+    "Strobe": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            6,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "All Motors Rotation": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            6,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            128,
+            135
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off"
+        },
+        {
+          "dmxRange": [
+            136,
+            250
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Mode",
+          "soundControlled": true
+        }
+      ]
+    },
+    "First Head 1.Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "First Head 1.Red"
+      }
+    },
+    "First Head 1.Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "First Head 1.Green"
+      }
+    },
+    "First Head 1.Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "First Head 1.Blue"
+      }
+    },
+    "First Head 1.White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "First Head 1.White"
+      }
+    },
+    "First Head 2.Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "First Head 2.Red"
+      }
+    },
+    "First Head 2.Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "First Head 2.Green"
+      }
+    },
+    "First Head 2.Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "First Head 2.Blue"
+      }
+    },
+    "First Head 2.White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "First Head 2.White"
+      }
+    },
+    "Second Head 1.Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Second Head 1.Red"
+      }
+    },
+    "Second Head 1.Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Second Head 1.Green"
+      }
+    },
+    "Second Head 1.Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Second Head 1.Blue"
+      }
+    },
+    "Second Head 1.White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Second Head 1.White"
+      }
+    },
+    "Second Head 2.Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Second Head 2.Red"
+      }
+    },
+    "Second Head 2.Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Second Head 2.Green"
+      }
+    },
+    "Second Head 2.Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Second Head 2.Blue"
+      }
+    },
+    "Second Head 2.White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Second Head 2.White"
+      }
+    },
+    "Center Motor Rotation": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            6,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            128,
+            135
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off"
+        },
+        {
+          "dmxRange": [
+            136,
+            250
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Mode",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Head 1 Rotation": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            6,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            128,
+            135
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off"
+        },
+        {
+          "dmxRange": [
+            136,
+            250
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Mode",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Head 2 Rotation": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            6,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            128,
+            135
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off"
+        },
+        {
+          "dmxRange": [
+            136,
+            250
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Mode",
+          "soundControlled": true
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "Auto Programs",
+        "Program Speed/Sensitivity",
+        "Color Macros",
+        "Strobe",
+        "Dimmer",
+        "All Motors Rotation"
+      ]
+    },
+    {
+      "name": "23-channel",
+      "shortName": "23ch",
+      "channels": [
+        "Auto Programs",
+        "Program Speed/Sensitivity",
+        "First Head 1.Red",
+        "First Head 1.Green",
+        "First Head 1.Blue",
+        "First Head 1.White",
+        "First Head 2.Red",
+        "First Head 2.Green",
+        "First Head 2.Blue",
+        "First Head 2.White",
+        "Second Head 1.Red",
+        "Second Head 1.Green",
+        "Second Head 1.Blue",
+        "Second Head 1.White",
+        "Second Head 2.Red",
+        "Second Head 2.Green",
+        "Second Head 2.Blue",
+        "Second Head 2.White",
+        "Strobe",
+        "Dimmer",
+        "Center Motor Rotation",
+        "Head 1 Rotation",
+        "Head 2 Rotation"
+      ]
+    }
+  ]
+}

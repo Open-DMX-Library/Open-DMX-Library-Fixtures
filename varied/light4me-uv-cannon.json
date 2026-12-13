@@ -1,0 +1,181 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Light4Me UV Cannon",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "1. UV": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. UV"
+      }
+    },
+    "2. UV": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. UV"
+      }
+    },
+    "Master Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 9,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            10,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Program": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            35
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            36,
+            71
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode - Program 01"
+        },
+        {
+          "dmxRange": [
+            72,
+            107
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode - Program 02"
+        },
+        {
+          "dmxRange": [
+            108,
+            143
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode - Program 03"
+        },
+        {
+          "dmxRange": [
+            144,
+            179
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode - Program 04"
+        },
+        {
+          "dmxRange": [
+            180,
+            215
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode - Loop of Programs"
+        },
+        {
+          "dmxRange": [
+            216,
+            251
+          ],
+          "type": "Effect",
+          "effectName": "Sound Mode - Program 01",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            252,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Mode - Program 02",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Program Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "2-channel",
+      "shortName": "2ch",
+      "channels": [
+        "1. UV",
+        "2. UV"
+      ]
+    },
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Master Dimmer",
+        "Strobe",
+        "1. UV",
+        "2. UV"
+      ]
+    },
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "Master Dimmer",
+        "Strobe",
+        "Program",
+        "Program Speed",
+        "1. UV",
+        "2. UV"
+      ]
+    }
+  ]
+}

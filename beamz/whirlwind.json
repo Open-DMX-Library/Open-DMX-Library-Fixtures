@@ -1,0 +1,230 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Whirlwind",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "BeamZ"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "type": "led",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Pan Rotation": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            10,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Gobo Color Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Gobo Color Red"
+      }
+    },
+    "Gobo Color Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Gobo Color Green"
+      }
+    },
+    "Gobo Color Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Gobo Color Blue"
+      }
+    },
+    "Gobo Color White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Gobo Color White"
+      }
+    },
+    "Line Color Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Line Color Red"
+      }
+    },
+    "Line Color Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Line Color Green"
+      }
+    },
+    "Line Color Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Line Color Blue"
+      }
+    },
+    "Line Color White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Line Color White"
+      }
+    },
+    "Ball Color Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Ball Color Red"
+      }
+    },
+    "Ball Color Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Ball Color Green"
+      }
+    },
+    "Ball Color Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Ball Color Blue"
+      }
+    },
+    "Ball Color White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Ball Color White"
+      }
+    },
+    "Mode": {
+      "defaultValue": 25,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            50
+          ],
+          "type": "Effect",
+          "effectName": "CH1-CH16 Valid"
+        },
+        {
+          "dmxRange": [
+            51,
+            149
+          ],
+          "type": "Effect",
+          "effectName": "Random Auto Running"
+        },
+        {
+          "dmxRange": [
+            150,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Control",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Reset": {
+      "defaultValue": 99,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            199
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            200,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "18-channel",
+      "shortName": "18ch",
+      "channels": [
+        "Pan",
+        "Pan Rotation",
+        "Dimmer",
+        "Strobe",
+        "Gobo Color Red",
+        "Gobo Color Green",
+        "Gobo Color Blue",
+        "Gobo Color White",
+        "Line Color Red",
+        "Line Color Green",
+        "Line Color Blue",
+        "Line Color White",
+        "Ball Color Red",
+        "Ball Color Green",
+        "Ball Color Blue",
+        "Ball Color White",
+        "Mode",
+        "Reset"
+      ]
+    }
+  ]
+}

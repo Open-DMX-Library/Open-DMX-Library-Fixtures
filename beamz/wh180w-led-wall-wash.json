@@ -1,0 +1,316 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "WH180W LED Wall Wash",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "BeamZ"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      430,
+      220,
+      110
+    ],
+    "power": 180,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        60,
+        90
+      ]
+    }
+  },
+  "availableChannels": {
+    "Dimming": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            6,
+            55
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            56,
+            105
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            106,
+            155
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            156,
+            205
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            206,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Dimming Section 1": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Dimming Section 2": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Dimming Section 3": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Dimmer Mode": {
+      "defaultValue": 10,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            20
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            21,
+            40
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            41,
+            60
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            61,
+            80
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            81,
+            100
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            101,
+            149
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            150,
+            155
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            156,
+            199
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            200,
+            205
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            206,
+            255
+          ],
+          "type": "Intensity"
+        }
+      ]
+    },
+    "Modes": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            11,
+            40
+          ],
+          "type": "Effect",
+          "effectName": "Fade 1"
+        },
+        {
+          "dmxRange": [
+            41,
+            70
+          ],
+          "type": "Effect",
+          "effectName": "Fade 2"
+        },
+        {
+          "dmxRange": [
+            71,
+            100
+          ],
+          "type": "Effect",
+          "effectName": "Fade 3"
+        },
+        {
+          "dmxRange": [
+            101,
+            130
+          ],
+          "type": "Effect",
+          "effectName": "Skip 1"
+        },
+        {
+          "dmxRange": [
+            131,
+            160
+          ],
+          "type": "Effect",
+          "effectName": "Skip 2"
+        },
+        {
+          "dmxRange": [
+            161,
+            190
+          ],
+          "type": "Effect",
+          "effectName": "Skip 3"
+        },
+        {
+          "dmxRange": [
+            191,
+            220
+          ],
+          "type": "Effect",
+          "effectName": "Sound Active Strobe",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            221,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Active Skip",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "2-channel",
+      "shortName": "2ch",
+      "channels": [
+        "Dimming",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "Dimming",
+        "Dimming Section 1",
+        "Dimming Section 2",
+        "Dimming Section 3",
+        "Strobe",
+        "Dimmer Mode"
+      ]
+    },
+    {
+      "name": "8-channel",
+      "shortName": "8ch",
+      "channels": [
+        "Dimming",
+        "Dimming Section 1",
+        "Dimming Section 2",
+        "Dimming Section 3",
+        "Strobe",
+        "Modes",
+        "Speed",
+        "Dimmer Mode"
+      ]
+    }
+  ]
+}

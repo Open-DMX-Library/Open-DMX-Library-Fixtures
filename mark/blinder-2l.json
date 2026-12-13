@@ -1,0 +1,155 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Blinder 2L",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "MARK"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      350,
+      370,
+      180
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Warm White 1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Warm White 1"
+      }
+    },
+    "Cool White 1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Cool White 1"
+      }
+    },
+    "Warm White 2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Warm White 2"
+      }
+    },
+    "Cool White 2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Cool White 2"
+      }
+    },
+    "Shutter": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Modes": {
+      "defaultValue": 63,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Color Macros"
+        },
+        {
+          "dmxRange": [
+            128,
+            169
+          ],
+          "type": "Effect",
+          "effectName": "Warm White Jump Change"
+        },
+        {
+          "dmxRange": [
+            170,
+            210
+          ],
+          "type": "Effect",
+          "effectName": "Auto Jump Change"
+        },
+        {
+          "dmxRange": [
+            211,
+            238
+          ],
+          "type": "Effect",
+          "effectName": "Auto Gradual Change"
+        },
+        {
+          "dmxRange": [
+            239,
+            245
+          ],
+          "type": "Effect",
+          "effectName": "Sound Activated Strobe",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            246,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Activated Jump Change",
+          "soundControlled": true
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "7-channel",
+      "shortName": "7ch",
+      "channels": [
+        "Dimmer",
+        "Warm White 1",
+        "Cool White 1",
+        "Warm White 2",
+        "Cool White 2",
+        "Shutter",
+        "Modes"
+      ]
+    }
+  ]
+}

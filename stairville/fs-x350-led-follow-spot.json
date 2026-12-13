@@ -1,0 +1,310 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "FS-x350 LED Follow Spot",
+  "categories": [
+    "Color Changer"
+  ],
+  "meta": {
+    "authors": [
+      "Stairville"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Color Selection": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            16,
+            39
+          ],
+          "type": "ColorPreset",
+          "comment": "White Red",
+          "colors": [
+            "#ffffff",
+            "#ff0004"
+          ]
+        },
+        {
+          "dmxRange": [
+            40,
+            63
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            64,
+            87
+          ],
+          "type": "ColorPreset",
+          "comment": "Red Green",
+          "colors": [
+            "#ff0004",
+            "#01ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            88,
+            111
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            112,
+            135
+          ],
+          "type": "ColorPreset",
+          "comment": "Green Yellow",
+          "colors": [
+            "#01ff00",
+            "#fffb00"
+          ]
+        },
+        {
+          "dmxRange": [
+            136,
+            159
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow",
+          "colors": [
+            "#ffff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            160,
+            183
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow Blue",
+          "colors": [
+            "#fffb00",
+            "#0100ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            184,
+            207
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            208,
+            231
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue Orange",
+          "colors": [
+            "#0100ff",
+            "#ff8000"
+          ]
+        },
+        {
+          "dmxRange": [
+            232,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "Orange",
+          "colors": [
+            "#ff7f00"
+          ]
+        }
+      ]
+    },
+    "Color Temperature": {
+      "defaultValue": 21,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            42
+          ],
+          "type": "ColorPreset",
+          "comment": "8000K",
+          "colors": [
+            "#e5e9ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            43,
+            85
+          ],
+          "type": "ColorPreset",
+          "comment": "6500K",
+          "colors": [
+            "#fff9fb"
+          ]
+        },
+        {
+          "dmxRange": [
+            86,
+            128
+          ],
+          "type": "ColorPreset",
+          "comment": "5600K",
+          "colors": [
+            "#ffefe1"
+          ]
+        },
+        {
+          "dmxRange": [
+            129,
+            171
+          ],
+          "type": "ColorPreset",
+          "comment": "3200K",
+          "colors": [
+            "#ffc076"
+          ]
+        },
+        {
+          "dmxRange": [
+            172,
+            214
+          ],
+          "type": "ColorPreset",
+          "comment": "2700K",
+          "colors": [
+            "#ffae54"
+          ]
+        },
+        {
+          "dmxRange": [
+            215,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "8000K",
+          "colors": [
+            "#e5e9ff"
+          ]
+        }
+      ]
+    },
+    "Iris": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Iris"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Shutter & Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Reset": {
+      "defaultValue": 99,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            199
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            200,
+            239
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        },
+        {
+          "dmxRange": [
+            240,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "Color Selection",
+        "Color Temperature",
+        "Iris",
+        "Dimmer",
+        "Shutter & Strobe",
+        "Reset"
+      ]
+    }
+  ]
+}

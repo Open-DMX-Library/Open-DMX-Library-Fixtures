@@ -1,0 +1,256 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "PLML1200CN",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Proel"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 450,
+      "tiltMax": 270
+    }
+  },
+  "availableChannels": {
+    "Cyan": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Cyan"
+      }
+    },
+    "Magenta": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Magenta"
+      }
+    },
+    "Yellow": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Yellow"
+      }
+    },
+    "Shutter": {
+      "defaultValue": 115,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            230
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            231,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "X": {
+      "fineChannelAliases": [
+        "X fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Y": {
+      "fineChannelAliases": [
+        "Y fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Color": {
+      "defaultValue": 21,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            42
+          ],
+          "type": "ColorPreset",
+          "comment": "Open",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            43,
+            85
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#de005a"
+          ]
+        },
+        {
+          "dmxRange": [
+            86,
+            128
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow",
+          "colors": [
+            "#efc600"
+          ]
+        },
+        {
+          "dmxRange": [
+            129,
+            171
+          ],
+          "type": "ColorPreset",
+          "comment": "Magenta",
+          "colors": [
+            "#cf009f"
+          ]
+        },
+        {
+          "dmxRange": [
+            172,
+            214
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#1fef1f"
+          ]
+        },
+        {
+          "dmxRange": [
+            215,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "Cyan",
+          "colors": [
+            "#00efef"
+          ]
+        }
+      ]
+    },
+    "Zoom": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom"
+      }
+    },
+    "Frost": {
+      "defaultValue": 31,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Open"
+        },
+        {
+          "dmxRange": [
+            64,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Frost 1"
+        },
+        {
+          "dmxRange": [
+            128,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Frost 2"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Frost 3"
+        }
+      ]
+    },
+    "Filter": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Halo filter"
+      }
+    },
+    "Iris": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Iris"
+      }
+    },
+    "Lamp": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Lamp"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "14-channel",
+      "shortName": "14ch",
+      "channels": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Shutter",
+        "X",
+        "X fine",
+        "Y",
+        "Y fine",
+        "Color",
+        "Zoom",
+        "Frost",
+        "Filter",
+        "Iris",
+        "Lamp"
+      ]
+    }
+  ]
+}

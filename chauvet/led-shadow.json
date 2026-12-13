@@ -1,0 +1,140 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LED Shadow",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "Chauvet"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      50,
+      300
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        1,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "DIMMER/PROG.": {
+      "defaultValue": 14,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            29
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            30,
+            59
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            60,
+            89
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            90,
+            119
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            120,
+            149
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            150,
+            179
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            180,
+            209
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            210,
+            255
+          ],
+          "type": "Intensity"
+        }
+      ]
+    },
+    "SPEED": {
+      "defaultValue": 14,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            29
+          ],
+          "type": "Effect",
+          "effectName": "FLASH SPEED"
+        },
+        {
+          "dmxRange": [
+            30,
+            209
+          ],
+          "type": "EffectSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            210,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "3-channel",
+      "shortName": "3ch",
+      "channels": [
+        "DIMMER/PROG.",
+        "SPEED",
+        "Dimmer"
+      ]
+    }
+  ]
+}

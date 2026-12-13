@@ -1,0 +1,214 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LED PAR 64 AT3",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "Litecraft"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      270,
+      430,
+      270
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Color Macro": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Color"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Color Macro (2)": {
+      "defaultValue": 6,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            13
+          ],
+          "type": "Effect",
+          "effectName": "No Color Macro"
+        },
+        {
+          "dmxRange": [
+            14,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Pre-Programmed Color"
+        }
+      ]
+    },
+    "Strobe/Speed": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            16,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Mode": {
+      "defaultValue": 17,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            35
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            36,
+            71
+          ],
+          "type": "Effect",
+          "effectName": "Auto Dimmer ON"
+        },
+        {
+          "dmxRange": [
+            72,
+            107
+          ],
+          "type": "Effect",
+          "effectName": "Auto Dimmer OFF"
+        },
+        {
+          "dmxRange": [
+            108,
+            143
+          ],
+          "type": "Effect",
+          "effectName": "Auto Dimmer ON/OFF"
+        },
+        {
+          "dmxRange": [
+            144,
+            179
+          ],
+          "type": "Effect",
+          "effectName": "Auto Color Mix"
+        },
+        {
+          "dmxRange": [
+            180,
+            215
+          ],
+          "type": "Effect",
+          "effectName": "Shuffle 3 Color"
+        },
+        {
+          "dmxRange": [
+            216,
+            251
+          ],
+          "type": "Effect",
+          "effectName": "Shuffle 7 Color"
+        },
+        {
+          "dmxRange": [
+            252,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Audio Mode"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "1-channel",
+      "shortName": "1ch",
+      "channels": [
+        "Color Macro"
+      ]
+    },
+    {
+      "name": "2-channel",
+      "shortName": "2ch",
+      "channels": [
+        "Color Macro",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "3-channel",
+      "shortName": "3ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "7-channel",
+      "shortName": "7ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue",
+        "Color Macro (2)",
+        "Strobe/Speed",
+        "Mode",
+        "Dimmer"
+      ]
+    }
+  ]
+}

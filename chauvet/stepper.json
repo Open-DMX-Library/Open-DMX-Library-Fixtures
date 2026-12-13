@@ -1,0 +1,143 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Stepper",
+  "categories": [
+    "Other"
+  ],
+  "meta": {
+    "authors": [
+      "Chauvet"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      380,
+      300,
+      500
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Rotate": {
+      "defaultValue": 9,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            19
+          ],
+          "type": "Effect",
+          "effectName": "Stop"
+        },
+        {
+          "dmxRange": [
+            20,
+            59
+          ],
+          "type": "Effect",
+          "effectName": "Rotate Down"
+        },
+        {
+          "dmxRange": [
+            60,
+            119
+          ],
+          "type": "Effect",
+          "effectName": "Shutter Down"
+        },
+        {
+          "dmxRange": [
+            120,
+            139
+          ],
+          "type": "Effect",
+          "effectName": "OffLoop"
+        },
+        {
+          "dmxRange": [
+            140,
+            199
+          ],
+          "type": "Effect",
+          "effectName": "Shutter Up"
+        },
+        {
+          "dmxRange": [
+            200,
+            249
+          ],
+          "type": "Effect",
+          "effectName": "Rotate Up"
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Music Trigger"
+        }
+      ]
+    },
+    "Shutter": {
+      "defaultValue": 177,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            19
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            20,
+            59
+          ],
+          "type": "Effect",
+          "effectName": "Undef range 1"
+        },
+        {
+          "dmxRange": [
+            60,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "On"
+        },
+        {
+          "dmxRange": [
+            100,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "2-channel",
+      "shortName": "2ch",
+      "channels": [
+        "Rotate",
+        "Shutter"
+      ]
+    }
+  ]
+}

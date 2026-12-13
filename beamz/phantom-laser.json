@@ -1,0 +1,789 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Phantom Laser",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "BeamZ"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        60,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Mode": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            41
+          ],
+          "type": "Effect",
+          "effectName": "Off"
+        },
+        {
+          "dmxRange": [
+            42,
+            83
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode DMX"
+        },
+        {
+          "dmxRange": [
+            84,
+            167
+          ],
+          "type": "Effect",
+          "effectName": "Built-In Graphics Auto Running Mode"
+        },
+        {
+          "dmxRange": [
+            168,
+            251
+          ],
+          "type": "Effect",
+          "effectName": "Built-In Graphics Sound Activated Mode",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            252,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Mode DMX",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Pattern": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Pattern Selection"
+      }
+    },
+    "Rotation": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Manual Rotation"
+        },
+        {
+          "dmxRange": [
+            128,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "30 Degrees Rotation Speed Select"
+        },
+        {
+          "dmxRange": [
+            160,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "180 Degrees Rotation Speed Select"
+        },
+        {
+          "dmxRange": [
+            192,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "Auto Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Auto Anti clockwise Rotation"
+        }
+      ]
+    },
+    "X-Axis Rolling": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Manual Rolling"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Rolling Speed Select"
+        }
+      ]
+    },
+    "Y-Axis Rolling": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Manual Rolling"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Rolling Speed Select"
+        }
+      ]
+    },
+    "X-Axis Moving": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Y-Axis Moving": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Pattern Size/Zooming": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Select Pattern Size"
+        },
+        {
+          "dmxRange": [
+            128,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Auto Zooming (-)"
+        },
+        {
+          "dmxRange": [
+            160,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Auto Zooming (+)"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Zooming (+/-) Speed Select"
+        }
+      ]
+    },
+    "Pattern Size": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Pattern Size"
+      }
+    },
+    "Pattern Drawing": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Drawing Speed Select"
+      }
+    },
+    "Pattern Display Dot": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Scanning Speed Select"
+      }
+    },
+    "Color Setting": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "Effect",
+          "effectName": "Original Color"
+        },
+        {
+          "dmxRange": [
+            8,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Select Every Single Color"
+        },
+        {
+          "dmxRange": [
+            64,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Select Color Changing Effects and Speed"
+        },
+        {
+          "dmxRange": [
+            128,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "Select Flowing Color Effect & Speed"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Select Color Drawing Effect & Speed"
+        }
+      ]
+    },
+    "1. Pattern": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Pattern Selection"
+      }
+    },
+    "1. Rotation": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Manual Rotation"
+        },
+        {
+          "dmxRange": [
+            128,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "30 Degrees Rotation Speed Select"
+        },
+        {
+          "dmxRange": [
+            160,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "180 Degrees Rotation Speed Select"
+        },
+        {
+          "dmxRange": [
+            192,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "Auto Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Auto Anti clockwise Rotation"
+        }
+      ]
+    },
+    "1. X-Axis Rolling": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Manual Rolling"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Rolling Speed Select"
+        }
+      ]
+    },
+    "1. Y-Axis Rolling": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Manual Rolling"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Rolling Speed Select"
+        }
+      ]
+    },
+    "1. X-Axis Moving": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "1. Y-Axis Moving": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "1. Pattern Size/Zooming": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Select Pattern Size"
+        },
+        {
+          "dmxRange": [
+            128,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Auto Zooming (-)"
+        },
+        {
+          "dmxRange": [
+            160,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Auto Zooming (+)"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Zooming (+/-) Speed Select"
+        }
+      ]
+    },
+    "1. Pattern Size": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Pattern Size"
+      }
+    },
+    "1. Pattern Drawing": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Drawing Speed Select"
+      }
+    },
+    "1. Pattern Display Dot": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Scanning Speed Select"
+      }
+    },
+    "1. Color Setting": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "Effect",
+          "effectName": "Original Color"
+        },
+        {
+          "dmxRange": [
+            8,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Select Every Single Color"
+        },
+        {
+          "dmxRange": [
+            64,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Select Color Changing Effects and Speed"
+        },
+        {
+          "dmxRange": [
+            128,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "Select Flowing Color Effect & Speed"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Select Color Drawing Effect & Speed"
+        }
+      ]
+    },
+    "2. Pattern": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Pattern Selection"
+      }
+    },
+    "2. Rotation": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Manual Rotation"
+        },
+        {
+          "dmxRange": [
+            128,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "30 Degrees Rotation Speed Select"
+        },
+        {
+          "dmxRange": [
+            160,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "180 Degrees Rotation Speed Select"
+        },
+        {
+          "dmxRange": [
+            192,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "Auto Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Auto Anti clockwise Rotation"
+        }
+      ]
+    },
+    "2. X-Axis Rolling": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Manual Rolling"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Rolling Speed Select"
+        }
+      ]
+    },
+    "2. Y-Axis Rolling": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Manual Rolling"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Rolling Speed Select"
+        }
+      ]
+    },
+    "2. X-Axis Moving": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "2. Y-Axis Moving": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "2. Pattern Size/Zooming": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Select Pattern Size"
+        },
+        {
+          "dmxRange": [
+            128,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Auto Zooming (-)"
+        },
+        {
+          "dmxRange": [
+            160,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Auto Zooming (+)"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Zooming (+/-) Speed Select"
+        }
+      ]
+    },
+    "2. Pattern Size": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Pattern Size"
+      }
+    },
+    "2. Pattern Drawing": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Drawing Speed Select"
+      }
+    },
+    "2. Pattern Display Dot": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Scanning Speed Select"
+      }
+    },
+    "2. Color Setting": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "Effect",
+          "effectName": "Original Color"
+        },
+        {
+          "dmxRange": [
+            8,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Select Every Single Color"
+        },
+        {
+          "dmxRange": [
+            64,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Select Color Changing Effects and Speed"
+        },
+        {
+          "dmxRange": [
+            128,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "Select Flowing Color Effect & Speed"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Select Color Drawing Effect & Speed"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "12-channel",
+      "shortName": "12ch",
+      "channels": [
+        "Mode",
+        "Pattern",
+        "Rotation",
+        "X-Axis Rolling",
+        "Y-Axis Rolling",
+        "X-Axis Moving",
+        "Y-Axis Moving",
+        "Pattern Size/Zooming",
+        "Pattern Size",
+        "Pattern Drawing",
+        "Pattern Display Dot",
+        "Color Setting"
+      ]
+    },
+    {
+      "name": "23-channel",
+      "shortName": "23ch",
+      "channels": [
+        "Mode",
+        "1. Pattern",
+        "1. Rotation",
+        "1. X-Axis Rolling",
+        "1. Y-Axis Rolling",
+        "1. X-Axis Moving",
+        "1. Y-Axis Moving",
+        "1. Pattern Size/Zooming",
+        "1. Pattern Size",
+        "1. Pattern Drawing",
+        "1. Pattern Display Dot",
+        "1. Color Setting",
+        "2. Pattern",
+        "2. Rotation",
+        "2. X-Axis Rolling",
+        "2. Y-Axis Rolling",
+        "2. X-Axis Moving",
+        "2. Y-Axis Moving",
+        "2. Pattern Size/Zooming",
+        "2. Pattern Size",
+        "2. Pattern Drawing",
+        "2. Pattern Display Dot",
+        "2. Color Setting"
+      ]
+    }
+  ]
+}

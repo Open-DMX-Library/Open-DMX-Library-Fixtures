@@ -1,0 +1,178 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LED PAR 64 COB 3000K 200W Zoom Headlight",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "Etec"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      220,
+      480,
+      290
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Zoom": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom linear"
+      }
+    },
+    "Zoom Speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom Speed"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Shutter": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            11,
+            250
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Control",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Auto Program": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Auto Program"
+      }
+    },
+    "Auto Program Speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "EffectSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Dimmer Curve": {
+      "defaultValue": 25,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            50
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            51,
+            100
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            101,
+            150
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            151,
+            200
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            201,
+            240
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            241,
+            250
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "Intensity"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "7-channel",
+      "shortName": "7ch",
+      "channels": [
+        "Zoom",
+        "Zoom Speed",
+        "Dimmer",
+        "Shutter",
+        "Auto Program",
+        "Auto Program Speed",
+        "Dimmer Curve"
+      ]
+    },
+    {
+      "name": "3-channel",
+      "shortName": "3ch",
+      "channels": [
+        "Zoom",
+        "Dimmer",
+        "Dimmer Curve"
+      ]
+    }
+  ]
+}

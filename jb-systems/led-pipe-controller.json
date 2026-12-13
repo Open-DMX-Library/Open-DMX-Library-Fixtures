@@ -1,0 +1,430 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LED Pipe Controller",
+  "categories": [
+    "Color Changer"
+  ],
+  "meta": {
+    "authors": [
+      "JB Systems"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      690,
+      30,
+      50
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Mode": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "Blackout"
+        },
+        {
+          "dmxRange": [
+            6,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode"
+        },
+        {
+          "dmxRange": [
+            64,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Sound Mode",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            128,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "dB Mode"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Hold Mode"
+        }
+      ]
+    },
+    "Auto Mode": {
+      "defaultValue": 17,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            35
+          ],
+          "type": "Effect",
+          "effectName": "Auto Fade"
+        },
+        {
+          "dmxRange": [
+            36,
+            72
+          ],
+          "type": "Effect",
+          "effectName": "Single Color in 1 Way Chase"
+        },
+        {
+          "dmxRange": [
+            73,
+            109
+          ],
+          "type": "Effect",
+          "effectName": "Single Color in 2 Way Chase"
+        },
+        {
+          "dmxRange": [
+            110,
+            146
+          ],
+          "type": "Effect",
+          "effectName": "Multicolor in 1 Way Chase"
+        },
+        {
+          "dmxRange": [
+            147,
+            183
+          ],
+          "type": "Effect",
+          "effectName": "Multicolor in 2 Way Chase"
+        },
+        {
+          "dmxRange": [
+            184,
+            219
+          ],
+          "type": "Effect",
+          "effectName": "Multicolor Strobe"
+        },
+        {
+          "dmxRange": [
+            220,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Stobe in White Light"
+        }
+      ]
+    },
+    "Speed_Direction": {
+      "defaultValue": 63,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "PanTiltSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "PanTiltSpeed",
+          "speedStart": "fast",
+          "speedEnd": "slow"
+        }
+      ]
+    },
+    "Reset": {
+      "defaultValue": 227,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            199
+          ],
+          "type": "Effect",
+          "effectName": "Undef"
+        },
+        {
+          "dmxRange": [
+            200,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        }
+      ]
+    },
+    "Sound Mode": {
+      "defaultValue": 17,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            35
+          ],
+          "type": "Effect",
+          "effectName": "2 Color in Chase"
+        },
+        {
+          "dmxRange": [
+            36,
+            72
+          ],
+          "type": "Effect",
+          "effectName": "Single Color in 1 Way Chase"
+        },
+        {
+          "dmxRange": [
+            73,
+            109
+          ],
+          "type": "Effect",
+          "effectName": "Single Color in 2 Way Chase"
+        },
+        {
+          "dmxRange": [
+            110,
+            146
+          ],
+          "type": "Effect",
+          "effectName": "Multicolor in 1 Way Chase"
+        },
+        {
+          "dmxRange": [
+            147,
+            183
+          ],
+          "type": "Effect",
+          "effectName": "Multicolor in 2 Way Chase"
+        },
+        {
+          "dmxRange": [
+            184,
+            219
+          ],
+          "type": "Effect",
+          "effectName": "Color Change"
+        },
+        {
+          "dmxRange": [
+            220,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Strobe"
+        }
+      ]
+    },
+    "dB Mode": {
+      "defaultValue": 17,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            35
+          ],
+          "type": "Effect",
+          "effectName": "dB Chance in Red Base"
+        },
+        {
+          "dmxRange": [
+            36,
+            72
+          ],
+          "type": "Effect",
+          "effectName": "dB Chance in Green Base"
+        },
+        {
+          "dmxRange": [
+            73,
+            109
+          ],
+          "type": "Effect",
+          "effectName": "dB Chance in Blue Base"
+        },
+        {
+          "dmxRange": [
+            110,
+            146
+          ],
+          "type": "Effect",
+          "effectName": "dB Chance in Black Base"
+        },
+        {
+          "dmxRange": [
+            147,
+            183
+          ],
+          "type": "Effect",
+          "effectName": "dB Chance in RYG Base"
+        },
+        {
+          "dmxRange": [
+            184,
+            219
+          ],
+          "type": "Effect",
+          "effectName": "dB Chase in Different Base"
+        },
+        {
+          "dmxRange": [
+            220,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "dB Chase in Same Base"
+        }
+      ]
+    },
+    "Hold Mode": {
+      "defaultValue": 17,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            35
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            36,
+            72
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            73,
+            109
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow",
+          "colors": [
+            "#ffff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            110,
+            146
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            147,
+            183
+          ],
+          "type": "ColorPreset",
+          "comment": "Purple",
+          "colors": [
+            "#9e54af"
+          ]
+        },
+        {
+          "dmxRange": [
+            184,
+            219
+          ],
+          "type": "ColorPreset",
+          "comment": "Cyan",
+          "colors": [
+            "#00ffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            220,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Mode",
+        "Auto Mode",
+        "Speed_Direction",
+        "Reset"
+      ]
+    },
+    {
+      "name": "4-channel (2)",
+      "shortName": "4ch",
+      "channels": [
+        "Mode",
+        "Sound Mode",
+        "Speed_Direction",
+        "Reset"
+      ]
+    },
+    {
+      "name": "4-channel (3)",
+      "shortName": "4ch",
+      "channels": [
+        "Mode",
+        "dB Mode",
+        "Speed_Direction",
+        "Reset"
+      ]
+    },
+    {
+      "name": "4-channel (4)",
+      "shortName": "4ch",
+      "channels": [
+        "Mode",
+        "Hold Mode",
+        "Speed_Direction",
+        "Reset"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "DERBY III LED",
+  "categories": [
+    "Other"
+  ],
+  "meta": {
+    "authors": [
+      "BoomToneDJ"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      220,
+      340,
+      220
+    ],
+    "power": 25,
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Free": {
+      "defaultValue": 1,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            3
+          ],
+          "type": "Effect",
+          "effectName": "Off"
+        },
+        {
+          "dmxRange": [
+            4,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "CW Rotation F-S"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "CCW Rotation S-F"
+        }
+      ]
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Macro": {
+      "defaultValue": 13,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            27
+          ],
+          "type": "Effect",
+          "effectName": "Off"
+        },
+        {
+          "dmxRange": [
+            28,
+            55
+          ],
+          "type": "Effect",
+          "effectName": "3 Color Fade No Rotation"
+        },
+        {
+          "dmxRange": [
+            56,
+            111
+          ],
+          "type": "Effect",
+          "effectName": "7 Color Fade No Rotation"
+        },
+        {
+          "dmxRange": [
+            112,
+            139
+          ],
+          "type": "Effect",
+          "effectName": "7 Color Change Rotation"
+        },
+        {
+          "dmxRange": [
+            140,
+            167
+          ],
+          "type": "Effect",
+          "effectName": "7 Color Jump Rotation"
+        },
+        {
+          "dmxRange": [
+            168,
+            195
+          ],
+          "type": "Effect",
+          "effectName": "3 Color Fade Rotation"
+        },
+        {
+          "dmxRange": [
+            196,
+            251
+          ],
+          "type": "Effect",
+          "effectName": "7 Color Fade Rotation"
+        },
+        {
+          "dmxRange": [
+            252,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Active",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Color Change": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Color Change S-F"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "ShutterStrobe",
+        "shutterEffect": "Strobe",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "7-channel",
+      "shortName": "7ch",
+      "channels": [
+        "Free",
+        "Red",
+        "Green",
+        "Blue",
+        "Macro",
+        "Color Change",
+        "Strobe"
+      ]
+    }
+  ]
+}

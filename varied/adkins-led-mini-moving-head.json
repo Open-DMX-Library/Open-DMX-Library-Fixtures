@@ -1,0 +1,266 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Adkins LED Mini Moving Head",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "P/T Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Dimmer/Strobe": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            8,
+            134
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            135,
+            239
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            240,
+            255
+          ],
+          "type": "Intensity"
+        }
+      ]
+    },
+    "Macros": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "Ch 4 Affectivity"
+        },
+        {
+          "dmxRange": [
+            1,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "Colors"
+        },
+        {
+          "dmxRange": [
+            224,
+            235
+          ],
+          "type": "Effect",
+          "effectName": "Color Fade Mode"
+        },
+        {
+          "dmxRange": [
+            236,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Jump Change Mode"
+        }
+      ]
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "Macros (2)": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "Ch 7-10 Dimmer Mode"
+        },
+        {
+          "dmxRange": [
+            1,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "Colors"
+        },
+        {
+          "dmxRange": [
+            224,
+            235
+          ],
+          "type": "Effect",
+          "effectName": "Color Fade Mode"
+        },
+        {
+          "dmxRange": [
+            236,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Jump Change Mode"
+        }
+      ]
+    },
+    "Mode": {
+      "defaultValue": 1,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            2
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            3,
+            84
+          ],
+          "type": "Effect",
+          "effectName": "Slow Running Auto Mode"
+        },
+        {
+          "dmxRange": [
+            85,
+            169
+          ],
+          "type": "Effect",
+          "effectName": "Fast Running Auto Mode"
+        },
+        {
+          "dmxRange": [
+            170,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Mode",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Reset": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Maintenance",
+        "comment": "Reset"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "5-channel",
+      "shortName": "5ch",
+      "channels": [
+        "Pan",
+        "Tilt",
+        "P/T Speed",
+        "Dimmer/Strobe",
+        "Macros"
+      ]
+    },
+    {
+      "name": "13-channel",
+      "shortName": "13ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "P/T Speed",
+        "Dimmer/Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Macros (2)",
+        "Mode",
+        "Reset"
+      ]
+    }
+  ]
+}

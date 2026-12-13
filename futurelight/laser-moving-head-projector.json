@@ -1,0 +1,206 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Laser Moving Head Projector",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Futurelight"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 300,
+    "bulb": {
+      "type": "led",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        35,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Pattern": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Pattern Change"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 73,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            10,
+            137
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            138,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Zoom": {
+      "defaultValue": 120,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            120
+          ],
+          "type": "Effect",
+          "effectName": "Zoom"
+        },
+        {
+          "dmxRange": [
+            121,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Auto Zoom"
+        }
+      ]
+    },
+    "Rotation": {
+      "defaultValue": 60,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            120
+          ],
+          "type": "Effect",
+          "effectName": "Rotate 0 to 360 Degrees"
+        },
+        {
+          "dmxRange": [
+            121,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Auto-Rotate Speed"
+        }
+      ]
+    },
+    "Wave": {
+      "defaultValue": 60,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            120
+          ],
+          "type": "Effect",
+          "effectName": "Moving Wave"
+        },
+        {
+          "dmxRange": [
+            121,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Static Wave"
+        }
+      ]
+    },
+    "Blanking": {
+      "defaultValue": 30,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            60
+          ],
+          "type": "Effect",
+          "effectName": "Blank Image"
+        },
+        {
+          "dmxRange": [
+            61,
+            67
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            68,
+            120
+          ],
+          "type": "Effect",
+          "effectName": "Auto-Blank Speed"
+        },
+        {
+          "dmxRange": [
+            121,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "8-channel",
+      "shortName": "8ch",
+      "channels": [
+        "Pan",
+        "Tilt",
+        "Pattern",
+        "Strobe",
+        "Zoom",
+        "Rotation",
+        "Wave",
+        "Blanking"
+      ]
+    }
+  ]
+}

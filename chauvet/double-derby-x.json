@@ -1,0 +1,102 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Double Derby X",
+  "categories": [
+    "Other"
+  ],
+  "meta": {
+    "authors": [
+      "Chauvet"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      280,
+      300,
+      260
+    ],
+    "weight": 2700,
+    "power": 24,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        60,
+        110
+      ]
+    }
+  },
+  "availableChannels": {
+    "Control/Operating Mode": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            14
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            15,
+            100
+          ],
+          "type": "Effect",
+          "effectName": "LEDs On"
+        },
+        {
+          "dmxRange": [
+            101,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Auto"
+        }
+      ]
+    },
+    "Motor Rotation": {
+      "defaultValue": 42,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            85
+          ],
+          "type": "Effect",
+          "effectName": "Counter-clockwise motor rotation"
+        },
+        {
+          "dmxRange": [
+            86,
+            170
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Motor Rotation"
+        },
+        {
+          "dmxRange": [
+            171,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Motor Rotation Right-to-Left-to-Right (Slow - Fast)"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "2-channel",
+      "shortName": "2ch",
+      "channels": [
+        "Control/Operating Mode",
+        "Motor Rotation"
+      ]
+    }
+  ]
+}

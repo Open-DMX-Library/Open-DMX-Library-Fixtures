@@ -1,0 +1,149 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "COLORTECH_250",
+  "categories": [
+    "Color Changer"
+  ],
+  "meta": {
+    "authors": [
+      "Mobil-tech"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "defaultValue": 128,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            128
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            129,
+            255
+          ],
+          "type": "Intensity"
+        }
+      ]
+    },
+    "Iris": {
+      "defaultValue": 127,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            50
+          ],
+          "type": "Effect",
+          "effectName": "Iris Medium"
+        },
+        {
+          "dmxRange": [
+            51,
+            101
+          ],
+          "type": "Effect",
+          "effectName": "Iris small"
+        },
+        {
+          "dmxRange": [
+            102,
+            152
+          ],
+          "type": "Effect",
+          "effectName": "Iris open"
+        },
+        {
+          "dmxRange": [
+            153,
+            203
+          ],
+          "type": "Effect",
+          "effectName": "Iris medium"
+        },
+        {
+          "dmxRange": [
+            204,
+            254
+          ],
+          "type": "Effect",
+          "effectName": "Iris linear"
+        },
+        {
+          "dmxRange": [
+            255,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Frost linear"
+        }
+      ]
+    },
+    "Color": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            254
+          ],
+          "type": "ColorPreset",
+          "comment": "Color linear",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            255,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        }
+      ]
+    },
+    "ColRot": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Clockwise Rotation"
+      }
+    },
+    "Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "5-channel",
+      "shortName": "5ch",
+      "channels": [
+        "Dimmer",
+        "Iris",
+        "Color",
+        "ColRot",
+        "Speed"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "MYSTIC LED",
+  "categories": [
+    "Color Changer"
+  ],
+  "meta": {
+    "authors": [
+      "ADJ"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      150,
+      150,
+      190
+    ],
+    "weight": 4500,
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "ON/OFF STROB.": {
+      "defaultValue": 254,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            1
+          ],
+          "type": "Effect",
+          "effectName": "LED OFF"
+        },
+        {
+          "dmxRange": [
+            2,
+            127
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            128,
+            135
+          ],
+          "type": "Effect",
+          "effectName": "LED ON2"
+        },
+        {
+          "dmxRange": [
+            136,
+            253
+          ],
+          "type": "Effect",
+          "effectName": "Strob3"
+        },
+        {
+          "dmxRange": [
+            254,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "LED ON"
+        }
+      ]
+    },
+    "LED Colors": {
+      "defaultValue": 20,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            41
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            42,
+            83
+          ],
+          "type": "Effect",
+          "effectName": "RED AND GREEN"
+        },
+        {
+          "dmxRange": [
+            84,
+            125
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            126,
+            167
+          ],
+          "type": "Effect",
+          "effectName": "GREENBLUE"
+        },
+        {
+          "dmxRange": [
+            168,
+            209
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            210,
+            251
+          ],
+          "type": "Effect",
+          "effectName": "BLUE AND RED"
+        },
+        {
+          "dmxRange": [
+            252,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "ALL ON"
+        }
+      ]
+    },
+    "Rainbow Effects": {
+      "defaultValue": 31,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "RAINBOW EFFECT OFF"
+        },
+        {
+          "dmxRange": [
+            64,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "RAINBOW EFFECT ON"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "RAINBOW EFFECT OFF"
+        }
+      ]
+    },
+    "LED Rotation": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "NO ROTATION"
+        },
+        {
+          "dmxRange": [
+            1,
+            85
+          ],
+          "type": "Effect",
+          "effectName": "CW ROTATION FAST-SLO"
+        },
+        {
+          "dmxRange": [
+            86,
+            170
+          ],
+          "type": "Effect",
+          "effectName": "CCW ROTATION SLOW-FA"
+        },
+        {
+          "dmxRange": [
+            171,
+            178
+          ],
+          "type": "Effect",
+          "effectName": "NO ROTATION"
+        },
+        {
+          "dmxRange": [
+            179,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "RANDOM ROTATION"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "ON/OFF STROB.",
+        "LED Colors",
+        "Rainbow Effects",
+        "LED Rotation"
+      ]
+    }
+  ]
+}

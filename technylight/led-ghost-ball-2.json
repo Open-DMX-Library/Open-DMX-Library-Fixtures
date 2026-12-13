@@ -1,0 +1,143 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LED GHOST BALL 2",
+  "categories": [
+    "Color Changer"
+  ],
+  "meta": {
+    "authors": [
+      "technylight"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      340,
+      340,
+      170
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Strobe": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            10,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Red Blue": {
+      "capability": {
+        "type": "ColorPreset",
+        "comment": "Red Blue",
+        "colors": [
+          "#ff0000",
+          "#0000ff"
+        ]
+      }
+    },
+    "Violet Green": {
+      "capability": {
+        "type": "ColorPreset",
+        "comment": "Violet Green",
+        "colors": [
+          "#ff00ff",
+          "#00ff00"
+        ]
+      }
+    },
+    "White Orange": {
+      "capability": {
+        "type": "ColorPreset",
+        "comment": "White Orange",
+        "colors": [
+          "#ffffff",
+          "#ffa100"
+        ]
+      }
+    },
+    "Direction": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Direction"
+      }
+    },
+    "Mode": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "ModeManual"
+        },
+        {
+          "dmxRange": [
+            10,
+            205
+          ],
+          "type": "Effect",
+          "effectName": "ModeAuto"
+        },
+        {
+          "dmxRange": [
+            206,
+            233
+          ],
+          "type": "Effect",
+          "effectName": "Strobe"
+        },
+        {
+          "dmxRange": [
+            234,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Music Strobe"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "Strobe",
+        "Red Blue",
+        "Violet Green",
+        "White Orange",
+        "Direction",
+        "Mode"
+      ]
+    }
+  ]
+}

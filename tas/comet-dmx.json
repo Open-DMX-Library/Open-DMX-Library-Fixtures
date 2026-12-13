@@ -1,0 +1,238 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "COMET DMX",
+  "categories": [
+    "Other"
+  ],
+  "meta": {
+    "authors": [
+      "Tas"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Shutter": {
+      "defaultValue": 75,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            50
+          ],
+          "type": "Effect",
+          "effectName": "Black"
+        },
+        {
+          "dmxRange": [
+            51,
+            100
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            101,
+            150
+          ],
+          "type": "Effect",
+          "effectName": "Sound to light",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            151,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Game": {
+      "defaultValue": 12,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            25
+          ],
+          "type": "Effect",
+          "effectName": "Game 1"
+        },
+        {
+          "dmxRange": [
+            26,
+            50
+          ],
+          "type": "Effect",
+          "effectName": "Game 2"
+        },
+        {
+          "dmxRange": [
+            51,
+            75
+          ],
+          "type": "Effect",
+          "effectName": "Game 3"
+        },
+        {
+          "dmxRange": [
+            76,
+            100
+          ],
+          "type": "Effect",
+          "effectName": "Game 4"
+        },
+        {
+          "dmxRange": [
+            101,
+            125
+          ],
+          "type": "Effect",
+          "effectName": "Game 5"
+        },
+        {
+          "dmxRange": [
+            126,
+            150
+          ],
+          "type": "Effect",
+          "effectName": "Game 6"
+        },
+        {
+          "dmxRange": [
+            151,
+            175
+          ],
+          "type": "Effect",
+          "effectName": "Game 7"
+        },
+        {
+          "dmxRange": [
+            176,
+            200
+          ],
+          "type": "Effect",
+          "effectName": "Game 8"
+        },
+        {
+          "dmxRange": [
+            201,
+            225
+          ],
+          "type": "Effect",
+          "effectName": "Game 9"
+        },
+        {
+          "dmxRange": [
+            226,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Full sequence"
+        }
+      ]
+    },
+    "Mirror speed": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Undef"
+      }
+    },
+    "Trigger": {
+      "defaultValue": 203,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            100
+          ],
+          "type": "Effect",
+          "effectName": "Music"
+        },
+        {
+          "dmxRange": [
+            101,
+            115
+          ],
+          "type": "Effect",
+          "effectName": "Manual (step plus 1)"
+        },
+        {
+          "dmxRange": [
+            116,
+            135
+          ],
+          "type": "Effect",
+          "effectName": "Manual stop"
+        },
+        {
+          "dmxRange": [
+            136,
+            150
+          ],
+          "type": "Effect",
+          "effectName": "Manual (step-1)"
+        },
+        {
+          "dmxRange": [
+            151,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Auto min to max"
+        }
+      ]
+    },
+    "Reset": {
+      "defaultValue": 62,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            125
+          ],
+          "type": "Effect",
+          "effectName": "No effect"
+        },
+        {
+          "dmxRange": [
+            126,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "5-channel",
+      "shortName": "5ch",
+      "channels": [
+        "Shutter",
+        "Game",
+        "Mirror speed",
+        "Trigger",
+        "Reset"
+      ]
+    }
+  ]
+}

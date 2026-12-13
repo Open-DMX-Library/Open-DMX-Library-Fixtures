@@ -1,0 +1,107 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "1270 PF",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "Fal"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      480,
+      410,
+      570
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        48,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Lamp Control": {
+      "defaultValue": 12,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            24
+          ],
+          "type": "Effect",
+          "effectName": "Open Previous"
+        },
+        {
+          "dmxRange": [
+            25,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "LampOff"
+        },
+        {
+          "dmxRange": [
+            64,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Intensity"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "LampOn2"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            30
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            31,
+            255
+          ],
+          "type": "Intensity"
+        }
+      ]
+    },
+    "Zoom": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "3-channel",
+      "shortName": "3ch",
+      "channels": [
+        "Lamp Control",
+        "Dimmer",
+        "Zoom"
+      ]
+    }
+  ]
+}

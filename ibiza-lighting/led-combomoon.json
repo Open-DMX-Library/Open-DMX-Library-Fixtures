@@ -1,0 +1,168 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LED-COMBOMOON",
+  "categories": [
+    "Other"
+  ],
+  "meta": {
+    "authors": [
+      "Ibiza Lighting"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      230,
+      190,
+      200
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "White ": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White "
+      }
+    },
+    "LED Strobe": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "ShutterStrobe",
+        "shutterEffect": "Strobe",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Other": {
+      "defaultValue": 90,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            180
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation (Other)"
+        },
+        {
+          "dmxRange": [
+            181,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation (Other)"
+        }
+      ]
+    },
+    "LED Gobo": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "G4BeamColor"
+      }
+    },
+    "LED Gobo Speed": {
+      "defaultValue": 178,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            100
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            101,
+            255
+          ],
+          "type": "EffectSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "DMX": {
+      "defaultValue": 106,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            11,
+            200
+          ],
+          "type": "Effect",
+          "effectName": "Auto DMX"
+        },
+        {
+          "dmxRange": [
+            201,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound DMX",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Auto DMX_Sound DMX Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "10-channel",
+      "shortName": "10ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue",
+        "White ",
+        "LED Strobe",
+        "Other",
+        "LED Gobo",
+        "LED Gobo Speed",
+        "DMX",
+        "Auto DMX_Sound DMX Speed"
+      ]
+    }
+  ]
+}

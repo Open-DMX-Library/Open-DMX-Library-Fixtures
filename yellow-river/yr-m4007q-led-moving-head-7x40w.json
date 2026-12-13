@@ -1,0 +1,905 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "YR-M4007Q LED Moving Head 7x40W",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Yellow River"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 350,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Pan/Tilt Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Dimmer": {
+      "fineChannelAliases": [
+        "Dimmer fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 253,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            3
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            4,
+            103
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            104,
+            107
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            108,
+            207
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            208,
+            212
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            213,
+            225
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            226,
+            238
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            239,
+            251
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            252,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "CCT": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "CCT linear"
+        }
+      ]
+    },
+    "Macro": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Macro"
+      }
+    },
+    "Effect": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "Close"
+        },
+        {
+          "dmxRange": [
+            1,
+            100
+          ],
+          "type": "Effect",
+          "effectName": "Dream Effect"
+        },
+        {
+          "dmxRange": [
+            101,
+            200
+          ],
+          "type": "Effect",
+          "effectName": "Wave Effect"
+        },
+        {
+          "dmxRange": [
+            201,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Zoom": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom linear"
+      }
+    },
+    "Reset": {
+      "defaultValue": 29,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            59
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            60,
+            99
+          ],
+          "type": "Maintenance",
+          "comment": "All Motor Reset"
+        },
+        {
+          "dmxRange": [
+            100,
+            200
+          ],
+          "type": "Effect",
+          "effectName": "Self-Propelled Program"
+        },
+        {
+          "dmxRange": [
+            201,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Red1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red1"
+      }
+    },
+    "Green1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green1"
+      }
+    },
+    "Blue1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue1"
+      }
+    },
+    "White1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White1"
+      }
+    },
+    "Red2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red2"
+      }
+    },
+    "Green2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green2"
+      }
+    },
+    "Blue2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue2"
+      }
+    },
+    "White2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White2"
+      }
+    },
+    "Red3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red3"
+      }
+    },
+    "Green3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green3"
+      }
+    },
+    "Blue3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue3"
+      }
+    },
+    "White3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White3"
+      }
+    },
+    "Red4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red4"
+      }
+    },
+    "Green4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green4"
+      }
+    },
+    "Blue4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue4"
+      }
+    },
+    "White4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White4"
+      }
+    },
+    "Red5": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red5"
+      }
+    },
+    "Green5": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green5"
+      }
+    },
+    "Blue5": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue5"
+      }
+    },
+    "White5": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White5"
+      }
+    },
+    "Red6": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red6"
+      }
+    },
+    "Green6": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green6"
+      }
+    },
+    "Blue6": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue6"
+      }
+    },
+    "White6": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White6"
+      }
+    },
+    "Red7": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red7"
+      }
+    },
+    "Green7": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green7"
+      }
+    },
+    "Blue7": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue7"
+      }
+    },
+    "White7": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White7"
+      }
+    },
+    "Shape": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "Close"
+        },
+        {
+          "dmxRange": [
+            1,
+            6
+          ],
+          "type": "Effect",
+          "effectName": "LED 01"
+        },
+        {
+          "dmxRange": [
+            7,
+            13
+          ],
+          "type": "Effect",
+          "effectName": "LED 02"
+        },
+        {
+          "dmxRange": [
+            14,
+            20
+          ],
+          "type": "Effect",
+          "effectName": "LED 03"
+        },
+        {
+          "dmxRange": [
+            21,
+            27
+          ],
+          "type": "Effect",
+          "effectName": "LED 04"
+        },
+        {
+          "dmxRange": [
+            28,
+            34
+          ],
+          "type": "Effect",
+          "effectName": "LED 05"
+        },
+        {
+          "dmxRange": [
+            35,
+            41
+          ],
+          "type": "Effect",
+          "effectName": "LED 06"
+        },
+        {
+          "dmxRange": [
+            42,
+            48
+          ],
+          "type": "Effect",
+          "effectName": "LED 07"
+        },
+        {
+          "dmxRange": [
+            49,
+            55
+          ],
+          "type": "Effect",
+          "effectName": "2 LEDs Light On, Have Static Shape 1"
+        },
+        {
+          "dmxRange": [
+            56,
+            62
+          ],
+          "type": "Effect",
+          "effectName": "2 LEDs Light On, Have Static Shape 2"
+        },
+        {
+          "dmxRange": [
+            63,
+            69
+          ],
+          "type": "Effect",
+          "effectName": "2 LEDs Light On, Have Static Shape 3"
+        },
+        {
+          "dmxRange": [
+            70,
+            76
+          ],
+          "type": "Effect",
+          "effectName": "Static Shape of 3LED Pendulums1"
+        },
+        {
+          "dmxRange": [
+            77,
+            83
+          ],
+          "type": "Effect",
+          "effectName": "Static Shape of 3LED Pendulums2"
+        },
+        {
+          "dmxRange": [
+            84,
+            90
+          ],
+          "type": "Effect",
+          "effectName": "Static Shape of 3LED Pendulums3"
+        },
+        {
+          "dmxRange": [
+            91,
+            97
+          ],
+          "type": "Effect",
+          "effectName": "Static Shape of 2LED Pendulums"
+        },
+        {
+          "dmxRange": [
+            98,
+            104
+          ],
+          "type": "Effect",
+          "effectName": "1 LED Opposite Angles Static Shape"
+        },
+        {
+          "dmxRange": [
+            105,
+            111
+          ],
+          "type": "Effect",
+          "effectName": "2 LEDs Opposite Angles Static Shape"
+        },
+        {
+          "dmxRange": [
+            112,
+            118
+          ],
+          "type": "Effect",
+          "effectName": "Slot Type Static Pattern"
+        },
+        {
+          "dmxRange": [
+            119,
+            125
+          ],
+          "type": "Effect",
+          "effectName": "3 LEDs with Flower Shape Static Pattern"
+        },
+        {
+          "dmxRange": [
+            126,
+            132
+          ],
+          "type": "Effect",
+          "effectName": "X Shape Static Shape"
+        },
+        {
+          "dmxRange": [
+            133,
+            139
+          ],
+          "type": "Effect",
+          "effectName": "Circle Shape Static Shape"
+        },
+        {
+          "dmxRange": [
+            140,
+            146
+          ],
+          "type": "Effect",
+          "effectName": "Single Bead Flow Dynamic Effect"
+        },
+        {
+          "dmxRange": [
+            147,
+            153
+          ],
+          "type": "Effect",
+          "effectName": "2 Beads Flow Dynamic Effect"
+        },
+        {
+          "dmxRange": [
+            154,
+            160
+          ],
+          "type": "Effect",
+          "effectName": "2 Pendulum Flow Dynamic Effect"
+        },
+        {
+          "dmxRange": [
+            161,
+            167
+          ],
+          "type": "Effect",
+          "effectName": "3 Pendulum Flow Dynamic Effect"
+        },
+        {
+          "dmxRange": [
+            168,
+            174
+          ],
+          "type": "Effect",
+          "effectName": "3 Tail Flowing Water Dynamic Effect"
+        },
+        {
+          "dmxRange": [
+            175,
+            181
+          ],
+          "type": "Effect",
+          "effectName": "3 Pendulum Flowing Water Dynamic Effect"
+        },
+        {
+          "dmxRange": [
+            182,
+            188
+          ],
+          "type": "Effect",
+          "effectName": "1 Opposite Angle Flowing Water Dynamic Effect"
+        },
+        {
+          "dmxRange": [
+            189,
+            195
+          ],
+          "type": "Effect",
+          "effectName": "2 Opposite Angle Flowing Water Dynamic Effect"
+        },
+        {
+          "dmxRange": [
+            196,
+            202
+          ],
+          "type": "Effect",
+          "effectName": "1 Shape Flowing Water Dynamic Effect"
+        },
+        {
+          "dmxRange": [
+            203,
+            209
+          ],
+          "type": "Effect",
+          "effectName": "X Shape Flowing Water Dynamic Effect"
+        },
+        {
+          "dmxRange": [
+            210,
+            216
+          ],
+          "type": "Effect",
+          "effectName": "Wavy Dynamic Flow Effect"
+        },
+        {
+          "dmxRange": [
+            217,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "Dynamic Effect of Petal Blooming"
+        },
+        {
+          "dmxRange": [
+            224,
+            230
+          ],
+          "type": "Effect",
+          "effectName": "Color Petal Booming Effect"
+        },
+        {
+          "dmxRange": [
+            231,
+            237
+          ],
+          "type": "Effect",
+          "effectName": "Color Petal Wave Effect"
+        },
+        {
+          "dmxRange": [
+            238,
+            244
+          ],
+          "type": "Effect",
+          "effectName": "Color Petal Rotation Effect"
+        },
+        {
+          "dmxRange": [
+            245,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Colorful Rotation Effect"
+        }
+      ]
+    },
+    "Shape Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Shape Back": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Graphic Background Color Selection"
+      }
+    },
+    "Back Dim": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Background Color Brightness"
+      }
+    },
+    "Hue": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Hue"
+      }
+    },
+    "Saturation": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Saturation"
+      }
+    },
+    "Intensity": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "17-channel",
+      "shortName": "17ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "CCT",
+        "Macro",
+        "Effect",
+        "Zoom",
+        "Reset"
+      ]
+    },
+    {
+      "name": "38-channel",
+      "shortName": "38ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "Red1",
+        "Green1",
+        "Blue1",
+        "White1",
+        "Red2",
+        "Green2",
+        "Blue2",
+        "White2",
+        "Red3",
+        "Green3",
+        "Blue3",
+        "White3",
+        "Red4",
+        "Green4",
+        "Blue4",
+        "White4",
+        "Red5",
+        "Green5",
+        "Blue5",
+        "White5",
+        "Red6",
+        "Green6",
+        "Blue6",
+        "White6",
+        "Red7",
+        "Green7",
+        "Blue7",
+        "White7",
+        "Zoom",
+        "Reset"
+      ]
+    },
+    {
+      "name": "18-channel",
+      "shortName": "18ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Macro",
+        "Shape",
+        "Shape Speed",
+        "Shape Back",
+        "Back Dim",
+        "Zoom",
+        "Reset"
+      ]
+    },
+    {
+      "name": "11-channel",
+      "shortName": "11ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Strobe",
+        "Hue",
+        "Saturation",
+        "Intensity",
+        "Zoom",
+        "Reset"
+      ]
+    }
+  ]
+}

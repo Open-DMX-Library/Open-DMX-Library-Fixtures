@@ -1,0 +1,591 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "IR 575S",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Nicols"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      490,
+      310,
+      240
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 11,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            8,
+            15
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            16,
+            131
+          ],
+          "type": "Effect",
+          "effectName": "Flash"
+        },
+        {
+          "dmxRange": [
+            132,
+            239
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            240,
+            247
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            248,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Gobo": {
+      "defaultValue": 10,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            21
+          ],
+          "type": "Effect",
+          "effectName": "Open"
+        },
+        {
+          "dmxRange": [
+            22,
+            42
+          ],
+          "type": "Effect",
+          "effectName": "Gobo 1"
+        },
+        {
+          "dmxRange": [
+            43,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Gobo 2"
+        },
+        {
+          "dmxRange": [
+            64,
+            84
+          ],
+          "type": "Effect",
+          "effectName": "Gobo 3"
+        },
+        {
+          "dmxRange": [
+            85,
+            105
+          ],
+          "type": "Effect",
+          "effectName": "Gobo 4"
+        },
+        {
+          "dmxRange": [
+            106,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Gobo 5"
+        },
+        {
+          "dmxRange": [
+            128,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "CCW Rotation F-S"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "CW Rotation S-F"
+        }
+      ]
+    },
+    "Color": {
+      "defaultValue": 9,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            18
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            19,
+            36
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            37,
+            54
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            55,
+            72
+          ],
+          "type": "ColorPreset",
+          "comment": "Orange",
+          "colors": [
+            "#ff9100"
+          ]
+        },
+        {
+          "dmxRange": [
+            73,
+            90
+          ],
+          "type": "ColorPreset",
+          "comment": "Magenta",
+          "colors": [
+            "#ff00ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            91,
+            108
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow",
+          "colors": [
+            "#ffff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            109,
+            127
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            128,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "CW Rotation F-S"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "CCW Rotation S-F"
+        }
+      ]
+    },
+    "Gobo rotation": {
+      "defaultValue": 63,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Position"
+        },
+        {
+          "dmxRange": [
+            128,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "CCW Rotation F-S"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "CW Rotation F-S"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Focus": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Focus linear"
+      }
+    },
+    "XY Speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "Movement": {
+      "defaultValue": 18,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "Effect",
+          "effectName": "Stop"
+        },
+        {
+          "dmxRange": [
+            8,
+            28
+          ],
+          "type": "Effect",
+          "effectName": "movement01"
+        },
+        {
+          "dmxRange": [
+            29,
+            49
+          ],
+          "type": "Effect",
+          "effectName": "movement02"
+        },
+        {
+          "dmxRange": [
+            50,
+            70
+          ],
+          "type": "Effect",
+          "effectName": "movement03"
+        },
+        {
+          "dmxRange": [
+            71,
+            91
+          ],
+          "type": "Effect",
+          "effectName": "movement04"
+        },
+        {
+          "dmxRange": [
+            92,
+            112
+          ],
+          "type": "Effect",
+          "effectName": "movement05"
+        },
+        {
+          "dmxRange": [
+            113,
+            133
+          ],
+          "type": "Effect",
+          "effectName": "movement06"
+        },
+        {
+          "dmxRange": [
+            134,
+            154
+          ],
+          "type": "Effect",
+          "effectName": "movement07"
+        },
+        {
+          "dmxRange": [
+            155,
+            175
+          ],
+          "type": "Effect",
+          "effectName": "movement08"
+        },
+        {
+          "dmxRange": [
+            176,
+            196
+          ],
+          "type": "Effect",
+          "effectName": "movement09"
+        },
+        {
+          "dmxRange": [
+            197,
+            217
+          ],
+          "type": "Effect",
+          "effectName": "movement10"
+        },
+        {
+          "dmxRange": [
+            218,
+            238
+          ],
+          "type": "Effect",
+          "effectName": "movement11"
+        },
+        {
+          "dmxRange": [
+            239,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "movement12"
+        }
+      ]
+    },
+    "Movement Range": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Wide-Small"
+      }
+    },
+    "Function": {
+      "defaultValue": 134,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            69
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            70,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "Enable BO XY Move"
+        },
+        {
+          "dmxRange": [
+            80,
+            89
+          ],
+          "type": "Effect",
+          "effectName": "Disable BO XY move"
+        },
+        {
+          "dmxRange": [
+            90,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Enable BO Color Change"
+        },
+        {
+          "dmxRange": [
+            100,
+            109
+          ],
+          "type": "Effect",
+          "effectName": "Disable BO Color Change"
+        },
+        {
+          "dmxRange": [
+            110,
+            119
+          ],
+          "type": "Effect",
+          "effectName": "Enable BO Gobo Change"
+        },
+        {
+          "dmxRange": [
+            120,
+            129
+          ],
+          "type": "Effect",
+          "effectName": "Disable BO Gobo Change"
+        },
+        {
+          "dmxRange": [
+            130,
+            139
+          ],
+          "type": "Effect",
+          "effectName": "Lamp On"
+        },
+        {
+          "dmxRange": [
+            140,
+            199
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            200,
+            209
+          ],
+          "type": "Maintenance",
+          "comment": "Reset All"
+        },
+        {
+          "dmxRange": [
+            210,
+            229
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            230,
+            239
+          ],
+          "type": "Effect",
+          "effectName": "Lamp Off"
+        },
+        {
+          "dmxRange": [
+            240,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "8-channel",
+      "shortName": "8ch",
+      "channels": [
+        "Pan",
+        "Tilt",
+        "Strobe",
+        "Gobo",
+        "Color",
+        "Gobo rotation",
+        "Dimmer",
+        "Focus"
+      ]
+    },
+    {
+      "name": "14-channel",
+      "shortName": "14ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "XY Speed",
+        "Movement",
+        "Movement Range",
+        "Function",
+        "Dimmer",
+        "Strobe",
+        "Gobo",
+        "Gobo rotation",
+        "Color",
+        "Focus"
+      ]
+    }
+  ]
+}

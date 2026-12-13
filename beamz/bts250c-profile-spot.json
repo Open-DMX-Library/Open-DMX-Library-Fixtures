@@ -1,0 +1,318 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "BTS250C Profile Spot",
+  "categories": [
+    "Color Changer"
+  ],
+  "meta": {
+    "authors": [
+      "BeamZ"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "power": 250,
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        36,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            4
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            5,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Color Temperature": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            4
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            5,
+            40
+          ],
+          "type": "ColorPreset",
+          "comment": "2800K",
+          "colors": [
+            "#ffaa5f"
+          ]
+        },
+        {
+          "dmxRange": [
+            41,
+            76
+          ],
+          "type": "ColorPreset",
+          "comment": "3089K",
+          "colors": [
+            "#ffb474"
+          ]
+        },
+        {
+          "dmxRange": [
+            77,
+            112
+          ],
+          "type": "ColorPreset",
+          "comment": "3200K",
+          "colors": [
+            "#ffb87b"
+          ]
+        },
+        {
+          "dmxRange": [
+            113,
+            148
+          ],
+          "type": "ColorPreset",
+          "comment": "4200K",
+          "colors": [
+            "#ffd3af"
+          ]
+        },
+        {
+          "dmxRange": [
+            149,
+            184
+          ],
+          "type": "ColorPreset",
+          "comment": "5600K",
+          "colors": [
+            "#ffefe1"
+          ]
+        },
+        {
+          "dmxRange": [
+            185,
+            220
+          ],
+          "type": "ColorPreset",
+          "comment": "7600K",
+          "colors": [
+            "#e4eaff"
+          ]
+        },
+        {
+          "dmxRange": [
+            221,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "8000K",
+          "colors": [
+            "#dde6ff"
+          ]
+        }
+      ]
+    },
+    "Color Fading": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            4
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            5,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Fading"
+        }
+      ]
+    },
+    "Color Macro": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            4
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            5,
+            130
+          ],
+          "type": "Effect",
+          "effectName": "Color Jump"
+        },
+        {
+          "dmxRange": [
+            131,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Fading"
+        }
+      ]
+    },
+    "Dimmer Mode": {
+      "defaultValue": 18,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            36
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            37,
+            73
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            74,
+            110
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            111,
+            147
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            148,
+            184
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            185,
+            221
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            222,
+            255
+          ],
+          "type": "Intensity"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "1-channel",
+      "shortName": "1ch",
+      "channels": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "10-channel",
+      "shortName": "10ch",
+      "channels": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Temperature",
+        "Color Fading",
+        "Color Macro",
+        "Dimmer Mode"
+      ]
+    }
+  ]
+}

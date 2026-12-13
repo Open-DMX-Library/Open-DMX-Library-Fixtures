@@ -1,0 +1,300 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "PLSC575ECN",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Proel"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      250,
+      190,
+      830
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 170,
+      "tiltMax": 110
+    }
+  },
+  "availableChannels": {
+    "Shutter": {
+      "defaultValue": 231,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            137
+          ],
+          "type": "Effect",
+          "effectName": "Strob"
+        },
+        {
+          "dmxRange": [
+            138,
+            230
+          ],
+          "type": "Effect",
+          "effectName": "dimmer"
+        },
+        {
+          "dmxRange": [
+            231,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Gobo": {
+      "defaultValue": 21,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            42
+          ],
+          "type": "Effect",
+          "effectName": "open"
+        },
+        {
+          "dmxRange": [
+            43,
+            85
+          ],
+          "type": "Effect",
+          "effectName": "gobo 1"
+        },
+        {
+          "dmxRange": [
+            86,
+            128
+          ],
+          "type": "Effect",
+          "effectName": "gobo 2"
+        },
+        {
+          "dmxRange": [
+            129,
+            171
+          ],
+          "type": "Effect",
+          "effectName": "gobo 3"
+        },
+        {
+          "dmxRange": [
+            172,
+            214
+          ],
+          "type": "Effect",
+          "effectName": "gobo 4"
+        },
+        {
+          "dmxRange": [
+            215,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "gobo 5"
+        }
+      ]
+    },
+    "Color": {
+      "defaultValue": 11,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            22
+          ],
+          "type": "ColorPreset",
+          "comment": "white",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            23,
+            45
+          ],
+          "type": "ColorPreset",
+          "comment": "red",
+          "colors": [
+            "#de005a"
+          ]
+        },
+        {
+          "dmxRange": [
+            46,
+            68
+          ],
+          "type": "ColorPreset",
+          "comment": "blue",
+          "colors": [
+            "#00009f"
+          ]
+        },
+        {
+          "dmxRange": [
+            69,
+            91
+          ],
+          "type": "ColorPreset",
+          "comment": "yellow",
+          "colors": [
+            "#e7de00"
+          ]
+        },
+        {
+          "dmxRange": [
+            92,
+            114
+          ],
+          "type": "ColorPreset",
+          "comment": "green",
+          "colors": [
+            "#1fef1f"
+          ]
+        },
+        {
+          "dmxRange": [
+            115,
+            137
+          ],
+          "type": "ColorPreset",
+          "comment": "4 colours",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            138,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "RLoop",
+          "colors": [
+            "#00ffec"
+          ]
+        }
+      ]
+    },
+    "GobRot": {
+      "defaultValue": 62,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            125
+          ],
+          "type": "Effect",
+          "effectName": "RLoop"
+        },
+        {
+          "dmxRange": [
+            126,
+            141
+          ],
+          "type": "Effect",
+          "effectName": "stop"
+        },
+        {
+          "dmxRange": [
+            142,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "LLoop"
+        }
+      ]
+    },
+    "prism": {
+      "defaultValue": 127,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "3Facet"
+        },
+        {
+          "dmxRange": [
+            128,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "halogen"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "discharge"
+        }
+      ]
+    },
+    "speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "EffectSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "X": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Y": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "8-channel",
+      "shortName": "8ch",
+      "channels": [
+        "Shutter",
+        "Gobo",
+        "Color",
+        "GobRot",
+        "prism",
+        "speed",
+        "X",
+        "Y"
+      ]
+    }
+  ]
+}

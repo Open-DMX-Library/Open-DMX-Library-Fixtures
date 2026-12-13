@@ -1,0 +1,159 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "TR-40 Laser",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Triton-Blue"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      100,
+      260
+    ],
+    "weight": 4200,
+    "power": 50,
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Patterns": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Patterns"
+      }
+    },
+    "Rotation": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Rotation"
+      }
+    },
+    "Zoom": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom"
+      }
+    },
+    "Pan": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Snapping Frequency": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Frequency"
+      }
+    },
+    "Color": {
+      "defaultValue": 63,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "ColorPreset",
+          "comment": "Double Color",
+          "colors": [
+            "#ffffff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            128,
+            169
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00bf00"
+          ]
+        },
+        {
+          "dmxRange": [
+            170,
+            211
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            212,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "Red / Green",
+          "colors": [
+            "#ff0000",
+            "#00bf00"
+          ]
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "8-channel",
+      "shortName": "8ch",
+      "channels": [
+        "Speed",
+        "Patterns",
+        "Rotation",
+        "Zoom",
+        "Pan",
+        "Tilt",
+        "Snapping Frequency",
+        "Color"
+      ]
+    }
+  ]
+}

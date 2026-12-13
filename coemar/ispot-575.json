@@ -1,0 +1,803 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "ISPOT 575",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Coemar"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        25,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 540,
+      "tiltMax": 300
+    }
+  },
+  "availableChannels": {
+    "X": {
+      "fineChannelAliases": [
+        "X fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Y": {
+      "fineChannelAliases": [
+        "Y fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Shutter": {
+      "defaultValue": 67,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "Effect",
+          "effectName": "Black"
+        },
+        {
+          "dmxRange": [
+            10,
+            66
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            67,
+            68
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            69,
+            125
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            126,
+            127
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            128,
+            184
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            185,
+            187
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            188,
+            244
+          ],
+          "type": "Effect",
+          "effectName": "StrobFlash"
+        },
+        {
+          "dmxRange": [
+            245,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Iris": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            129
+          ],
+          "type": "Effect",
+          "effectName": "IrisLinear"
+        },
+        {
+          "dmxRange": [
+            130,
+            189
+          ],
+          "type": "Effect",
+          "effectName": "IrisPulsOp"
+        },
+        {
+          "dmxRange": [
+            190,
+            192
+          ],
+          "type": "Effect",
+          "effectName": "Undef range 1"
+        },
+        {
+          "dmxRange": [
+            193,
+            251
+          ],
+          "type": "Effect",
+          "effectName": "IrisPulsRd"
+        },
+        {
+          "dmxRange": [
+            252,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Undef range 2"
+        }
+      ]
+    },
+    "Zoom": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom"
+      }
+    },
+    "Focus": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Focus"
+      }
+    },
+    "Gobo": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "Open"
+        },
+        {
+          "dmxRange": [
+            11,
+            40
+          ],
+          "type": "Effect",
+          "effectName": "Gobo01"
+        },
+        {
+          "dmxRange": [
+            41,
+            70
+          ],
+          "type": "Effect",
+          "effectName": "Gobo02"
+        },
+        {
+          "dmxRange": [
+            71,
+            100
+          ],
+          "type": "Effect",
+          "effectName": "Gobo03"
+        },
+        {
+          "dmxRange": [
+            101,
+            130
+          ],
+          "type": "Effect",
+          "effectName": "Gobo04"
+        },
+        {
+          "dmxRange": [
+            131,
+            160
+          ],
+          "type": "Effect",
+          "effectName": "Gobo05"
+        },
+        {
+          "dmxRange": [
+            161,
+            192
+          ],
+          "type": "Effect",
+          "effectName": "Gobo06"
+        },
+        {
+          "dmxRange": [
+            193,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "RLoop"
+        }
+      ]
+    },
+    "Gobo1Index": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "Undef range 1"
+        },
+        {
+          "dmxRange": [
+            11,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Index"
+        }
+      ]
+    },
+    "RotGobo": {
+      "defaultValue": 139,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            100
+          ],
+          "type": "Effect",
+          "effectName": "Index"
+        },
+        {
+          "dmxRange": [
+            101,
+            177
+          ],
+          "type": "Effect",
+          "effectName": "RLoop"
+        },
+        {
+          "dmxRange": [
+            178,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "LLoop"
+        }
+      ]
+    },
+    "Gobo2": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "Open"
+        },
+        {
+          "dmxRange": [
+            11,
+            40
+          ],
+          "type": "Effect",
+          "effectName": "Gobo01"
+        },
+        {
+          "dmxRange": [
+            41,
+            70
+          ],
+          "type": "Effect",
+          "effectName": "Gobo02"
+        },
+        {
+          "dmxRange": [
+            71,
+            100
+          ],
+          "type": "Effect",
+          "effectName": "Gobo03"
+        },
+        {
+          "dmxRange": [
+            101,
+            130
+          ],
+          "type": "Effect",
+          "effectName": "Gobo04"
+        },
+        {
+          "dmxRange": [
+            131,
+            160
+          ],
+          "type": "Effect",
+          "effectName": "Gobo05"
+        },
+        {
+          "dmxRange": [
+            161,
+            192
+          ],
+          "type": "Effect",
+          "effectName": "Gobo06"
+        },
+        {
+          "dmxRange": [
+            193,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "RLoop"
+        }
+      ]
+    },
+    "Gobo2Index": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "Undef range 1"
+        },
+        {
+          "dmxRange": [
+            11,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Index"
+        }
+      ]
+    },
+    "RotGobo2": {
+      "defaultValue": 139,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            100
+          ],
+          "type": "Effect",
+          "effectName": "Index"
+        },
+        {
+          "dmxRange": [
+            101,
+            177
+          ],
+          "type": "Effect",
+          "effectName": "RLoop"
+        },
+        {
+          "dmxRange": [
+            178,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "LLoop"
+        }
+      ]
+    },
+    "Prism": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "Open"
+        },
+        {
+          "dmxRange": [
+            11,
+            20
+          ],
+          "type": "Effect",
+          "effectName": "3Facet"
+        },
+        {
+          "dmxRange": [
+            21,
+            137
+          ],
+          "type": "Effect",
+          "effectName": "3FacetRight"
+        },
+        {
+          "dmxRange": [
+            138,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "3FacetRight-1"
+        }
+      ]
+    },
+    "Color": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            8,
+            27
+          ],
+          "type": "ColorPreset",
+          "comment": "Color01",
+          "colors": [
+            "#6fcf6f"
+          ]
+        },
+        {
+          "dmxRange": [
+            28,
+            47
+          ],
+          "type": "ColorPreset",
+          "comment": "Color02",
+          "colors": [
+            "#6fcf6f"
+          ]
+        },
+        {
+          "dmxRange": [
+            48,
+            67
+          ],
+          "type": "ColorPreset",
+          "comment": "Color03",
+          "colors": [
+            "#6fcf6f"
+          ]
+        },
+        {
+          "dmxRange": [
+            68,
+            87
+          ],
+          "type": "ColorPreset",
+          "comment": "Color04",
+          "colors": [
+            "#6fcf6f"
+          ]
+        },
+        {
+          "dmxRange": [
+            88,
+            107
+          ],
+          "type": "ColorPreset",
+          "comment": "Color05",
+          "colors": [
+            "#6fcf6f"
+          ]
+        },
+        {
+          "dmxRange": [
+            108,
+            127
+          ],
+          "type": "ColorPreset",
+          "comment": "Color06",
+          "colors": [
+            "#6fcf6f"
+          ]
+        },
+        {
+          "dmxRange": [
+            128,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "RLoop"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "LLoop"
+        }
+      ]
+    },
+    "Color2": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            8,
+            27
+          ],
+          "type": "ColorPreset",
+          "comment": "Color01",
+          "colors": [
+            "#6fcf6f"
+          ]
+        },
+        {
+          "dmxRange": [
+            28,
+            47
+          ],
+          "type": "ColorPreset",
+          "comment": "Color02",
+          "colors": [
+            "#6fcf6f"
+          ]
+        },
+        {
+          "dmxRange": [
+            48,
+            67
+          ],
+          "type": "ColorPreset",
+          "comment": "Color03",
+          "colors": [
+            "#6fcf6f"
+          ]
+        },
+        {
+          "dmxRange": [
+            68,
+            87
+          ],
+          "type": "ColorPreset",
+          "comment": "Color04",
+          "colors": [
+            "#6fcf6f"
+          ]
+        },
+        {
+          "dmxRange": [
+            88,
+            107
+          ],
+          "type": "ColorPreset",
+          "comment": "Color05",
+          "colors": [
+            "#6fcf6f"
+          ]
+        },
+        {
+          "dmxRange": [
+            108,
+            127
+          ],
+          "type": "ColorPreset",
+          "comment": "Color06",
+          "colors": [
+            "#6fcf6f"
+          ]
+        },
+        {
+          "dmxRange": [
+            128,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "RLoop"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "LLoop"
+        }
+      ]
+    },
+    "GobColPos": {
+      "defaultValue": 240,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "StepsColGob"
+        },
+        {
+          "dmxRange": [
+            11,
+            125
+          ],
+          "type": "Effect",
+          "effectName": "GobPos"
+        },
+        {
+          "dmxRange": [
+            126,
+            239
+          ],
+          "type": "Effect",
+          "effectName": "ColPos"
+        },
+        {
+          "dmxRange": [
+            240,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Default"
+        }
+      ]
+    },
+    "LAMP/SPEED": {
+      "defaultValue": 250,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "LampOff2"
+        },
+        {
+          "dmxRange": [
+            11,
+            29
+          ],
+          "type": "Effect",
+          "effectName": "Park"
+        },
+        {
+          "dmxRange": [
+            30,
+            65
+          ],
+          "type": "Maintenance",
+          "comment": "pan/tilt Reset"
+        },
+        {
+          "dmxRange": [
+            66,
+            100
+          ],
+          "type": "Maintenance",
+          "comment": "Reset2"
+        },
+        {
+          "dmxRange": [
+            101,
+            135
+          ],
+          "type": "Maintenance",
+          "comment": "Reset3"
+        },
+        {
+          "dmxRange": [
+            136,
+            170
+          ],
+          "type": "Maintenance",
+          "comment": "Reset4"
+        },
+        {
+          "dmxRange": [
+            171,
+            249
+          ],
+          "type": "Effect",
+          "effectName": "InhibAutoLens"
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "LampOn2"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "20-channel",
+      "shortName": "20ch",
+      "channels": [
+        "X",
+        "X fine",
+        "Y",
+        "Y fine",
+        "Dimmer",
+        "Shutter",
+        "Iris",
+        "Zoom",
+        "Focus",
+        "Gobo",
+        "Gobo1Index",
+        "RotGobo",
+        "Gobo2",
+        "Gobo2Index",
+        "RotGobo2",
+        "Prism",
+        "Color",
+        "Color2",
+        "GobColPos",
+        "LAMP/SPEED"
+      ]
+    }
+  ]
+}

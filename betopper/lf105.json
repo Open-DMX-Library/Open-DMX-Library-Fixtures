@@ -1,0 +1,349 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LF105",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "Betopper"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 150,
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Total Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Mode Selection": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "Dimming Mode"
+        },
+        {
+          "dmxRange": [
+            6,
+            55
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode"
+        },
+        {
+          "dmxRange": [
+            56,
+            155
+          ],
+          "type": "Effect",
+          "effectName": "Single Word Mode"
+        },
+        {
+          "dmxRange": [
+            156,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Double Word Mode"
+        }
+      ]
+    },
+    "Auto Mode Effect Selection": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Color Selection/Auto Effect/Sound Control",
+        "soundControlled": true
+      }
+    },
+    "Color Auto Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Single/Double Word Mode": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "Off"
+        },
+        {
+          "dmxRange": [
+            1,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Single Word Mode"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Double Word Mode"
+        }
+      ]
+    },
+    "Single/Double (Left) Word Mode": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Mode Selection"
+        }
+      ]
+    },
+    "Single/Double (Left) Word Color Selection": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            237
+          ],
+          "type": "Effect",
+          "effectName": "Color Selection"
+        },
+        {
+          "dmxRange": [
+            238,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Auto Effect"
+        }
+      ]
+    },
+    "Double (Right) Word Mode": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Mode Selection"
+        }
+      ]
+    },
+    "Double (Right) Word Color Selection": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            237
+          ],
+          "type": "Effect",
+          "effectName": "Color Selection"
+        },
+        {
+          "dmxRange": [
+            238,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Auto Effect"
+        }
+      ]
+    },
+    "Auto Mode": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            84
+          ],
+          "type": "Effect",
+          "effectName": "Color Selection Mode"
+        },
+        {
+          "dmxRange": [
+            85,
+            169
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode"
+        },
+        {
+          "dmxRange": [
+            170,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Control Mode",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Auto Effect Color Selection": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Selection"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "8-channel",
+      "shortName": "8ch",
+      "channels": [
+        "Total Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe",
+        "Mode Selection",
+        "Auto Mode Effect Selection",
+        "Color Auto Speed"
+      ]
+    },
+    {
+      "name": "9-channel",
+      "shortName": "9ch",
+      "channels": [
+        "Total Dimmer",
+        "Strobe",
+        "Single/Double Word Mode",
+        "Single/Double (Left) Word Mode",
+        "Single/Double (Left) Word Color Selection",
+        "Color Auto Speed",
+        "Double (Right) Word Mode",
+        "Double (Right) Word Color Selection",
+        "Color Auto Speed"
+      ]
+    },
+    {
+      "name": "15-channel",
+      "shortName": "15ch",
+      "channels": [
+        "Total Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "Mode Selection",
+        "Auto Mode",
+        "Auto Mode Effect Selection",
+        "Single/Double (Left) Word Mode",
+        "Single/Double (Left) Word Color Selection",
+        "Color Auto Speed",
+        "Double (Right) Word Mode",
+        "Double (Right) Word Color Selection",
+        "Color Auto Speed",
+        "Auto Effect Color Selection"
+      ]
+    }
+  ]
+}

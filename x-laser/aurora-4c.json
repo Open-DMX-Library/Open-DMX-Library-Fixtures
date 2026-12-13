@@ -1,0 +1,258 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Aurora 4C",
+  "categories": [
+    "Other"
+  ],
+  "meta": {
+    "authors": [
+      "X-Laser"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      560,
+      220,
+      160
+    ],
+    "weight": 9200,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Mode": {
+      "defaultValue": 24,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            49
+          ],
+          "type": "Effect",
+          "effectName": "Laser Off"
+        },
+        {
+          "dmxRange": [
+            50,
+            100
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode"
+        },
+        {
+          "dmxRange": [
+            101,
+            150
+          ],
+          "type": "Effect",
+          "effectName": "Sound Active Mode",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            151,
+            200
+          ],
+          "type": "Effect",
+          "effectName": "Static DMX Pattern"
+        },
+        {
+          "dmxRange": [
+            201,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Dynamic DMX Patterns"
+        }
+      ]
+    },
+    "Pattern Selection": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Static-Dynamic Patterns"
+      }
+    },
+    "Animation Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Scan Rate": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Speed"
+      }
+    },
+    "X Axis Position": {
+      "defaultValue": 50,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            100
+          ],
+          "type": "Effect",
+          "effectName": "Left to Right"
+        },
+        {
+          "dmxRange": [
+            101,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Movement Presets"
+        }
+      ]
+    },
+    "Static Pattern Size": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            1
+          ],
+          "type": "Maintenance",
+          "comment": "Pattern Preset"
+        },
+        {
+          "dmxRange": [
+            2,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Small to Large with Steps"
+        },
+        {
+          "dmxRange": [
+            64,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Small to Large Animated"
+        },
+        {
+          "dmxRange": [
+            96,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Large to Small Animated"
+        },
+        {
+          "dmxRange": [
+            128,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Shrinking and Growing Animated"
+        },
+        {
+          "dmxRange": [
+            160,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Size Static at Last Position"
+        }
+      ]
+    },
+    "Shutter": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "No Strobing"
+        },
+        {
+          "dmxRange": [
+            11,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Mirror": {
+      "defaultValue": 39,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "Large to Small with Steps"
+        },
+        {
+          "dmxRange": [
+            80,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Small to Large with Steps"
+        },
+        {
+          "dmxRange": [
+            128,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "Shrinking and Growing Animated"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Size Static at Last Position"
+        }
+      ]
+    },
+    "Color-Aperture Selection": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Maintenance",
+        "comment": "Color-Aperture Selection Presets"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "9-channel",
+      "shortName": "9ch",
+      "channels": [
+        "Mode",
+        "Pattern Selection",
+        "Animation Speed",
+        "Scan Rate",
+        "X Axis Position",
+        "Static Pattern Size",
+        "Shutter",
+        "Mirror",
+        "Color-Aperture Selection"
+      ]
+    }
+  ]
+}

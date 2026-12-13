@@ -1,0 +1,105 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Hungaroflash - EURODMX",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      350,
+      370,
+      180
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Flash Rate": {
+      "defaultValue": 12,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            25
+          ],
+          "type": "Effect",
+          "effectName": "No Flash"
+        },
+        {
+          "dmxRange": [
+            26,
+            229
+          ],
+          "type": "Effect",
+          "effectName": "Flash Rate"
+        },
+        {
+          "dmxRange": [
+            230,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Continuous Blinder Effect"
+        }
+      ]
+    },
+    "Flash Intensity": {
+      "defaultValue": 1,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            3
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            4,
+            255
+          ],
+          "type": "Intensity"
+        }
+      ]
+    },
+    "Flash Duration": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Flash Duration"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "2-channel",
+      "shortName": "2ch",
+      "channels": [
+        "Flash Rate",
+        "Flash Intensity"
+      ]
+    },
+    {
+      "name": "2-channel (2)",
+      "shortName": "2ch",
+      "channels": [
+        "Flash Intensity",
+        "Flash Duration"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Hero Mirror",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Varytec"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 40,
+    "bulb": {
+      "type": "led",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 540,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt Rotation": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Macro": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            8,
+            32
+          ],
+          "type": "Effect",
+          "effectName": "Preprogrammed Automatic Show 01"
+        },
+        {
+          "dmxRange": [
+            33,
+            58
+          ],
+          "type": "Effect",
+          "effectName": "Preprogrammed Automatic Show 02"
+        },
+        {
+          "dmxRange": [
+            59,
+            84
+          ],
+          "type": "Effect",
+          "effectName": "Preprogrammed Automatic Show 03"
+        },
+        {
+          "dmxRange": [
+            85,
+            110
+          ],
+          "type": "Effect",
+          "effectName": "Preprogrammed Automatic Show 04"
+        },
+        {
+          "dmxRange": [
+            111,
+            136
+          ],
+          "type": "Effect",
+          "effectName": "Preprogrammed Automatic Show 05"
+        },
+        {
+          "dmxRange": [
+            137,
+            162
+          ],
+          "type": "Effect",
+          "effectName": "Preprogrammed Automatic Show 06"
+        },
+        {
+          "dmxRange": [
+            163,
+            188
+          ],
+          "type": "Effect",
+          "effectName": "Preprogrammed Automatic Show 07"
+        },
+        {
+          "dmxRange": [
+            189,
+            214
+          ],
+          "type": "Effect",
+          "effectName": "Preprogrammed Automatic Show 08"
+        },
+        {
+          "dmxRange": [
+            215,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Control Pan/Tilt",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Pan/Tilt Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "Reset": {
+      "defaultValue": 94,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            189
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            190,
+            210
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        },
+        {
+          "dmxRange": [
+            211,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Pan",
+        "Tilt",
+        "Tilt Rotation",
+        "Macro"
+      ]
+    },
+    {
+      "name": "8-channel",
+      "shortName": "8ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Tilt Rotation",
+        "Macro",
+        "Reset"
+      ]
+    }
+  ]
+}

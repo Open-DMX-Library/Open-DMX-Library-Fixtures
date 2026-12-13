@@ -1,0 +1,509 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LiteTek Laser Spot 3W",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 3,
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Pan/Tilt Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Reset": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            250
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Auto/Sound Control Trigger": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            26
+          ],
+          "type": "Effect",
+          "effectName": "Default Self-Moving Speed"
+        },
+        {
+          "dmxRange": [
+            27,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Choose the Self-Speed"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Select the Voice-Control Sensitivity"
+        }
+      ]
+    },
+    "Pattern/Effects Library": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Pattern/Effects Library"
+      }
+    },
+    "Pattern Selection": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Pattern Selection"
+      }
+    },
+    "Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Pattern Size": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Size"
+      }
+    },
+    "Horizontal Position": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Horizontal Position"
+      }
+    },
+    "Vertical Position": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Vertical Position"
+      }
+    },
+    "Color": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Fixed Color Selection"
+        },
+        {
+          "dmxRange": [
+            64,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Fixed Color/Changing Effect Speed Selection"
+        },
+        {
+          "dmxRange": [
+            96,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Color Change Effect Speed Selection"
+        },
+        {
+          "dmxRange": [
+            128,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Color Changing/Flow Effect Speed Selection"
+        },
+        {
+          "dmxRange": [
+            160,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Running Water Effect Speed Selection 01"
+        },
+        {
+          "dmxRange": [
+            192,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "Running Water Effect Speed Selection 02"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Gradient Drawing Effect Speed Selection"
+        }
+      ]
+    },
+    "Color Macros": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Macros"
+        }
+      ]
+    },
+    "Line/Point Scan Speed": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Line Scan Speed Selection"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Point Scan Speed Selection"
+        }
+      ]
+    },
+    "Rotate Z": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Angle Selection"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Speed Selection"
+        }
+      ]
+    },
+    "Rotate X": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Angle Selection"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Speed Selection"
+        }
+      ]
+    },
+    "Rotate Y": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Angle Selection"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Speed Selection"
+        }
+      ]
+    },
+    "Horizontal Movement": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Horizontal Movement"
+      }
+    },
+    "Vertical Movement": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Vertical Movement"
+      }
+    },
+    "Zoom Effects": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom Effects"
+      }
+    },
+    "Gradual Drawing": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Gradual Drawing"
+        }
+      ]
+    },
+    "Waves": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Horizontal Waves"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Vertical Waves"
+        }
+      ]
+    },
+    "LED Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "LED Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "LED Red"
+      }
+    },
+    "LED Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "LED Green"
+      }
+    },
+    "LED Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "LED Blue"
+      }
+    },
+    "LED Effects": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "Effect",
+          "effectName": "Auto"
+        },
+        {
+          "dmxRange": [
+            8,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Effect Selection"
+        }
+      ]
+    },
+    "LED Effects Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "LED Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "32-channel",
+      "shortName": "32ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Reset",
+        "Dimmer",
+        "Auto/Sound Control Trigger",
+        "Pattern/Effects Library",
+        "Pattern Selection",
+        "Strobe",
+        "Pattern Size",
+        "Horizontal Position",
+        "Vertical Position",
+        "Color",
+        "Color Macros",
+        "Line/Point Scan Speed",
+        "Rotate Z",
+        "Rotate X",
+        "Rotate Y",
+        "Horizontal Movement",
+        "Vertical Movement",
+        "Zoom Effects",
+        "Gradual Drawing",
+        "Waves",
+        "LED Dimmer",
+        "LED Red",
+        "LED Green",
+        "LED Blue",
+        "LED Effects",
+        "LED Effects Speed",
+        "LED Strobe"
+      ]
+    }
+  ]
+}

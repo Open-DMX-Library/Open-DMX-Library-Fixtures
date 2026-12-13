@@ -1,0 +1,790 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "EYE-19 HCL ZOOM",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Futurelight"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 300,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        52,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 630,
+      "tiltMax": 265
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Pan/Tilt Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "Shutter, Strobe Function": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "Effect",
+          "effectName": "Normal Shutter Functions"
+        },
+        {
+          "dmxRange": [
+            16,
+            31
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            32,
+            47
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            48,
+            63
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            64,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Shutter, Strobe": {
+      "defaultValue": 239,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            31
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            32,
+            223
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Dimmer": {
+      "fineChannelAliases": [
+        "Dimmer fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Color Function": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            16,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "Color Temperature Correction"
+        },
+        {
+          "dmxRange": [
+            32,
+            47
+          ],
+          "type": "Effect",
+          "effectName": "Forwards Rainbow Effect"
+        },
+        {
+          "dmxRange": [
+            48,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Backwards Rainbow Effect"
+        },
+        {
+          "dmxRange": [
+            64,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "Color-Change Linear"
+        },
+        {
+          "dmxRange": [
+            80,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Color Bounce"
+        },
+        {
+          "dmxRange": [
+            96,
+            111
+          ],
+          "type": "Effect",
+          "effectName": "Color Wheel EFfect"
+        },
+        {
+          "dmxRange": [
+            112,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Color Presets 1": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Color Temperature/Rotation/Chase/Effect"
+      }
+    },
+    "Color Presets 2": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ColorPreset",
+          "comment": "Black",
+          "colors": [
+            "#000000"
+          ]
+        },
+        {
+          "dmxRange": [
+            1,
+            1
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            2,
+            2
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            3,
+            3
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            4,
+            4
+          ],
+          "type": "ColorPreset",
+          "comment": "Lime",
+          "colors": [
+            "#ccff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            5,
+            5
+          ],
+          "type": "ColorPreset",
+          "comment": "Amber",
+          "colors": [
+            "#ffbb00"
+          ]
+        },
+        {
+          "dmxRange": [
+            6,
+            6
+          ],
+          "type": "ColorPreset",
+          "comment": "Cyan",
+          "colors": [
+            "#00ffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            7,
+            7
+          ],
+          "type": "ColorPreset",
+          "comment": "All",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            8,
+            32
+          ],
+          "type": "Effect",
+          "effectName": "Red 0 Green Up Blue 100 Lime 0 Amber 0 Cyan 0"
+        },
+        {
+          "dmxRange": [
+            33,
+            57
+          ],
+          "type": "Effect",
+          "effectName": "Red 0 Green 100 Blue Down Lime 0 Amber 0 Cyan 0"
+        },
+        {
+          "dmxRange": [
+            58,
+            82
+          ],
+          "type": "Effect",
+          "effectName": "Red 0 Green 100 Blue 0 Lime Up Amber 0 Cyan 0"
+        },
+        {
+          "dmxRange": [
+            83,
+            107
+          ],
+          "type": "Effect",
+          "effectName": "Red 0 Green Down Blue 0 Lime 100 Amber 0 Cyan 0"
+        },
+        {
+          "dmxRange": [
+            108,
+            132
+          ],
+          "type": "Effect",
+          "effectName": "Red 0 Green 0 Blue 0 Lime 100 Amber Up Cyan 0"
+        },
+        {
+          "dmxRange": [
+            133,
+            157
+          ],
+          "type": "Effect",
+          "effectName": "Red 0Green 0 Blue 0 Lime Down Amber 100 Cyan 0"
+        },
+        {
+          "dmxRange": [
+            158,
+            182
+          ],
+          "type": "Effect",
+          "effectName": "Red 0 Green 0 Blue 0 Lime 0 Amber 100 Cyan Up"
+        },
+        {
+          "dmxRange": [
+            183,
+            207
+          ],
+          "type": "Effect",
+          "effectName": "Red 0 Green 0 Blue 0 Lime 0 Amber Down Cyan 100"
+        },
+        {
+          "dmxRange": [
+            208,
+            232
+          ],
+          "type": "Effect",
+          "effectName": "Red Up Green 0 Blue 0 Lime 0 Amber 0 Cyan 100"
+        },
+        {
+          "dmxRange": [
+            233,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Red 100 Green 0 Blue 0 Lime 0 Amber 0 Cyan Down"
+        }
+      ]
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Lime": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Lime"
+      }
+    },
+    "Amber": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Amber"
+      }
+    },
+    "Cyan": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Cyan"
+      }
+    },
+    "Zoom": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom linear"
+      }
+    },
+    "Reset": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            8,
+            15
+          ],
+          "type": "Maintenance",
+          "comment": "Reset All Motors"
+        },
+        {
+          "dmxRange": [
+            16,
+            23
+          ],
+          "type": "Maintenance",
+          "comment": "Reset only Pan/Tilt"
+        },
+        {
+          "dmxRange": [
+            24,
+            47
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            48,
+            55
+          ],
+          "type": "Maintenance",
+          "comment": "Reset Other Motors"
+        },
+        {
+          "dmxRange": [
+            56,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Display Off"
+        },
+        {
+          "dmxRange": [
+            64,
+            71
+          ],
+          "type": "Effect",
+          "effectName": "Display On"
+        },
+        {
+          "dmxRange": [
+            72,
+            87
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            88,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Hibernation"
+        },
+        {
+          "dmxRange": [
+            96,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Pan/Tilt Function": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Red1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red1"
+      }
+    },
+    "Green1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green1"
+      }
+    },
+    "Blue1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue1"
+      }
+    },
+    "Lime1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Lime1"
+      }
+    },
+    "Amber1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Amber1"
+      }
+    },
+    "Cyan1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Cyan1"
+      }
+    },
+    "Red2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red2"
+      }
+    },
+    "Green2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green2"
+      }
+    },
+    "Blue2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue2"
+      }
+    },
+    "Lime2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Lime2"
+      }
+    },
+    "Amber2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Amber2"
+      }
+    },
+    "Cyan2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Cyan2"
+      }
+    },
+    "Shutter, Strobe (2)": {
+      "defaultValue": 239,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            31
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            32,
+            63
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            64,
+            95
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            96,
+            127
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            128,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Pulse Effect"
+        },
+        {
+          "dmxRange": [
+            160,
+            191
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            192,
+            223
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "20-channel",
+      "shortName": "20ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Shutter, Strobe Function",
+        "Shutter, Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Color Function",
+        "Color Presets 1",
+        "Color Presets 2",
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Amber",
+        "Cyan",
+        "Zoom",
+        "Reset"
+      ]
+    },
+    {
+      "name": "33-channel",
+      "shortName": "33ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Pan/Tilt Function",
+        "Shutter, Strobe Function",
+        "Shutter, Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Color Function",
+        "Color Presets 1",
+        "Color Presets 2",
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Amber",
+        "Cyan",
+        "Zoom",
+        "Red1",
+        "Green1",
+        "Blue1",
+        "Lime1",
+        "Amber1",
+        "Cyan1",
+        "Red2",
+        "Green2",
+        "Blue2",
+        "Lime2",
+        "Amber2",
+        "Cyan2",
+        "Reset"
+      ]
+    },
+    {
+      "name": "16-channel",
+      "shortName": "16ch",
+      "channels": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Shutter, Strobe (2)",
+        "Dimmer",
+        "Color Function",
+        "Color Presets 1",
+        "Color Presets 2",
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Amber",
+        "Cyan",
+        "Zoom",
+        "Reset"
+      ]
+    },
+    {
+      "name": "19-channel",
+      "shortName": "19ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Shutter, Strobe (2)",
+        "Dimmer",
+        "Dimmer fine",
+        "Color Function",
+        "Color Presets 1",
+        "Color Presets 2",
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Amber",
+        "Cyan",
+        "Zoom",
+        "Reset"
+      ]
+    }
+  ]
+}

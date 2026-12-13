@@ -1,0 +1,889 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "COMET S LED Moving Strobe Light (CW&WW 2IN1)",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "tiltMax": 185
+    }
+  },
+  "availableChannels": {
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Master Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Beam Strobe Mode": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            6,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Beam Cold White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Beam Cold White"
+      }
+    },
+    "Beam Warm White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Beam Warm White"
+      }
+    },
+    "RGB Plate Strobe": {
+      "defaultValue": 9,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            10,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Plate Red"
+      }
+    },
+    "Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Plate Green"
+      }
+    },
+    "Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Plate Blue"
+      }
+    },
+    "CTO": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "CTO"
+        }
+      ]
+    },
+    "Beam Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Beam CTO": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "CTO"
+        }
+      ]
+    },
+    "Beam Strobe Macro": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            16,
+            57
+          ],
+          "type": "Effect",
+          "effectName": "Macro 01"
+        },
+        {
+          "dmxRange": [
+            58,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Macro 02"
+        },
+        {
+          "dmxRange": [
+            100,
+            141
+          ],
+          "type": "Effect",
+          "effectName": "Macro 03"
+        },
+        {
+          "dmxRange": [
+            142,
+            183
+          ],
+          "type": "Effect",
+          "effectName": "Macro 04"
+        },
+        {
+          "dmxRange": [
+            184,
+            225
+          ],
+          "type": "Effect",
+          "effectName": "Macro 05"
+        },
+        {
+          "dmxRange": [
+            226,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Macro 06"
+        }
+      ]
+    },
+    "Beam Strobe Macro Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Beam Strobe Dimming Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "RGB Plate Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "RGB Plate Macro": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            4
+          ],
+          "type": "Effect",
+          "effectName": "Off"
+        },
+        {
+          "dmxRange": [
+            5,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Macro 01-51"
+        }
+      ]
+    },
+    "RGB Plate Macro Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "RGB Plate Dimming Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "RGB Plate Macro Color": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Macro Color"
+        }
+      ]
+    },
+    "1. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Plate Red"
+      }
+    },
+    "1. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Plate Green"
+      }
+    },
+    "1. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Plate Blue"
+      }
+    },
+    "2. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Plate Red"
+      }
+    },
+    "2. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Plate Green"
+      }
+    },
+    "2. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Plate Blue"
+      }
+    },
+    "3. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Plate Red"
+      }
+    },
+    "3. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Plate Green"
+      }
+    },
+    "3. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Plate Blue"
+      }
+    },
+    "4. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Plate Red"
+      }
+    },
+    "4. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Plate Green"
+      }
+    },
+    "4. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Plate Blue"
+      }
+    },
+    "5. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. Plate Red"
+      }
+    },
+    "5. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. Plate Green"
+      }
+    },
+    "5. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. Plate Blue"
+      }
+    },
+    "6. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6. Plate Red"
+      }
+    },
+    "6. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6. Plate Green"
+      }
+    },
+    "6. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6. Plate Blue"
+      }
+    },
+    "7. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7. Plate Red"
+      }
+    },
+    "7. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7. Plate Green"
+      }
+    },
+    "7. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7. Plate Blue"
+      }
+    },
+    "8. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "8. Plate Red"
+      }
+    },
+    "8. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "8. Plate Green"
+      }
+    },
+    "8. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "8. Plate Blue"
+      }
+    },
+    "9. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "9. Plate Red"
+      }
+    },
+    "9. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "9. Plate Green"
+      }
+    },
+    "9. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "9. Plate Blue"
+      }
+    },
+    "10. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "10. Plate Red"
+      }
+    },
+    "10. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "10. Plate Green"
+      }
+    },
+    "10. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "10. Plate Blue"
+      }
+    },
+    "11. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "11. Plate Red"
+      }
+    },
+    "11. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "11. Plate Green"
+      }
+    },
+    "11. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "11. Plate Blue"
+      }
+    },
+    "12. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "12. Plate Red"
+      }
+    },
+    "12. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "12. Plate Green"
+      }
+    },
+    "12. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "12. Plate Blue"
+      }
+    },
+    "13. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "13. Plate Red"
+      }
+    },
+    "13. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "13. Plate Green"
+      }
+    },
+    "13. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "13. Plate Blue"
+      }
+    },
+    "14. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "14. Plate Red"
+      }
+    },
+    "14. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "14. Plate Green"
+      }
+    },
+    "14. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "14. Plate Blue"
+      }
+    },
+    "15. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "15. Plate Red"
+      }
+    },
+    "15. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "15. Plate Green"
+      }
+    },
+    "15. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "15. Plate Blue"
+      }
+    },
+    "16. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "16. Plate Red"
+      }
+    },
+    "16. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "16. Plate Green"
+      }
+    },
+    "16. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "16. Plate Blue"
+      }
+    },
+    "17. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "17. Plate Red"
+      }
+    },
+    "17. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "17. Plate Green"
+      }
+    },
+    "17. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "17. Plate Blue"
+      }
+    },
+    "18. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "18. Plate Red"
+      }
+    },
+    "18. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "18. Plate Green"
+      }
+    },
+    "18. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "18. Plate Blue"
+      }
+    },
+    "19. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "19. Plate Red"
+      }
+    },
+    "19. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "19. Plate Green"
+      }
+    },
+    "19. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "19. Plate Blue"
+      }
+    },
+    "20. Plate Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "20. Plate Red"
+      }
+    },
+    "20. Plate Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "20. Plate Green"
+      }
+    },
+    "20. Plate Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "20. Plate Blue"
+      }
+    },
+    "1. Beam Cold White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Beam Cold White"
+      }
+    },
+    "1. Beam Warm White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1. Beam Warm White"
+      }
+    },
+    "2. Beam Cold White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Beam Cold White"
+      }
+    },
+    "2. Beam Warm White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2. Beam Warm White"
+      }
+    },
+    "3. Beam Cold White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Beam Cold White"
+      }
+    },
+    "3. Beam Warm White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3. Beam Warm White"
+      }
+    },
+    "4. Beam Cold White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Beam Cold White"
+      }
+    },
+    "4. Beam Warm White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4. Beam Warm White"
+      }
+    },
+    "5. Beam Cold White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. Beam Cold White"
+      }
+    },
+    "5. Beam Warm White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "5. Beam Warm White"
+      }
+    },
+    "6. Beam Cold White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6. Beam Cold White"
+      }
+    },
+    "6. Beam Warm White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "6. Beam Warm White"
+      }
+    },
+    "7. Beam Cold White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7. Beam Cold White"
+      }
+    },
+    "7. Beam Warm White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "7. Beam Warm White"
+      }
+    },
+    "8. Beam Cold White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "8. Beam Cold White"
+      }
+    },
+    "8. Beam Warm White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "8. Beam Warm White"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "10-channel",
+      "shortName": "10ch",
+      "channels": [
+        "Tilt",
+        "Master Dimmer",
+        "Beam Strobe Mode",
+        "Beam Cold White",
+        "Beam Warm White",
+        "RGB Plate Strobe",
+        "Plate Red",
+        "Plate Green",
+        "Plate Blue",
+        "CTO"
+      ]
+    },
+    {
+      "name": "20-channel",
+      "shortName": "20ch",
+      "channels": [
+        "Tilt",
+        "Tilt fine",
+        "Beam Dimmer",
+        "Beam Cold White",
+        "Beam Warm White",
+        "Beam CTO",
+        "Beam Strobe Mode",
+        "Beam Strobe Macro",
+        "Beam Strobe Macro Speed",
+        "Beam Strobe Dimming Speed",
+        "RGB Plate Dimmer",
+        "Plate Red",
+        "Plate Green",
+        "Plate Blue",
+        "RGB Plate Strobe",
+        "RGB Plate Macro",
+        "RGB Plate Macro Speed",
+        "RGB Plate Dimming Speed",
+        "RGB Plate Macro Color",
+        "Master Dimmer"
+      ]
+    },
+    {
+      "name": "77-channel",
+      "shortName": "77ch",
+      "channels": [
+        "Tilt",
+        "1. Plate Red",
+        "1. Plate Green",
+        "1. Plate Blue",
+        "2. Plate Red",
+        "2. Plate Green",
+        "2. Plate Blue",
+        "3. Plate Red",
+        "3. Plate Green",
+        "3. Plate Blue",
+        "4. Plate Red",
+        "4. Plate Green",
+        "4. Plate Blue",
+        "5. Plate Red",
+        "5. Plate Green",
+        "5. Plate Blue",
+        "6. Plate Red",
+        "6. Plate Green",
+        "6. Plate Blue",
+        "7. Plate Red",
+        "7. Plate Green",
+        "7. Plate Blue",
+        "8. Plate Red",
+        "8. Plate Green",
+        "8. Plate Blue",
+        "9. Plate Red",
+        "9. Plate Green",
+        "9. Plate Blue",
+        "10. Plate Red",
+        "10. Plate Green",
+        "10. Plate Blue",
+        "11. Plate Red",
+        "11. Plate Green",
+        "11. Plate Blue",
+        "12. Plate Red",
+        "12. Plate Green",
+        "12. Plate Blue",
+        "13. Plate Red",
+        "13. Plate Green",
+        "13. Plate Blue",
+        "14. Plate Red",
+        "14. Plate Green",
+        "14. Plate Blue",
+        "15. Plate Red",
+        "15. Plate Green",
+        "15. Plate Blue",
+        "16. Plate Red",
+        "16. Plate Green",
+        "16. Plate Blue",
+        "17. Plate Red",
+        "17. Plate Green",
+        "17. Plate Blue",
+        "18. Plate Red",
+        "18. Plate Green",
+        "18. Plate Blue",
+        "19. Plate Red",
+        "19. Plate Green",
+        "19. Plate Blue",
+        "20. Plate Red",
+        "20. Plate Green",
+        "20. Plate Blue",
+        "1. Beam Cold White",
+        "1. Beam Warm White",
+        "2. Beam Cold White",
+        "2. Beam Warm White",
+        "3. Beam Cold White",
+        "3. Beam Warm White",
+        "4. Beam Cold White",
+        "4. Beam Warm White",
+        "5. Beam Cold White",
+        "5. Beam Warm White",
+        "6. Beam Cold White",
+        "6. Beam Warm White",
+        "7. Beam Cold White",
+        "7. Beam Warm White",
+        "8. Beam Cold White",
+        "8. Beam Warm White"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LX-100RGY",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "WORK"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        1,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 300
+    }
+  },
+  "availableChannels": {
+    "Shutter": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            100
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            101,
+            200
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            201,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Pattern": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Slection"
+      }
+    },
+    "X": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Y": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Scan Speed": {
+      "capability": {
+        "type": "EffectSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Dyn Speed": {
+      "capability": {
+        "type": "EffectSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "STA Speed": {
+      "capability": {
+        "type": "EffectSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Color": {
+      "defaultValue": 22,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            44
+          ],
+          "type": "ColorPreset",
+          "comment": "1 color",
+          "colors": [
+            "#bf5f00"
+          ]
+        },
+        {
+          "dmxRange": [
+            45,
+            134
+          ],
+          "type": "ColorPreset",
+          "comment": "2 colors",
+          "colors": [
+            "#00008f"
+          ]
+        },
+        {
+          "dmxRange": [
+            135,
+            224
+          ],
+          "type": "ColorPreset",
+          "comment": "3 colors",
+          "colors": [
+            "#5fff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            225,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "multicolor random",
+          "colors": [
+            "#00ffec"
+          ]
+        }
+      ]
+    },
+    "COL. SEGMENT": {
+      "capability": {
+        "type": "Maintenance",
+        "comment": "Preset"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "9-channel",
+      "shortName": "9ch",
+      "channels": [
+        "Shutter",
+        "Pattern",
+        "X",
+        "Y",
+        "Scan Speed",
+        "Dyn Speed",
+        "STA Speed",
+        "Color",
+        "COL. SEGMENT"
+      ]
+    }
+  ]
+}

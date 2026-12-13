@@ -1,0 +1,136 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "BrickLed UV",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "OXO"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      330,
+      70,
+      180
+    ],
+    "weight": 2200,
+    "power": 28,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Program Selection": {
+      "defaultValue": 15,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            30
+          ],
+          "type": "Effect",
+          "effectName": "Dimmer"
+        },
+        {
+          "dmxRange": [
+            31,
+            61
+          ],
+          "type": "Effect",
+          "effectName": "Strobe"
+        },
+        {
+          "dmxRange": [
+            62,
+            92
+          ],
+          "type": "Effect",
+          "effectName": "Increase Intensity"
+        },
+        {
+          "dmxRange": [
+            93,
+            123
+          ],
+          "type": "Effect",
+          "effectName": "Decrease Intensity"
+        },
+        {
+          "dmxRange": [
+            124,
+            154
+          ],
+          "type": "Effect",
+          "effectName": "Increase and Decrease Intensity"
+        },
+        {
+          "dmxRange": [
+            155,
+            185
+          ],
+          "type": "Effect",
+          "effectName": "Flash 3 Times"
+        },
+        {
+          "dmxRange": [
+            186,
+            216
+          ],
+          "type": "Effect",
+          "effectName": "Flash Once then Twice"
+        },
+        {
+          "dmxRange": [
+            217,
+            247
+          ],
+          "type": "Effect",
+          "effectName": "Flash"
+        },
+        {
+          "dmxRange": [
+            248,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Music Mode"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "3-channel",
+      "shortName": "3ch",
+      "channels": [
+        "Dimmer",
+        "Speed",
+        "Program Selection"
+      ]
+    }
+  ]
+}

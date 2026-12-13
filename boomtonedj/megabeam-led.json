@@ -1,0 +1,134 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "MegaBeam LED",
+  "categories": [
+    "Other"
+  ],
+  "meta": {
+    "authors": [
+      "BoomToneDJ"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 75,
+    "bulb": {
+      "type": "led",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Chase": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "All Lights Are Turned Off"
+        },
+        {
+          "dmxRange": [
+            1,
+            12
+          ],
+          "type": "Effect",
+          "effectName": "All Chase 1-19 Cycle Show"
+        },
+        {
+          "dmxRange": [
+            13,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Chase 1-19 Stand Alone Show"
+        }
+      ]
+    },
+    "Chase Speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Auto/Sound Mode": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode"
+        },
+        {
+          "dmxRange": [
+            1,
+            14
+          ],
+          "type": "Effect",
+          "effectName": "Sound 1-16 Cycle",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            15,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound 1-16 Stand Alone",
+          "soundControlled": true
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Chase",
+        "Chase Speed",
+        "Strobe",
+        "Auto/Sound Mode"
+      ]
+    }
+  ]
+}

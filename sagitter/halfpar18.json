@@ -1,0 +1,230 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "HALFPAR18",
+  "categories": [
+    "Color Changer"
+  ],
+  "meta": {
+    "authors": [
+      "Sagitter"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      310,
+      330,
+      120
+    ],
+    "power": 80,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        25,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Warm White": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "ColorPreset",
+        "comment": "Warm White",
+        "colors": [
+          "#fff9e7"
+        ]
+      }
+    },
+    "Cold White": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "ColorPreset",
+        "comment": "Cold White",
+        "colors": [
+          "#ffffff"
+        ]
+      }
+    },
+    "Cold White (2)": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "ColorPreset",
+        "comment": "Color 1",
+        "colors": [
+          "#ffffff"
+        ]
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Shutter": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Program": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "Ch 2-3"
+        },
+        {
+          "dmxRange": [
+            1,
+            50
+          ],
+          "type": "Effect",
+          "effectName": "Program 01"
+        },
+        {
+          "dmxRange": [
+            51,
+            101
+          ],
+          "type": "Effect",
+          "effectName": "Program 02"
+        },
+        {
+          "dmxRange": [
+            102,
+            152
+          ],
+          "type": "Effect",
+          "effectName": "Program 03"
+        },
+        {
+          "dmxRange": [
+            153,
+            203
+          ],
+          "type": "Effect",
+          "effectName": "Program 04"
+        },
+        {
+          "dmxRange": [
+            204,
+            254
+          ],
+          "type": "Effect",
+          "effectName": "Program 05"
+        },
+        {
+          "dmxRange": [
+            255,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Program 06"
+        }
+      ]
+    },
+    "Color/Program Speed": {
+      "defaultValue": 42,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            84
+          ],
+          "type": "Effect",
+          "effectName": "OFF"
+        },
+        {
+          "dmxRange": [
+            85,
+            169
+          ],
+          "type": "ColorPreset",
+          "comment": "Warm White",
+          "colors": [
+            "#feffe1"
+          ]
+        },
+        {
+          "dmxRange": [
+            170,
+            254
+          ],
+          "type": "ColorPreset",
+          "comment": "Cold White",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            255,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "Full On",
+          "colors": [
+            "#ffffff"
+          ]
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "2-channel",
+      "shortName": "2ch",
+      "channels": [
+        "Warm White",
+        "Cold White"
+      ]
+    },
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Warm White",
+        "Cold White (2)",
+        "Dimmer",
+        "Shutter"
+      ]
+    },
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "Dimmer",
+        "Warm White",
+        "Cold White (2)",
+        "Program",
+        "Color/Program Speed",
+        "Shutter"
+      ]
+    }
+  ]
+}

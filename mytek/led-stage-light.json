@@ -1,0 +1,212 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LED Stage Light",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "MYTEK"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      260,
+      260
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Shutter": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Color Macros": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            16,
+            37
+          ],
+          "type": "Effect",
+          "effectName": "Color Fade"
+        },
+        {
+          "dmxRange": [
+            38,
+            60
+          ],
+          "type": "Effect",
+          "effectName": "Color Slow Appear/Disappear"
+        },
+        {
+          "dmxRange": [
+            61,
+            83
+          ],
+          "type": "Effect",
+          "effectName": "Color Change"
+        },
+        {
+          "dmxRange": [
+            84,
+            106
+          ],
+          "type": "Effect",
+          "effectName": "Color Slow Appear, Fast Disappear"
+        },
+        {
+          "dmxRange": [
+            107,
+            129
+          ],
+          "type": "Effect",
+          "effectName": "Color Slow In, Fast Out"
+        },
+        {
+          "dmxRange": [
+            130,
+            152
+          ],
+          "type": "Effect",
+          "effectName": "Color Strobe In, Slow Out"
+        },
+        {
+          "dmxRange": [
+            153,
+            175
+          ],
+          "type": "Effect",
+          "effectName": "Color Fast, Slow Out"
+        },
+        {
+          "dmxRange": [
+            176,
+            198
+          ],
+          "type": "Effect",
+          "effectName": "Color Strobe, Fade Out"
+        },
+        {
+          "dmxRange": [
+            199,
+            221
+          ],
+          "type": "Effect",
+          "effectName": "Color Change, Strobe"
+        },
+        {
+          "dmxRange": [
+            222,
+            244
+          ],
+          "type": "Effect",
+          "effectName": "Sound Active 1",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            245,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Active 2",
+          "soundControlled": true
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "7-channel",
+      "shortName": "7ch",
+      "channels": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shutter",
+        "Color Macros"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,497 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Solar Wash M",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "ArtFox"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "type": "led",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        45,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 540,
+      "tiltMax": 270
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Pan/Tilt Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            16,
+            214
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            215,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Dimming Mode": {
+      "defaultValue": 24,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            49
+          ],
+          "type": "Effect",
+          "effectName": "Mode 01"
+        },
+        {
+          "dmxRange": [
+            50,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Mode 02"
+        },
+        {
+          "dmxRange": [
+            100,
+            149
+          ],
+          "type": "Effect",
+          "effectName": "Mode 03"
+        },
+        {
+          "dmxRange": [
+            150,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Mode 04"
+        }
+      ]
+    },
+    "Zoom": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom"
+      }
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "Rainbow": {
+      "defaultValue": 8,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            16
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            17,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Rainbow"
+        }
+      ]
+    },
+    "Color Auto Run": {
+      "defaultValue": 24,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            49
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            50,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Color Auto Run"
+        }
+      ]
+    },
+    "Zone": {
+      "defaultValue": 9,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            19
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            20,
+            39
+          ],
+          "type": "Effect",
+          "effectName": "Zone 01"
+        },
+        {
+          "dmxRange": [
+            40,
+            59
+          ],
+          "type": "Effect",
+          "effectName": "Zone 02"
+        },
+        {
+          "dmxRange": [
+            60,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "Zone 03"
+        },
+        {
+          "dmxRange": [
+            80,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Zone 04"
+        },
+        {
+          "dmxRange": [
+            100,
+            119
+          ],
+          "type": "Effect",
+          "effectName": "Zone 01+02+03"
+        },
+        {
+          "dmxRange": [
+            120,
+            139
+          ],
+          "type": "Effect",
+          "effectName": "Zone 01+02+03 Rotate Anti clockwise"
+        },
+        {
+          "dmxRange": [
+            140,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Zone 01+02+03 Rotate Clockwise"
+        },
+        {
+          "dmxRange": [
+            160,
+            179
+          ],
+          "type": "Effect",
+          "effectName": "Change between Zone 04 and Zone 01+02+03"
+        },
+        {
+          "dmxRange": [
+            180,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Keep Zone 04, Zone 01, 02, 03 Anti clockwise"
+        }
+      ]
+    },
+    "Flexible Figure Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Flexible Figure Gradual Change": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Flexible Figure Gradual Change"
+      }
+    },
+    "Reset": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            79
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            80,
+            99
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        },
+        {
+          "dmxRange": [
+            100,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "1.Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1.Red"
+      }
+    },
+    "1.Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1.Green"
+      }
+    },
+    "1.Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1.Blue"
+      }
+    },
+    "1.White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "1.White"
+      }
+    },
+    "2.Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2.Red"
+      }
+    },
+    "2.Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2.Green"
+      }
+    },
+    "2.Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2.Blue"
+      }
+    },
+    "2.White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "2.White"
+      }
+    },
+    "3.Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3.Red"
+      }
+    },
+    "3.Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3.Green"
+      }
+    },
+    "3.Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3.Blue"
+      }
+    },
+    "3.White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "3.White"
+      }
+    },
+    "4.Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4.Red"
+      }
+    },
+    "4.Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4.Green"
+      }
+    },
+    "4.Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4.Blue"
+      }
+    },
+    "4.White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "4.White"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "19-channel",
+      "shortName": "19ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Strobe",
+        "Dimmer",
+        "Dimming Mode",
+        "Zoom",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Rainbow",
+        "Color Auto Run",
+        "Zone",
+        "Flexible Figure Speed",
+        "Flexible Figure Gradual Change",
+        "Reset"
+      ]
+    },
+    {
+      "name": "31-channel",
+      "shortName": "31ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Strobe",
+        "Dimmer",
+        "Dimming Mode",
+        "Zoom",
+        "1.Red",
+        "1.Green",
+        "1.Blue",
+        "1.White",
+        "2.Red",
+        "2.Green",
+        "2.Blue",
+        "2.White",
+        "3.Red",
+        "3.Green",
+        "3.Blue",
+        "3.White",
+        "4.Red",
+        "4.Green",
+        "4.Blue",
+        "4.White",
+        "Rainbow",
+        "Color Auto Run",
+        "Zone",
+        "Flexible Figure Speed",
+        "Flexible Figure Gradual Change",
+        "Reset"
+      ]
+    }
+  ]
+}

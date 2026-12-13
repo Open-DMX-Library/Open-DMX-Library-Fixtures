@@ -1,0 +1,134 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "40mW GREEN LASER (VDP401GLD7)",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "HQ Power"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      220,
+      350,
+      160
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        15,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 300
+    }
+  },
+  "availableChannels": {
+    "Mode": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "Laser OFF"
+        },
+        {
+          "dmxRange": [
+            11,
+            120
+          ],
+          "type": "Effect",
+          "effectName": "Dynamic pattern"
+        },
+        {
+          "dmxRange": [
+            121,
+            250
+          ],
+          "type": "Effect",
+          "effectName": "Static pattern"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound active mode",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Gobo": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Open"
+      }
+    },
+    "X": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Y": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Scanning speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Fast - Smow"
+      }
+    },
+    "Pattern playing": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Fast - Slow"
+      }
+    },
+    "Static patern-sz": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Small - Large"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "7-channel",
+      "shortName": "7ch",
+      "channels": [
+        "Mode",
+        "Gobo",
+        "X",
+        "Y",
+        "Scanning speed",
+        "Pattern playing",
+        "Static patern-sz"
+      ]
+    }
+  ]
+}

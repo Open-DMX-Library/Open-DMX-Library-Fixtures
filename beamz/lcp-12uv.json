@@ -1,0 +1,188 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LCP-12UV",
+  "categories": [
+    "Other"
+  ],
+  "meta": {
+    "authors": [
+      "BeamZ"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      290,
+      430,
+      290
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "LED Mode 1": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "LED Mode 1"
+      }
+    },
+    "Strobe Speed": {
+      "defaultValue": 50,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            100
+          ],
+          "type": "PanTiltSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            101,
+            255
+          ],
+          "type": "PanTiltSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Shutter": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Mode": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            11,
+            200
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode"
+        },
+        {
+          "dmxRange": [
+            201,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Mode",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Mode Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "LED Effect 1": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "LED Effect 1"
+      }
+    },
+    "LED Effect 2": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "LED Effect 2"
+      }
+    },
+    "LED Effect 3": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "LED Effect 3"
+      }
+    },
+    "LED Effect 4": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "LED Effect 4"
+      }
+    },
+    "LED Effect 5": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "LED Effect 5"
+      }
+    },
+    "LED Effect 6": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "LED Effect 6"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "5-channel",
+      "shortName": "5ch",
+      "channels": [
+        "LED Mode 1",
+        "Strobe Speed",
+        "Shutter",
+        "Mode",
+        "Mode Speed"
+      ]
+    },
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "LED Effect 1",
+        "LED Effect 2",
+        "LED Effect 3",
+        "LED Effect 4",
+        "LED Effect 5",
+        "LED Effect 6"
+      ]
+    }
+  ]
+}

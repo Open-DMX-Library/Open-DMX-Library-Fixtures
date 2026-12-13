@@ -1,0 +1,555 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "XS 200",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "ADJ"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      150,
+      290,
+      100
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Continuous Rotation Tilt": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Continuous Rotation Tilt Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "Macro Color & Effects": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            11,
+            20
+          ],
+          "type": "ColorPreset",
+          "comment": "Color 1",
+          "colors": [
+            "#ff0c00"
+          ]
+        },
+        {
+          "dmxRange": [
+            21,
+            30
+          ],
+          "type": "ColorPreset",
+          "comment": "Color 2",
+          "colors": [
+            "#19ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            31,
+            40
+          ],
+          "type": "ColorPreset",
+          "comment": "Half Color 1",
+          "colors": [
+            "#ff0015",
+            "#15ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            41,
+            50
+          ],
+          "type": "ColorPreset",
+          "comment": "Color 3",
+          "colors": [
+            "#0008ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            51,
+            60
+          ],
+          "type": "ColorPreset",
+          "comment": "Half Color 2",
+          "colors": [
+            "#ff001d",
+            "#1900ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            61,
+            70
+          ],
+          "type": "ColorPreset",
+          "comment": "Half Color 3",
+          "colors": [
+            "#19ff00",
+            "#1900ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            71,
+            80
+          ],
+          "type": "ColorPreset",
+          "comment": "Tri Color 1",
+          "colors": [
+            "#ff0015",
+            "#26ff00",
+            "#1500ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            81,
+            123
+          ],
+          "type": "Effect",
+          "effectName": "Color Change"
+        },
+        {
+          "dmxRange": [
+            124,
+            166
+          ],
+          "type": "Effect",
+          "effectName": "Color Mix"
+        },
+        {
+          "dmxRange": [
+            167,
+            209
+          ],
+          "type": "Effect",
+          "effectName": "Color Fade"
+        },
+        {
+          "dmxRange": [
+            210,
+            249
+          ],
+          "type": "Effect",
+          "effectName": "Color Change"
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Activate Color Effect",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Shutter": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            8,
+            8
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            9,
+            139
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            140,
+            189
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            190,
+            231
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            232,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Program": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            16,
+            40
+          ],
+          "type": "Effect",
+          "effectName": "Program 01"
+        },
+        {
+          "dmxRange": [
+            41,
+            65
+          ],
+          "type": "Effect",
+          "effectName": "Program 02"
+        },
+        {
+          "dmxRange": [
+            66,
+            90
+          ],
+          "type": "Effect",
+          "effectName": "Program 03"
+        },
+        {
+          "dmxRange": [
+            91,
+            115
+          ],
+          "type": "Effect",
+          "effectName": "Program 04"
+        },
+        {
+          "dmxRange": [
+            116,
+            140
+          ],
+          "type": "Effect",
+          "effectName": "Program 05"
+        },
+        {
+          "dmxRange": [
+            141,
+            165
+          ],
+          "type": "Effect",
+          "effectName": "Program 06"
+        },
+        {
+          "dmxRange": [
+            166,
+            190
+          ],
+          "type": "Effect",
+          "effectName": "Program 07"
+        },
+        {
+          "dmxRange": [
+            191,
+            215
+          ],
+          "type": "Effect",
+          "effectName": "Program 08"
+        },
+        {
+          "dmxRange": [
+            216,
+            240
+          ],
+          "type": "Effect",
+          "effectName": "All Program Random 5 Times"
+        },
+        {
+          "dmxRange": [
+            241,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "All Program Random 2 Min"
+        }
+      ]
+    },
+    "Program Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "P/T Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Special Function": {
+      "defaultValue": 34,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            69
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            70,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "BlackOutMoving"
+        },
+        {
+          "dmxRange": [
+            80,
+            89
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            90,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Color blackoutwheel"
+        },
+        {
+          "dmxRange": [
+            100,
+            199
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            200,
+            209
+          ],
+          "type": "Maintenance",
+          "comment": "Reset All"
+        },
+        {
+          "dmxRange": [
+            210,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Dimmer Mode": {
+      "defaultValue": 10,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            20
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            21,
+            40
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            41,
+            60
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            61,
+            80
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            81,
+            100
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            101,
+            255
+          ],
+          "type": "Intensity"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "16-channel",
+      "shortName": "16ch",
+      "channels": [
+        "Pan",
+        "Tilt",
+        "Continuous Rotation Tilt",
+        "Continuous Rotation Tilt Speed",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Macro Color & Effects",
+        "Shutter",
+        "Dimmer",
+        "Program",
+        "Program Speed",
+        "P/T Speed",
+        "Special Function",
+        "Dimmer Mode"
+      ]
+    },
+    {
+      "name": "18-channel",
+      "shortName": "18ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Continuous Rotation Tilt",
+        "Continuous Rotation Tilt Speed",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Macro Color & Effects",
+        "Shutter",
+        "Dimmer",
+        "Program",
+        "Program Speed",
+        "P/T Speed",
+        "Special Function",
+        "Dimmer Mode"
+      ]
+    }
+  ]
+}

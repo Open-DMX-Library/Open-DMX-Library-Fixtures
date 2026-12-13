@@ -1,0 +1,230 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "IM-250W 8CH",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "iSolution"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      370,
+      430,
+      350
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 540,
+      "tiltMax": 270
+    }
+  },
+  "availableChannels": {
+    "X": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Y": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Shutter": {
+      "defaultValue": 8,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            16
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            17,
+            135
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            136,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Shake"
+        }
+      ]
+    },
+    "Effect": {
+      "defaultValue": 119,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            239
+          ],
+          "type": "Effect",
+          "effectName": "Undef range 1"
+        },
+        {
+          "dmxRange": [
+            240,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Frost"
+        }
+      ]
+    },
+    "Color": {
+      "defaultValue": 9,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            18
+          ],
+          "type": "ColorPreset",
+          "comment": "s_white",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            19,
+            37
+          ],
+          "type": "ColorPreset",
+          "comment": "s_red_305",
+          "colors": [
+            "#fe0008"
+          ]
+        },
+        {
+          "dmxRange": [
+            38,
+            54
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow601",
+          "colors": [
+            "#e0ef4f"
+          ]
+        },
+        {
+          "dmxRange": [
+            55,
+            73
+          ],
+          "type": "ColorPreset",
+          "comment": "s_yellow_603",
+          "colors": [
+            "#fec600"
+          ]
+        },
+        {
+          "dmxRange": [
+            74,
+            91
+          ],
+          "type": "ColorPreset",
+          "comment": "Green204",
+          "colors": [
+            "#1fef1f"
+          ]
+        },
+        {
+          "dmxRange": [
+            92,
+            109
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue101",
+          "colors": [
+            "#5f6fef"
+          ]
+        },
+        {
+          "dmxRange": [
+            110,
+            127
+          ],
+          "type": "ColorPreset",
+          "comment": "Magenta501",
+          "colors": [
+            "#83009b"
+          ]
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "RLoop"
+        }
+      ]
+    },
+    "CMY MIx": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "cmy mix"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "CMY Spd": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Speed"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "8-channel",
+      "shortName": "8ch",
+      "channels": [
+        "X",
+        "Y",
+        "Shutter",
+        "Effect",
+        "Color",
+        "CMY MIx",
+        "Dimmer",
+        "CMY Spd"
+      ]
+    }
+  ]
+}

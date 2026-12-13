@@ -1,0 +1,148 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Laser Action RG",
+  "categories": [
+    "Other"
+  ],
+  "meta": {
+    "authors": [
+      "PSL"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      160,
+      110,
+      410
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        1,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Shutter": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "Laser Off"
+        },
+        {
+          "dmxRange": [
+            11,
+            50
+          ],
+          "type": "Effect",
+          "effectName": "Laser On"
+        },
+        {
+          "dmxRange": [
+            51,
+            130
+          ],
+          "type": "Effect",
+          "effectName": "Undef range 1"
+        },
+        {
+          "dmxRange": [
+            131,
+            170
+          ],
+          "type": "Effect",
+          "effectName": "Sound Activated",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            171,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Undef range 2"
+        }
+      ]
+    },
+    "NONE": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Undef"
+      }
+    },
+    "Effect": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Effect"
+      }
+    },
+    "Effect Spd": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Speed"
+      }
+    },
+    "Y": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Y"
+      }
+    },
+    "X": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "X"
+      }
+    },
+    "OffsetGain": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Y-Offset"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "X-Gain"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "7-channel",
+      "shortName": "7ch",
+      "channels": [
+        "Shutter",
+        "NONE",
+        "Effect",
+        "Effect Spd",
+        "Y",
+        "X",
+        "OffsetGain"
+      ]
+    }
+  ]
+}

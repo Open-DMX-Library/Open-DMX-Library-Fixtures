@@ -1,0 +1,227 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "SpitFire RGY",
+  "categories": [
+    "Other"
+  ],
+  "meta": {
+    "authors": [
+      "Microh"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      280,
+      240,
+      140
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Control Mode": {
+      "defaultValue": 174,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            69
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            70,
+            139
+          ],
+          "type": "Effect",
+          "effectName": "Sound Active Control",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            140,
+            209
+          ],
+          "type": "Effect",
+          "effectName": "Auto"
+        },
+        {
+          "dmxRange": [
+            210,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Manual"
+        }
+      ]
+    },
+    "Pattern": {
+      "defaultValue": 16,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            33
+          ],
+          "type": "Effect",
+          "effectName": "Static Pattern"
+        },
+        {
+          "dmxRange": [
+            34,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Dynamic Geometric Pattern"
+        }
+      ]
+    },
+    "Strobe": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "ShutterStrobe",
+        "shutterEffect": "Strobe",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Spot _ Line": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Line to Spot"
+      }
+    },
+    "Horizontal Movement": {
+      "defaultValue": 80,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            160
+          ],
+          "type": "Effect",
+          "effectName": "Manual"
+        },
+        {
+          "dmxRange": [
+            161,
+            190
+          ],
+          "type": "Effect",
+          "effectName": "Left to Right"
+        },
+        {
+          "dmxRange": [
+            191,
+            220
+          ],
+          "type": "Effect",
+          "effectName": "Right to Left"
+        },
+        {
+          "dmxRange": [
+            221,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Right_Left InPhase Movement"
+        }
+      ]
+    },
+    "Vertical Movement": {
+      "defaultValue": 80,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            160
+          ],
+          "type": "Effect",
+          "effectName": "Manual"
+        },
+        {
+          "dmxRange": [
+            161,
+            190
+          ],
+          "type": "Effect",
+          "effectName": "Down to Up S-F"
+        },
+        {
+          "dmxRange": [
+            191,
+            220
+          ],
+          "type": "Effect",
+          "effectName": "Up to Down S-F"
+        },
+        {
+          "dmxRange": [
+            221,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Up_Down InPhase Movement"
+        }
+      ]
+    },
+    "Zoom": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Pattern Size_Zoom"
+      }
+    },
+    "Color Selection": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Red_Green_Yellow"
+      }
+    },
+    "Motor Reset": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Maintenance",
+        "comment": "Reset between 200-255"
+      }
+    },
+    "Paint": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Gradually Paint"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "10-channel",
+      "shortName": "10ch",
+      "channels": [
+        "Control Mode",
+        "Pattern",
+        "Strobe",
+        "Spot _ Line",
+        "Horizontal Movement",
+        "Vertical Movement",
+        "Zoom",
+        "Color Selection",
+        "Motor Reset",
+        "Paint"
+      ]
+    }
+  ]
+}

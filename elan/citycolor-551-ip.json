@@ -1,0 +1,232 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "CITYCOLOR-551-IP",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "ELAN"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      350,
+      370,
+      180
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "Amber": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Amber"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Macro": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            10,
+            34
+          ],
+          "type": "Effect",
+          "effectName": "Red Fade In"
+        },
+        {
+          "dmxRange": [
+            35,
+            64
+          ],
+          "type": "Effect",
+          "effectName": "R+G, Green Fade In"
+        },
+        {
+          "dmxRange": [
+            65,
+            94
+          ],
+          "type": "Effect",
+          "effectName": "R+G, Red Fade Out"
+        },
+        {
+          "dmxRange": [
+            95,
+            97
+          ],
+          "type": "Effect",
+          "effectName": "Green"
+        },
+        {
+          "dmxRange": [
+            98,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "G+B, Blue Fade In"
+        },
+        {
+          "dmxRange": [
+            128,
+            157
+          ],
+          "type": "Effect",
+          "effectName": "Co G+B, Green Fade Out"
+        },
+        {
+          "dmxRange": [
+            158,
+            160
+          ],
+          "type": "Effect",
+          "effectName": "Blue"
+        },
+        {
+          "dmxRange": [
+            161,
+            190
+          ],
+          "type": "Effect",
+          "effectName": "B+R, Red Fade In"
+        },
+        {
+          "dmxRange": [
+            191,
+            225
+          ],
+          "type": "Effect",
+          "effectName": "R+B+G, Green Fade In"
+        },
+        {
+          "dmxRange": [
+            226,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "R+G+B+A+W, White and Amber Fade In"
+        }
+      ]
+    },
+    "Fade Scroll": {
+      "defaultValue": 119,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            239
+          ],
+          "type": "Effect",
+          "effectName": "Fade In/Out"
+        },
+        {
+          "dmxRange": [
+            240,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Control",
+          "soundControlled": true
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "5-channel",
+      "shortName": "5ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber"
+      ]
+    },
+    {
+      "name": "9-channel",
+      "shortName": "9ch",
+      "channels": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Macro",
+        "Fade Scroll"
+      ]
+    }
+  ]
+}

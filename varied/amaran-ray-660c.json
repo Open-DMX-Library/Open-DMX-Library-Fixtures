@@ -1,0 +1,262 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "amaran Ray 660c",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Intensity": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "CCT": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "2700K to 6500K"
+        }
+      ]
+    },
+    "Strobe": {
+      "defaultValue": 13,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            13
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            14,
+            128
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            129,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "+/- Green": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            11,
+            20
+          ],
+          "type": "Effect",
+          "effectName": "-100%/Full Minus Green"
+        },
+        {
+          "dmxRange": [
+            21,
+            119
+          ],
+          "type": "Effect",
+          "effectName": "-99% to -1%"
+        },
+        {
+          "dmxRange": [
+            120,
+            145
+          ],
+          "type": "Effect",
+          "effectName": "0%/Neutral"
+        },
+        {
+          "dmxRange": [
+            146,
+            244
+          ],
+          "type": "Effect",
+          "effectName": "1% to 99%"
+        },
+        {
+          "dmxRange": [
+            245,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "100%/Full Plus Green"
+        }
+      ]
+    },
+    "CCT+": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "CCT+ Off"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "CCT+ On"
+        }
+      ]
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Crossfade": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "White Light to RGB"
+      }
+    },
+    "Hue": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Hue"
+      }
+    },
+    "Saturation": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Saturation"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "CCT Universal - 8Bit",
+      "channels": [
+        "Intensity",
+        "CCT",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "CCT - 8Bit",
+      "channels": [
+        "Intensity",
+        "CCT",
+        "+/- Green",
+        "Strobe",
+        "CCT+"
+      ]
+    },
+    {
+      "name": "RGB - 8Bit",
+      "channels": [
+        "Intensity",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "CCT&RGB - 8Bit",
+      "channels": [
+        "Intensity",
+        "CCT",
+        "+/- Green",
+        "Crossfade",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe",
+        "CCT"
+      ]
+    },
+    {
+      "name": "HSI - 8Bit",
+      "channels": [
+        "Intensity",
+        "Hue",
+        "Saturation",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "HSIC+ - 8Bit",
+      "channels": [
+        "Intensity",
+        "CCT",
+        "+/- Green",
+        "Hue",
+        "Saturation",
+        "Strobe",
+        "CCT+"
+      ]
+    }
+  ]
+}

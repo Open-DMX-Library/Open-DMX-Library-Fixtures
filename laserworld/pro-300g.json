@@ -1,0 +1,258 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "PRO-300G",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Laserworld"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 145,
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 1,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            1
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            2,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Pattern Groups": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "1st Group"
+        },
+        {
+          "dmxRange": [
+            32,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "2nd Group"
+        },
+        {
+          "dmxRange": [
+            64,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "3rd Group"
+        },
+        {
+          "dmxRange": [
+            96,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "4th Group"
+        },
+        {
+          "dmxRange": [
+            128,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "5th Group"
+        },
+        {
+          "dmxRange": [
+            160,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "6th Group"
+        },
+        {
+          "dmxRange": [
+            192,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "7th Group"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "8th Group"
+        }
+      ]
+    },
+    "Pattern": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Patterns"
+      }
+    },
+    "X Rolling": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Rolling"
+      }
+    },
+    "Y Rolling": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Rolling"
+      }
+    },
+    "Z Rolling": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Rolling"
+      }
+    },
+    "X Move": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Y Move": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "X Stretch": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "X Stretch"
+      }
+    },
+    "Y Stretch": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Y Stretch"
+      }
+    },
+    "Zoom": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom"
+      }
+    },
+    "Slow-Drawing": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Slow-Drawing"
+      }
+    },
+    "Dotting": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dotting"
+      }
+    },
+    "Scan Speed": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Pattern Size": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            1
+          ],
+          "type": "Effect",
+          "effectName": "Original Size"
+        },
+        {
+          "dmxRange": [
+            2,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "100 Grades"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "16-channel",
+      "shortName": "16ch",
+      "channels": [
+        "Dimmer",
+        "Strobe",
+        "Pattern Groups",
+        "Pattern",
+        "X Rolling",
+        "Y Rolling",
+        "Z Rolling",
+        "X Move",
+        "Y Move",
+        "X Stretch",
+        "Y Stretch",
+        "Zoom",
+        "Slow-Drawing",
+        "Dotting",
+        "Scan Speed",
+        "Pattern Size"
+      ]
+    }
+  ]
+}

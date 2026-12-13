@@ -1,0 +1,163 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LED-122RGB",
+  "categories": [
+    "Other"
+  ],
+  "meta": {
+    "authors": [
+      "IMG Stage Line"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      350,
+      370,
+      180
+    ],
+    "power": 30,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Motor Control": {
+      "defaultValue": 50,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            100
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Angle"
+        },
+        {
+          "dmxRange": [
+            101,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Automatic Rotation Slow to Fast"
+        }
+      ]
+    },
+    "Operating Mode": {
+      "defaultValue": 17,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            35
+          ],
+          "type": "Effect",
+          "effectName": "Mode 1: Dimmer"
+        },
+        {
+          "dmxRange": [
+            36,
+            70
+          ],
+          "type": "Effect",
+          "effectName": "Mode 2: Strobe"
+        },
+        {
+          "dmxRange": [
+            71,
+            105
+          ],
+          "type": "Effect",
+          "effectName": "Mode 3: Shadow"
+        },
+        {
+          "dmxRange": [
+            106,
+            120
+          ],
+          "type": "Effect",
+          "effectName": "Mode 4: Change of Color 1"
+        },
+        {
+          "dmxRange": [
+            121,
+            140
+          ],
+          "type": "Effect",
+          "effectName": "Mode 4: Change of Color 2"
+        },
+        {
+          "dmxRange": [
+            141,
+            175
+          ],
+          "type": "Effect",
+          "effectName": "Mode 5: Chaange of Color 2 and Strobe"
+        },
+        {
+          "dmxRange": [
+            176,
+            210
+          ],
+          "type": "Effect",
+          "effectName": "Mode 6: Glide"
+        },
+        {
+          "dmxRange": [
+            211,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Mode 7: Glide and Strobe"
+        }
+      ]
+    },
+    "Operating Mode Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "Motor Control",
+        "Operating Mode",
+        "Operating Mode Speed",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,749 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Laserworld_ShowNET__ProDMX",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Laserworld"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      10,
+      10,
+      10
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Pattern Selection": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "Blackout"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Pattern Selection"
+        }
+      ]
+    },
+    "Pattern Speed": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "PanTiltSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            16,
+            255
+          ],
+          "type": "PanTiltSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Size": {
+      "defaultValue": 63,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Decreasing Size X+Y-Axis"
+        },
+        {
+          "dmxRange": [
+            128,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Decreasing Size X-Axis"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Decreasing Size Y-Axis"
+        }
+      ]
+    },
+    "Automatic Size": {
+      "defaultValue": 31,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Full Size"
+        },
+        {
+          "dmxRange": [
+            64,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Changing Size Automatically X+Y-Axis"
+        },
+        {
+          "dmxRange": [
+            128,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Changing Size Automatically X-Axis"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Changing Size Automatically Y-Axis"
+        }
+      ]
+    },
+    "Rotate": {
+      "defaultValue": 96,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            192
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Index"
+        },
+        {
+          "dmxRange": [
+            193,
+            224
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            225,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        }
+      ]
+    },
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Color Effects": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "Effect",
+          "effectName": "Show Pattern in Original Colors"
+        },
+        {
+          "dmxRange": [
+            16,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "Show Pattern in Different Colors (Monochrome)"
+        },
+        {
+          "dmxRange": [
+            80,
+            143
+          ],
+          "type": "Effect",
+          "effectName": "Re-Color Effects: Original Colors Replaced by New Colors"
+        },
+        {
+          "dmxRange": [
+            144,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Automatic Change of Re-Color Effects"
+        }
+      ]
+    },
+    "Color Effects Extended": {
+      "defaultValue": 63,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Smooth Color Fade Effect"
+        },
+        {
+          "dmxRange": [
+            128,
+            192
+          ],
+          "type": "Effect",
+          "effectName": "Blocking Color Effect"
+        },
+        {
+          "dmxRange": [
+            193,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Automatic Change of Color Fade Effects"
+        }
+      ]
+    },
+    "Strobe": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            16,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Operation Mode": {
+      "defaultValue": 9,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            19
+          ],
+          "type": "Effect",
+          "effectName": "DMX"
+        },
+        {
+          "dmxRange": [
+            20,
+            83
+          ],
+          "type": "Effect",
+          "effectName": "Automatic Position X+Y-Axis"
+        },
+        {
+          "dmxRange": [
+            84,
+            147
+          ],
+          "type": "Effect",
+          "effectName": "Automatic Position X-Axis"
+        },
+        {
+          "dmxRange": [
+            148,
+            211
+          ],
+          "type": "Effect",
+          "effectName": "Automatic Position Y-Axis"
+        },
+        {
+          "dmxRange": [
+            212,
+            233
+          ],
+          "type": "Effect",
+          "effectName": "Demonstration Mode"
+        },
+        {
+          "dmxRange": [
+            234,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound-to-Light",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Scan Speed": {
+      "defaultValue": 15,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            31
+          ],
+          "type": "PanTiltSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            32,
+            255
+          ],
+          "type": "PanTiltSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Safety Zone Size": {
+      "defaultValue": 31,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Size of Hoizontal Saftey Zone: Bottom Side"
+        },
+        {
+          "dmxRange": [
+            64,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Size of Hoizontal Saftey Zone: Upper Side"
+        },
+        {
+          "dmxRange": [
+            128,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Size of Vertical Saftey Zone: Left Side"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Size of Vertical Saftey Zone: Right Side"
+        }
+      ]
+    },
+    "Safety Zone Intensity": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            1,
+            128
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            129,
+            255
+          ],
+          "type": "Intensity"
+        }
+      ]
+    },
+    "Blanking": {
+      "defaultValue": 96,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            192
+          ],
+          "type": "Effect",
+          "effectName": "Manual Select"
+        },
+        {
+          "dmxRange": [
+            193,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Automatic Blanking"
+        }
+      ]
+    },
+    "Blankshift": {
+      "defaultValue": 96,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            192
+          ],
+          "type": "Effect",
+          "effectName": "Manual Select"
+        },
+        {
+          "dmxRange": [
+            193,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Automatic Blank Shift"
+        }
+      ]
+    },
+    "Rotation": {
+      "fineChannelAliases": [
+        "Rotation fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Effect",
+        "effectName": "Rotation"
+      }
+    },
+    "X-Axis Size": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "X-Axis Size"
+      }
+    },
+    "Y-Axis Size": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "X-Axis Size"
+      }
+    },
+    "Inversion": {
+      "defaultValue": 31,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "None"
+        },
+        {
+          "dmxRange": [
+            64,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Invert X-Axis"
+        },
+        {
+          "dmxRange": [
+            128,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Invert Y-Axis"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Invert X+Y-Axis"
+        }
+      ]
+    },
+    "Color Selection": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "Effect",
+          "effectName": "Original Pattern Colors"
+        },
+        {
+          "dmxRange": [
+            16,
+            207
+          ],
+          "type": "Effect",
+          "effectName": "Color Selection"
+        },
+        {
+          "dmxRange": [
+            208,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "White w/Half Intensity"
+        },
+        {
+          "dmxRange": [
+            224,
+            239
+          ],
+          "type": "Effect",
+          "effectName": "White w/Full Intensity"
+        },
+        {
+          "dmxRange": [
+            240,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Enables Channels 14-16"
+        }
+      ]
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Safety Zone Intensity (2)": {
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Color Balancing Red": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Max to Min Intensity"
+      }
+    },
+    "Color Balancing Green": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Max to Min Intensity"
+      }
+    },
+    "Color Balancing Blue": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Max to Min Intensity"
+      }
+    },
+    "Mode Select 1": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Mode Select"
+      }
+    },
+    "Mode Select 2": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Mode Select"
+      }
+    },
+    "Geo Correction Trapezoid X-Axis": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Geo Correction Trapezoid X-Axis"
+      }
+    },
+    "Geo Correction Trapezoid Y-Axis": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Geo Correction Trapezoid Y-Axis"
+      }
+    },
+    "Geo Correction Barrel Distortion X-Axis": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Geo Correction Barrel Distortion X-Axis"
+      }
+    },
+    "Geo Correction Barrel Distortion Y-Axis": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Geo Correction Barrel Distortion Y-Axis"
+      }
+    },
+    "Empty 7": {
+      "capability": {
+        "type": "NoFunction"
+      }
+    },
+    "Empty 8": {
+      "capability": {
+        "type": "NoFunction"
+      }
+    },
+    "Empty 9": {
+      "capability": {
+        "type": "NoFunction"
+      }
+    },
+    "Empty 10": {
+      "capability": {
+        "type": "NoFunction"
+      }
+    },
+    "Empty 11": {
+      "capability": {
+        "type": "NoFunction"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "19-channel",
+      "shortName": "19ch",
+      "channels": [
+        "Dimmer",
+        "Pattern Selection",
+        "Pattern Speed",
+        "Size",
+        "Automatic Size",
+        "Rotate",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Color Effects",
+        "Color Effects Extended",
+        "Strobe",
+        "Operation Mode",
+        "Scan Speed",
+        "Safety Zone Size",
+        "Safety Zone Intensity",
+        "Blanking",
+        "Blankshift"
+      ]
+    },
+    {
+      "name": "34-channel",
+      "shortName": "34ch",
+      "channels": [
+        "Dimmer",
+        "Pattern Selection",
+        "Pattern Speed",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Rotation",
+        "Rotation fine",
+        "X-Axis Size",
+        "Y-Axis Size",
+        "Inversion",
+        "Color Selection",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe",
+        "Scan Speed",
+        "Safety Zone Size",
+        "Safety Zone Intensity (2)",
+        "Color Balancing Red",
+        "Color Balancing Green",
+        "Color Balancing Blue",
+        "Mode Select 1",
+        "Mode Select 2",
+        "Geo Correction Trapezoid X-Axis",
+        "Geo Correction Trapezoid Y-Axis",
+        "Geo Correction Barrel Distortion X-Axis",
+        "Geo Correction Barrel Distortion Y-Axis",
+        "Empty 7",
+        "Empty 8",
+        "Empty 9",
+        "Empty 10",
+        "Empty 11"
+      ]
+    }
+  ]
+}

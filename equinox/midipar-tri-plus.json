@@ -1,0 +1,1039 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "MidiPar Tri Plus",
+  "categories": [
+    "Color Changer"
+  ],
+  "meta": {
+    "authors": [
+      "Equinox"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      260,
+      260
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Shutter": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Color Macro": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            16,
+            23
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0011"
+          ]
+        },
+        {
+          "dmxRange": [
+            24,
+            31
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#3bff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            32,
+            39
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0400ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            40,
+            47
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow",
+          "colors": [
+            "#ffea00"
+          ]
+        },
+        {
+          "dmxRange": [
+            48,
+            55
+          ],
+          "type": "ColorPreset",
+          "comment": "Cyan",
+          "colors": [
+            "#00ffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            56,
+            63
+          ],
+          "type": "ColorPreset",
+          "comment": "Magenta",
+          "colors": [
+            "#dd00ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            64,
+            71
+          ],
+          "type": "Effect",
+          "effectName": "S1: Red, S2: Green, S3: Blue, S4: Red, S5: Green, S6: Blue"
+        },
+        {
+          "dmxRange": [
+            72,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "S1: Yellow, S2: Cyan, S3: Magenta, S4: Yellow, S5: Cyan, S6: Magenta"
+        },
+        {
+          "dmxRange": [
+            80,
+            87
+          ],
+          "type": "Effect",
+          "effectName": "S1: Red, S2: Red, S3: Green, S4: Green, S5: Blue, S6: Blue"
+        },
+        {
+          "dmxRange": [
+            88,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "S1: Red, S2: Green, S3: Blue, S4: Yellow, S5: Cyan, S6: Magenta"
+        },
+        {
+          "dmxRange": [
+            96,
+            103
+          ],
+          "type": "Effect",
+          "effectName": "S1: Red, S2: Red, S3: Green, S4: Red, S5: Red, S6: Green"
+        },
+        {
+          "dmxRange": [
+            104,
+            111
+          ],
+          "type": "Effect",
+          "effectName": "S1: Green, S2: Green, S3: Blue, S4: Green, S5: Green, S6: Blue"
+        },
+        {
+          "dmxRange": [
+            112,
+            119
+          ],
+          "type": "Effect",
+          "effectName": "S1: Blue, S2: Blue, S3: Red, S4: Blue, S5: Blue, S6: Red"
+        },
+        {
+          "dmxRange": [
+            120,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "S1: Red, S2: Blackout, S3: Green, S4: Blackout, S5: Blue, S6: Blackout"
+        },
+        {
+          "dmxRange": [
+            128,
+            189
+          ],
+          "type": "Effect",
+          "effectName": "Color Change"
+        },
+        {
+          "dmxRange": [
+            190,
+            249
+          ],
+          "type": "Effect",
+          "effectName": "Color Fade"
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Active",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Auto Show": {
+      "defaultValue": 1,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            3
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            4,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Auto Show 1-64"
+        }
+      ]
+    },
+    "Segment Macro Speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "EffectSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Color Wheel 1": {
+      "defaultValue": 15,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "Blackout"
+        },
+        {
+          "dmxRange": [
+            32,
+            63
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0008"
+          ]
+        },
+        {
+          "dmxRange": [
+            64,
+            95
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#26ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            96,
+            127
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0800ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            128,
+            159
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow",
+          "colors": [
+            "#ffe600"
+          ]
+        },
+        {
+          "dmxRange": [
+            160,
+            191
+          ],
+          "type": "ColorPreset",
+          "comment": "Cyan",
+          "colors": [
+            "#00f7ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            192,
+            223
+          ],
+          "type": "ColorPreset",
+          "comment": "Magenta",
+          "colors": [
+            "#d100ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        }
+      ]
+    },
+    "Color Wheel 2": {
+      "defaultValue": 15,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "Blackout"
+        },
+        {
+          "dmxRange": [
+            32,
+            63
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0008"
+          ]
+        },
+        {
+          "dmxRange": [
+            64,
+            95
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#26ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            96,
+            127
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0800ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            128,
+            159
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow",
+          "colors": [
+            "#ffe600"
+          ]
+        },
+        {
+          "dmxRange": [
+            160,
+            191
+          ],
+          "type": "ColorPreset",
+          "comment": "Cyan",
+          "colors": [
+            "#00f7ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            192,
+            223
+          ],
+          "type": "ColorPreset",
+          "comment": "Magenta",
+          "colors": [
+            "#d100ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        }
+      ]
+    },
+    "Color Wheel 3": {
+      "defaultValue": 15,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "Blackout"
+        },
+        {
+          "dmxRange": [
+            32,
+            63
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0008"
+          ]
+        },
+        {
+          "dmxRange": [
+            64,
+            95
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#26ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            96,
+            127
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0800ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            128,
+            159
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow",
+          "colors": [
+            "#ffe600"
+          ]
+        },
+        {
+          "dmxRange": [
+            160,
+            191
+          ],
+          "type": "ColorPreset",
+          "comment": "Cyan",
+          "colors": [
+            "#00f7ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            192,
+            223
+          ],
+          "type": "ColorPreset",
+          "comment": "Magenta",
+          "colors": [
+            "#d100ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        }
+      ]
+    },
+    "Color Wheel 4": {
+      "defaultValue": 15,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "Blackout"
+        },
+        {
+          "dmxRange": [
+            32,
+            63
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0008"
+          ]
+        },
+        {
+          "dmxRange": [
+            64,
+            95
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#26ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            96,
+            127
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0800ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            128,
+            159
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow",
+          "colors": [
+            "#ffe600"
+          ]
+        },
+        {
+          "dmxRange": [
+            160,
+            191
+          ],
+          "type": "ColorPreset",
+          "comment": "Cyan",
+          "colors": [
+            "#00f7ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            192,
+            223
+          ],
+          "type": "ColorPreset",
+          "comment": "Magenta",
+          "colors": [
+            "#d100ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        }
+      ]
+    },
+    "Color Wheel 5": {
+      "defaultValue": 15,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "Blackout"
+        },
+        {
+          "dmxRange": [
+            32,
+            63
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0008"
+          ]
+        },
+        {
+          "dmxRange": [
+            64,
+            95
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#26ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            96,
+            127
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0800ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            128,
+            159
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow",
+          "colors": [
+            "#ffe600"
+          ]
+        },
+        {
+          "dmxRange": [
+            160,
+            191
+          ],
+          "type": "ColorPreset",
+          "comment": "Cyan",
+          "colors": [
+            "#00f7ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            192,
+            223
+          ],
+          "type": "ColorPreset",
+          "comment": "Magenta",
+          "colors": [
+            "#d100ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        }
+      ]
+    },
+    "Color Wheel 6": {
+      "defaultValue": 15,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "Blackout"
+        },
+        {
+          "dmxRange": [
+            32,
+            63
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0008"
+          ]
+        },
+        {
+          "dmxRange": [
+            64,
+            95
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#26ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            96,
+            127
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0800ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            128,
+            159
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow",
+          "colors": [
+            "#ffe600"
+          ]
+        },
+        {
+          "dmxRange": [
+            160,
+            191
+          ],
+          "type": "ColorPreset",
+          "comment": "Cyan",
+          "colors": [
+            "#00f7ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            192,
+            223
+          ],
+          "type": "ColorPreset",
+          "comment": "Magenta",
+          "colors": [
+            "#d100ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        }
+      ]
+    },
+    "Red 1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red 1"
+      }
+    },
+    "Green 1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green 1"
+      }
+    },
+    "Blue 1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue 1"
+      }
+    },
+    "Red 2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red 2"
+      }
+    },
+    "Green 2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green 2"
+      }
+    },
+    "Blue 2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue 2"
+      }
+    },
+    "Red 3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red 3"
+      }
+    },
+    "Green 3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green 3"
+      }
+    },
+    "Blue 3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue 3"
+      }
+    },
+    "Red 4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red 4"
+      }
+    },
+    "Green 4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green 4"
+      }
+    },
+    "Blue 4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue 4"
+      }
+    },
+    "Red 5": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red 5"
+      }
+    },
+    "Green 5": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green 5"
+      }
+    },
+    "Blue 5": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue 5"
+      }
+    },
+    "Red 6": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red 6"
+      }
+    },
+    "Green 6": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green 6"
+      }
+    },
+    "Blue 6": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue 6"
+      }
+    },
+    "Color Macros": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            16,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Color Macros"
+        },
+        {
+          "dmxRange": [
+            128,
+            189
+          ],
+          "type": "Effect",
+          "effectName": "Color Change"
+        },
+        {
+          "dmxRange": [
+            190,
+            249
+          ],
+          "type": "Effect",
+          "effectName": "Color Fade"
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Active",
+          "soundControlled": true
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "8-channel",
+      "shortName": "8ch",
+      "channels": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Shutter",
+        "Color Macro",
+        "Auto Show",
+        "Segment Macro Speed"
+      ]
+    },
+    {
+      "name": "11-channel",
+      "shortName": "11ch",
+      "channels": [
+        "Dimmer",
+        "Color Wheel 1",
+        "Color Wheel 2",
+        "Color Wheel 3",
+        "Color Wheel 4",
+        "Color Wheel 5",
+        "Color Wheel 6",
+        "Shutter",
+        "Color Macro",
+        "Auto Show",
+        "Segment Macro Speed"
+      ]
+    },
+    {
+      "name": "23-channel",
+      "shortName": "23ch",
+      "channels": [
+        "Dimmer",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "Shutter",
+        "Color Macros",
+        "Auto Show",
+        "Segment Macro Speed"
+      ]
+    }
+  ]
+}

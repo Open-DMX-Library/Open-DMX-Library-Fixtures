@@ -1,0 +1,179 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Flamer Moving Head",
+  "categories": [
+    "Other"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Manual Angle Setup": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Manual Angle Setup"
+      }
+    },
+    "Manual Speed Setup": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "PanTiltSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            1,
+            254
+          ],
+          "type": "PanTiltSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            255,
+            255
+          ],
+          "type": "PanTiltSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Ignition On/Off": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            253
+          ],
+          "type": "Effect",
+          "effectName": "Ignition Off"
+        },
+        {
+          "dmxRange": [
+            254,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Ignition On"
+        }
+      ]
+    },
+    "Firing Duration Setup": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "Permanent"
+        },
+        {
+          "dmxRange": [
+            1,
+            254
+          ],
+          "type": "Effect",
+          "effectName": "10ms - 2540ms"
+        },
+        {
+          "dmxRange": [
+            255,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Permanent"
+        }
+      ]
+    },
+    "Program Sequence Setup": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            2
+          ],
+          "type": "Maintenance",
+          "comment": "No Preset Sequence"
+        },
+        {
+          "dmxRange": [
+            3,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Preset Sequence"
+        }
+      ]
+    },
+    "Mode Setup": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            49
+          ],
+          "type": "Effect",
+          "effectName": "Pressure Relief Mode"
+        },
+        {
+          "dmxRange": [
+            50,
+            200
+          ],
+          "type": "Effect",
+          "effectName": "Compression Mode"
+        },
+        {
+          "dmxRange": [
+            201,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Pressure Relief Mode"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "Manual Angle Setup",
+        "Manual Speed Setup",
+        "Ignition On/Off",
+        "Firing Duration Setup",
+        "Program Sequence Setup",
+        "Mode Setup"
+      ]
+    }
+  ]
+}

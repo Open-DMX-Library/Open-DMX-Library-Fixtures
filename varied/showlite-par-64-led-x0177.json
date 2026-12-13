@@ -1,0 +1,155 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Showlite PAR-64 LED X0177",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 20,
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Dimmer/Strobe": {
+      "defaultValue": 255,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            1,
+            125
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            126,
+            130
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            131,
+            254
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            255,
+            255
+          ],
+          "type": "Intensity"
+        }
+      ]
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Modes": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            94
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            95,
+            129
+          ],
+          "type": "Effect",
+          "effectName": "Seven Color Change Gradually"
+        },
+        {
+          "dmxRange": [
+            130,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Three Color Auto Running"
+        },
+        {
+          "dmxRange": [
+            160,
+            189
+          ],
+          "type": "Effect",
+          "effectName": "Color Change Strobe Automatically"
+        },
+        {
+          "dmxRange": [
+            190,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Seven Color Runs Automatically"
+        }
+      ]
+    },
+    "Mode Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "6-channel",
+      "shortName": "6ch",
+      "channels": [
+        "Dimmer/Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "Modes",
+        "Mode Speed"
+      ]
+    }
+  ]
+}

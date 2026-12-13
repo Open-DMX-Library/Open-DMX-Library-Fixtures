@@ -1,0 +1,239 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Light4Me P60 LED PAR RGB",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 27,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            27
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            28,
+            55
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            56,
+            83
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            84,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Static Color Selection"
+        }
+      ]
+    },
+    "Program": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            90
+          ],
+          "type": "Effect",
+          "effectName": "Single Color Dimming"
+        },
+        {
+          "dmxRange": [
+            91,
+            103
+          ],
+          "type": "Effect",
+          "effectName": "Dimming Effect 01"
+        },
+        {
+          "dmxRange": [
+            104,
+            116
+          ],
+          "type": "Effect",
+          "effectName": "Dimming Effect 02"
+        },
+        {
+          "dmxRange": [
+            117,
+            129
+          ],
+          "type": "Effect",
+          "effectName": "Dimming Effect 03"
+        },
+        {
+          "dmxRange": [
+            130,
+            142
+          ],
+          "type": "Effect",
+          "effectName": "Dimming Effect 04"
+        },
+        {
+          "dmxRange": [
+            143,
+            155
+          ],
+          "type": "Effect",
+          "effectName": "Color Change Effect 01"
+        },
+        {
+          "dmxRange": [
+            156,
+            168
+          ],
+          "type": "Effect",
+          "effectName": "Color Change Effect 02"
+        },
+        {
+          "dmxRange": [
+            169,
+            181
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode - Multicolor Program 01"
+        },
+        {
+          "dmxRange": [
+            182,
+            194
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode - Multicolor Program 02"
+        },
+        {
+          "dmxRange": [
+            195,
+            207
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode - Multicolor Program 03"
+        },
+        {
+          "dmxRange": [
+            208,
+            220
+          ],
+          "type": "Effect",
+          "effectName": "Sound Mode - Program 01",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            221,
+            233
+          ],
+          "type": "Effect",
+          "effectName": "Sound Mode - Program 02",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            234,
+            246
+          ],
+          "type": "Effect",
+          "effectName": "Sound Mode - Program 03",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            247,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Mode - Program 04",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Program Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Master Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "7-channel",
+      "shortName": "7ch",
+      "channels": [
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe",
+        "Program",
+        "Program Speed",
+        "Master Dimmer"
+      ]
+    }
+  ]
+}

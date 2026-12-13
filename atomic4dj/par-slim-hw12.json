@@ -1,0 +1,94 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "PAR SLIM HW12",
+  "categories": [
+    "Other"
+  ],
+  "meta": {
+    "authors": [
+      "Atomic4dj"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      220,
+      340,
+      220
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Cool white": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Cool white"
+      }
+    },
+    "Warm white": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Warm white"
+      }
+    },
+    "Shutter": {
+      "defaultValue": 132,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            10,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Different kinds of static colors": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Every 5 change a static color"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "2-channel",
+      "shortName": "2ch",
+      "channels": [
+        "Cool white",
+        "Warm white"
+      ]
+    },
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Cool white",
+        "Warm white",
+        "Shutter",
+        "Different kinds of static colors"
+      ]
+    }
+  ]
+}

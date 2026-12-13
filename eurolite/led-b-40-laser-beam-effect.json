@@ -1,0 +1,583 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LED B-40 Laser Beam Effect",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Eurolite"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      310,
+      310,
+      310
+    ],
+    "power": 65,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360
+    }
+  },
+  "availableChannels": {
+    "Auto/Sound Control Programs": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            6,
+            40
+          ],
+          "type": "Effect",
+          "effectName": "Program 01"
+        },
+        {
+          "dmxRange": [
+            41,
+            76
+          ],
+          "type": "Effect",
+          "effectName": "Program 02"
+        },
+        {
+          "dmxRange": [
+            77,
+            112
+          ],
+          "type": "Effect",
+          "effectName": "Program 03"
+        },
+        {
+          "dmxRange": [
+            113,
+            148
+          ],
+          "type": "Effect",
+          "effectName": "Program 04"
+        },
+        {
+          "dmxRange": [
+            149,
+            184
+          ],
+          "type": "Effect",
+          "effectName": "Program 05"
+        },
+        {
+          "dmxRange": [
+            185,
+            220
+          ],
+          "type": "Effect",
+          "effectName": "Program 06"
+        },
+        {
+          "dmxRange": [
+            221,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Program 07"
+        }
+      ]
+    },
+    "Auto Program Speed/Sound Control": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            250
+          ],
+          "type": "PanTiltSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "PanTiltSpeed",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Rotation": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            128,
+            128
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off"
+        },
+        {
+          "dmxRange": [
+            129,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        }
+      ]
+    },
+    "Red LEDs": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red LEDs"
+      }
+    },
+    "Green LEDs": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green LEDs"
+      }
+    },
+    "Blue LEDs": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue LEDs"
+      }
+    },
+    "White LEDs": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White LEDs"
+      }
+    },
+    "Color Presets": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            6,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "LED-Group 1/2/3"
+        }
+      ]
+    },
+    "Master Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe LEDs": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            6,
+            250
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Laser": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            6,
+            46
+          ],
+          "type": "ColorPreset",
+          "comment": "Laser Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            47,
+            87
+          ],
+          "type": "ColorPreset",
+          "comment": "Laser Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            88,
+            128
+          ],
+          "type": "ColorPreset",
+          "comment": "Laser Red+Green",
+          "colors": [
+            "#ff0000",
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            129,
+            169
+          ],
+          "type": "Effect",
+          "effectName": "Laser Red Strobe+Green"
+        },
+        {
+          "dmxRange": [
+            170,
+            210
+          ],
+          "type": "Effect",
+          "effectName": "Laser Red+Green Strobe"
+        },
+        {
+          "dmxRange": [
+            211,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Laser Red+Green Strobe Alternating"
+        }
+      ]
+    },
+    "Strobe Laser": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            6,
+            250
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Rotation (2)": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Red LED Group 1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red LED Group 1"
+      }
+    },
+    "Green LED Group 1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green LED Group 1"
+      }
+    },
+    "Blue LED Group 1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue LED Group 1"
+      }
+    },
+    "White LED Group 1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White LED Group 1"
+      }
+    },
+    "Strobe LED Group 1": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            6,
+            250
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Red LED Group 2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red LED Group 2"
+      }
+    },
+    "Green LED Group 2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green LED Group 2"
+      }
+    },
+    "Blue LED Group 2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue LED Group 2"
+      }
+    },
+    "White LED Group 2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White LED Group 2"
+      }
+    },
+    "Strobe LED Group 2": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            6,
+            250
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Red LED Group 3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red LED Group 3"
+      }
+    },
+    "Green LED Group 3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green LED Group 3"
+      }
+    },
+    "Blue LED Group 3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue LED Group 3"
+      }
+    },
+    "White LED Group 3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White LED Group 3"
+      }
+    },
+    "Strobe LED Group 3": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            6,
+            250
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "3-channel",
+      "shortName": "3ch",
+      "channels": [
+        "Auto/Sound Control Programs",
+        "Auto Program Speed/Sound Control",
+        "Rotation"
+      ]
+    },
+    {
+      "name": "10-channel",
+      "shortName": "10ch",
+      "channels": [
+        "Red LEDs",
+        "Green LEDs",
+        "Blue LEDs",
+        "White LEDs",
+        "Color Presets",
+        "Master Dimmer",
+        "Strobe LEDs",
+        "Laser",
+        "Strobe Laser",
+        "Rotation (2)"
+      ]
+    },
+    {
+      "name": "22-channel",
+      "shortName": "22ch",
+      "channels": [
+        "Red LED Group 1",
+        "Green LED Group 1",
+        "Blue LED Group 1",
+        "White LED Group 1",
+        "Strobe LED Group 1",
+        "Red LED Group 2",
+        "Green LED Group 2",
+        "Blue LED Group 2",
+        "White LED Group 2",
+        "Strobe LED Group 2",
+        "Red LED Group 3",
+        "Green LED Group 3",
+        "Blue LED Group 3",
+        "White LED Group 3",
+        "Strobe LED Group 3",
+        "Color Presets",
+        "Master Dimmer",
+        "Laser",
+        "Strobe Laser",
+        "Auto/Sound Control Programs",
+        "Auto Program Speed/Sound Control",
+        "Rotation (2)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1145 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "EYE-15 Zoom LED Wash",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Futurelight"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 280,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        50,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 270
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Pan/Tilt Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "Shutter/Strobe Function": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "Effect",
+          "effectName": "Normal Shutter Functions"
+        },
+        {
+          "dmxRange": [
+            16,
+            31
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            32,
+            47
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            48,
+            63
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            64,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Shutter/Strobe": {
+      "defaultValue": 239,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            31
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Closed"
+        },
+        {
+          "dmxRange": [
+            32,
+            223
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Color Function": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            16,
+            31
+          ],
+          "type": "Effect",
+          "effectName": "Color Temperature Correction"
+        },
+        {
+          "dmxRange": [
+            32,
+            47
+          ],
+          "type": "Effect",
+          "effectName": "Forwards Rainbow Effect"
+        },
+        {
+          "dmxRange": [
+            48,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Backwards Rainbow Effect"
+        },
+        {
+          "dmxRange": [
+            64,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "Color-Change Linear"
+        },
+        {
+          "dmxRange": [
+            80,
+            111
+          ],
+          "type": "Effect",
+          "effectName": "Color Bounce"
+        },
+        {
+          "dmxRange": [
+            112,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "LED Segments"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "Color Presets 1": {
+      "capability": {
+        "type": "Maintenance",
+        "comment": "Color Presets 1"
+      }
+    },
+    "Color Presets 2": {
+      "capability": {
+        "type": "Maintenance",
+        "comment": "Color Presets 2/LED Segment A"
+      }
+    },
+    "Red": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Red/LED Segment B"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Green/LED Segment C"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Blue/LED Segment D"
+      }
+    },
+    "White": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "White/LED Segment E"
+      }
+    },
+    "Zoom": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom linear"
+      }
+    },
+    "Reset, Display Control": {
+      "defaultValue": 3,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            8,
+            15
+          ],
+          "type": "Maintenance",
+          "comment": "Reset All Motors"
+        },
+        {
+          "dmxRange": [
+            16,
+            23
+          ],
+          "type": "Maintenance",
+          "comment": "Reset Only Pan/Tilt"
+        },
+        {
+          "dmxRange": [
+            24,
+            47
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            48,
+            55
+          ],
+          "type": "Maintenance",
+          "comment": "Reset Other Motors"
+        },
+        {
+          "dmxRange": [
+            56,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Display Off"
+        },
+        {
+          "dmxRange": [
+            64,
+            71
+          ],
+          "type": "Effect",
+          "effectName": "Display On"
+        },
+        {
+          "dmxRange": [
+            72,
+            87
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            88,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "Hibernation"
+        },
+        {
+          "dmxRange": [
+            96,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "LED Segment A": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ColorPreset",
+          "comment": "Black",
+          "colors": [
+            "#000000"
+          ]
+        },
+        {
+          "dmxRange": [
+            1,
+            1
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            2,
+            2
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            3,
+            3
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            4,
+            4
+          ],
+          "type": "ColorPreset",
+          "comment": "RGBW",
+          "colors": [
+            "#ff0000",
+            "#00ff00",
+            "#0000ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            5,
+            45
+          ],
+          "type": "Effect",
+          "effectName": "Red 0%/Green Increasing/Blue 100%/White 0%"
+        },
+        {
+          "dmxRange": [
+            46,
+            87
+          ],
+          "type": "Effect",
+          "effectName": "Red 0%/Green 100%/Blue Decreasing/White 0%"
+        },
+        {
+          "dmxRange": [
+            88,
+            129
+          ],
+          "type": "Effect",
+          "effectName": "Red Increasing/Green 100%/Blue 0%/White 0%"
+        },
+        {
+          "dmxRange": [
+            130,
+            171
+          ],
+          "type": "Effect",
+          "effectName": "Red 100%/Green Decreasing/Blue 0%/White 0%"
+        },
+        {
+          "dmxRange": [
+            172,
+            213
+          ],
+          "type": "Effect",
+          "effectName": "Red 100%/Green 0%/Blue Increasing/White 0%"
+        },
+        {
+          "dmxRange": [
+            214,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Red Decreasing/Green 0%/Blue 100%/White 0%"
+        }
+      ]
+    },
+    "LED Segment B": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ColorPreset",
+          "comment": "Black",
+          "colors": [
+            "#000000"
+          ]
+        },
+        {
+          "dmxRange": [
+            1,
+            1
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            2,
+            2
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            3,
+            3
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            4,
+            4
+          ],
+          "type": "ColorPreset",
+          "comment": "RGBW",
+          "colors": [
+            "#ff0000",
+            "#00ff00",
+            "#0000ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            5,
+            45
+          ],
+          "type": "Effect",
+          "effectName": "Red 0%/Green Increasing/Blue 100%/White 0%"
+        },
+        {
+          "dmxRange": [
+            46,
+            87
+          ],
+          "type": "Effect",
+          "effectName": "Red 0%/Green 100%/Blue Decreasing/White 0%"
+        },
+        {
+          "dmxRange": [
+            88,
+            129
+          ],
+          "type": "Effect",
+          "effectName": "Red Increasing/Green 100%/Blue 0%/White 0%"
+        },
+        {
+          "dmxRange": [
+            130,
+            171
+          ],
+          "type": "Effect",
+          "effectName": "Red 100%/Green Decreasing/Blue 0%/White 0%"
+        },
+        {
+          "dmxRange": [
+            172,
+            213
+          ],
+          "type": "Effect",
+          "effectName": "Red 100%/Green 0%/Blue Increasing/White 0%"
+        },
+        {
+          "dmxRange": [
+            214,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Red Decreasing/Green 0%/Blue 100%/White 0%"
+        }
+      ]
+    },
+    "LED Segment C": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ColorPreset",
+          "comment": "Black",
+          "colors": [
+            "#000000"
+          ]
+        },
+        {
+          "dmxRange": [
+            1,
+            1
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            2,
+            2
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            3,
+            3
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            4,
+            4
+          ],
+          "type": "ColorPreset",
+          "comment": "RGBW",
+          "colors": [
+            "#ff0000",
+            "#00ff00",
+            "#0000ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            5,
+            45
+          ],
+          "type": "Effect",
+          "effectName": "Red 0%/Green Increasing/Blue 100%/White 0%"
+        },
+        {
+          "dmxRange": [
+            46,
+            87
+          ],
+          "type": "Effect",
+          "effectName": "Red 0%/Green 100%/Blue Decreasing/White 0%"
+        },
+        {
+          "dmxRange": [
+            88,
+            129
+          ],
+          "type": "Effect",
+          "effectName": "Red Increasing/Green 100%/Blue 0%/White 0%"
+        },
+        {
+          "dmxRange": [
+            130,
+            171
+          ],
+          "type": "Effect",
+          "effectName": "Red 100%/Green Decreasing/Blue 0%/White 0%"
+        },
+        {
+          "dmxRange": [
+            172,
+            213
+          ],
+          "type": "Effect",
+          "effectName": "Red 100%/Green 0%/Blue Increasing/White 0%"
+        },
+        {
+          "dmxRange": [
+            214,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Red Decreasing/Green 0%/Blue 100%/White 0%"
+        }
+      ]
+    },
+    "LED Segment D": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ColorPreset",
+          "comment": "Black",
+          "colors": [
+            "#000000"
+          ]
+        },
+        {
+          "dmxRange": [
+            1,
+            1
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            2,
+            2
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            3,
+            3
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            4,
+            4
+          ],
+          "type": "ColorPreset",
+          "comment": "RGBW",
+          "colors": [
+            "#ff0000",
+            "#00ff00",
+            "#0000ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            5,
+            45
+          ],
+          "type": "Effect",
+          "effectName": "Red 0%/Green Increasing/Blue 100%/White 0%"
+        },
+        {
+          "dmxRange": [
+            46,
+            87
+          ],
+          "type": "Effect",
+          "effectName": "Red 0%/Green 100%/Blue Decreasing/White 0%"
+        },
+        {
+          "dmxRange": [
+            88,
+            129
+          ],
+          "type": "Effect",
+          "effectName": "Red Increasing/Green 100%/Blue 0%/White 0%"
+        },
+        {
+          "dmxRange": [
+            130,
+            171
+          ],
+          "type": "Effect",
+          "effectName": "Red 100%/Green Decreasing/Blue 0%/White 0%"
+        },
+        {
+          "dmxRange": [
+            172,
+            213
+          ],
+          "type": "Effect",
+          "effectName": "Red 100%/Green 0%/Blue Increasing/White 0%"
+        },
+        {
+          "dmxRange": [
+            214,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Red Decreasing/Green 0%/Blue 100%/White 0%"
+        }
+      ]
+    },
+    "LED Segment E": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ColorPreset",
+          "comment": "Black",
+          "colors": [
+            "#000000"
+          ]
+        },
+        {
+          "dmxRange": [
+            1,
+            1
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            2,
+            2
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            3,
+            3
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            4,
+            4
+          ],
+          "type": "ColorPreset",
+          "comment": "RGBW",
+          "colors": [
+            "#ff0000",
+            "#00ff00",
+            "#0000ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            5,
+            45
+          ],
+          "type": "Effect",
+          "effectName": "Red 0%/Green Increasing/Blue 100%/White 0%"
+        },
+        {
+          "dmxRange": [
+            46,
+            87
+          ],
+          "type": "Effect",
+          "effectName": "Red 0%/Green 100%/Blue Decreasing/White 0%"
+        },
+        {
+          "dmxRange": [
+            88,
+            129
+          ],
+          "type": "Effect",
+          "effectName": "Red Increasing/Green 100%/Blue 0%/White 0%"
+        },
+        {
+          "dmxRange": [
+            130,
+            171
+          ],
+          "type": "Effect",
+          "effectName": "Red 100%/Green Decreasing/Blue 0%/White 0%"
+        },
+        {
+          "dmxRange": [
+            172,
+            213
+          ],
+          "type": "Effect",
+          "effectName": "Red 100%/Green 0%/Blue Increasing/White 0%"
+        },
+        {
+          "dmxRange": [
+            214,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Red Decreasing/Green 0%/Blue 100%/White 0%"
+        }
+      ]
+    },
+    "Pan/Tilt Function": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Color Presets 2/LED Segment A": {
+      "capability": {
+        "type": "Maintenance",
+        "comment": "Color Presets 2/LED Segment A"
+      }
+    },
+    "Red/LED Segment B": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Red/LED Segment B"
+      }
+    },
+    "Green/LED Segment C": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Green/LED Segment C"
+      }
+    },
+    "Blue/LED Segment D": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Blue/LED Segment D"
+      }
+    },
+    "White/LED Segment E": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "White/LED Segment E"
+      }
+    },
+    "Red Segment A": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red Segment A"
+      }
+    },
+    "Green Segment A": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green Segment A"
+      }
+    },
+    "Blue Segment A": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue Segment A"
+      }
+    },
+    "White Segment A": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White Segment A"
+      }
+    },
+    "Red Segment B": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red Segment B"
+      }
+    },
+    "Green Segment B": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green Segment B"
+      }
+    },
+    "Blue Segment B": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue Segment B"
+      }
+    },
+    "White Segment B": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White Segment B"
+      }
+    },
+    "Red Segment C": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red Segment C"
+      }
+    },
+    "Green Segment C": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green Segment C"
+      }
+    },
+    "Blue Segment C": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue Segment C"
+      }
+    },
+    "White Segment C": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White Segment C"
+      }
+    },
+    "Red Segment D": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red Segment D"
+      }
+    },
+    "Green Segment D": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green Segment D"
+      }
+    },
+    "Blue Segment D": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue Segment D"
+      }
+    },
+    "White Segment D": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White Segment D"
+      }
+    },
+    "Red Segment E": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red Segment E"
+      }
+    },
+    "Green Segment E": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green Segment E"
+      }
+    },
+    "Blue Segment E": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue Segment E"
+      }
+    },
+    "White Segment E": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White Segment E"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "15-channel",
+      "shortName": "15ch",
+      "channels": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Shutter/Strobe Function",
+        "Shutter/Strobe",
+        "Dimmer",
+        "Color Function",
+        "Color Presets 1",
+        "Color Presets 2",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Zoom",
+        "Reset, Display Control"
+      ]
+    },
+    {
+      "name": "22-channel",
+      "shortName": "22ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Shutter/Strobe Function",
+        "Shutter/Strobe",
+        "Dimmer",
+        "Color Function",
+        "Color Presets 1",
+        "Color Presets 2",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "LED Segment A",
+        "LED Segment B",
+        "LED Segment C",
+        "LED Segment D",
+        "LED Segment E",
+        "Zoom",
+        "Reset, Display Control"
+      ]
+    },
+    {
+      "name": "38-channel",
+      "shortName": "38ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Pan/Tilt Function",
+        "Shutter/Strobe Function",
+        "Shutter/Strobe",
+        "Dimmer",
+        "Color Function",
+        "Color Presets 1",
+        "Color Presets 2/LED Segment A",
+        "Red/LED Segment B",
+        "Green/LED Segment C",
+        "Blue/LED Segment D",
+        "White/LED Segment E",
+        "Red Segment A",
+        "Green Segment A",
+        "Blue Segment A",
+        "White Segment A",
+        "Red Segment B",
+        "Green Segment B",
+        "Blue Segment B",
+        "White Segment B",
+        "Red Segment C",
+        "Green Segment C",
+        "Blue Segment C",
+        "White Segment C",
+        "Red Segment D",
+        "Green Segment D",
+        "Blue Segment D",
+        "White Segment D",
+        "Red Segment E",
+        "Green Segment E",
+        "Blue Segment E",
+        "White Segment E",
+        "Zoom",
+        "Reset, Display Control"
+      ]
+    }
+  ]
+}

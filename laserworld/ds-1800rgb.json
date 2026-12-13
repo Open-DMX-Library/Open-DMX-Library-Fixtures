@@ -1,0 +1,503 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "DS-1800RGB",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Laserworld"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      10,
+      10,
+      10
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Mode": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            63
+          ],
+          "type": "Effect",
+          "effectName": "Off"
+        },
+        {
+          "dmxRange": [
+            64,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Music Mode"
+        },
+        {
+          "dmxRange": [
+            128,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode - Beam Patterns"
+        },
+        {
+          "dmxRange": [
+            160,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode - Graphics"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "DMX Mode"
+        }
+      ]
+    },
+    "Pattern Selection": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            87
+          ],
+          "type": "Effect",
+          "effectName": "Graphics Patterns"
+        },
+        {
+          "dmxRange": [
+            88,
+            253
+          ],
+          "type": "Effect",
+          "effectName": "Beam Patterns"
+        },
+        {
+          "dmxRange": [
+            254,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Laser Off"
+        }
+      ]
+    },
+    "Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "X-Axis Movement": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Y-Axis Movement": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Zoom": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            8
+          ],
+          "type": "Effect",
+          "effectName": "No Zoom"
+        },
+        {
+          "dmxRange": [
+            9,
+            103
+          ],
+          "type": "Effect",
+          "effectName": "Manual Zoom"
+        },
+        {
+          "dmxRange": [
+            104,
+            154
+          ],
+          "type": "Effect",
+          "effectName": "Small to Big"
+        },
+        {
+          "dmxRange": [
+            155,
+            205
+          ],
+          "type": "Effect",
+          "effectName": "Big to Small"
+        },
+        {
+          "dmxRange": [
+            206,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Big to Small"
+        }
+      ]
+    },
+    "Y-Axis Rotation": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off"
+        },
+        {
+          "dmxRange": [
+            1,
+            150
+          ],
+          "type": "Effect",
+          "effectName": "Manual Positioning"
+        },
+        {
+          "dmxRange": [
+            151,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Rotation"
+        }
+      ]
+    },
+    "X-Axis Rotation": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off"
+        },
+        {
+          "dmxRange": [
+            1,
+            150
+          ],
+          "type": "Effect",
+          "effectName": "Manual Positioning"
+        },
+        {
+          "dmxRange": [
+            151,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Rotation"
+        }
+      ]
+    },
+    "Z-Axis Rotation": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Off"
+        },
+        {
+          "dmxRange": [
+            1,
+            180
+          ],
+          "type": "Effect",
+          "effectName": "Manual Positioning"
+        },
+        {
+          "dmxRange": [
+            181,
+            217
+          ],
+          "type": "Effect",
+          "effectName": "Clockwise Rotation"
+        },
+        {
+          "dmxRange": [
+            218,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Anti clockwise Rotation"
+        }
+      ]
+    },
+    "Blanking": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            70
+          ],
+          "type": "Effect",
+          "effectName": "No Blanking"
+        },
+        {
+          "dmxRange": [
+            71,
+            140
+          ],
+          "type": "Effect",
+          "effectName": "Dot Visibility"
+        },
+        {
+          "dmxRange": [
+            141,
+            209
+          ],
+          "type": "Effect",
+          "effectName": "Dashed Lines"
+        },
+        {
+          "dmxRange": [
+            210,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Point Selection"
+        }
+      ]
+    },
+    "Sinus Movement": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "Effect",
+          "effectName": "No Movement"
+        },
+        {
+          "dmxRange": [
+            1,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Manual Positioning"
+        },
+        {
+          "dmxRange": [
+            128,
+            191
+          ],
+          "type": "Effect",
+          "effectName": "Left to Right"
+        },
+        {
+          "dmxRange": [
+            192,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Right to Left"
+        }
+      ]
+    },
+    "Color": {
+      "defaultValue": 9,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            19
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            20,
+            39
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            40,
+            59
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            60,
+            79
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            80,
+            99
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow",
+          "colors": [
+            "#ffff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            100,
+            119
+          ],
+          "type": "ColorPreset",
+          "comment": "Purple",
+          "colors": [
+            "#ff00ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            120,
+            138
+          ],
+          "type": "ColorPreset",
+          "comment": "Cyan",
+          "colors": [
+            "#00ffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            139,
+            164
+          ],
+          "type": "ColorPreset",
+          "comment": "Multi-Color",
+          "colors": [
+            "#3cabe2",
+            "#8ce43f",
+            "#fbee22",
+            "#f7931f"
+          ]
+        },
+        {
+          "dmxRange": [
+            165,
+            248
+          ],
+          "type": "Effect",
+          "effectName": "Changing Multi-Color"
+        },
+        {
+          "dmxRange": [
+            249,
+            254
+          ],
+          "type": "Effect",
+          "effectName": "Changing Multi-Color 2"
+        },
+        {
+          "dmxRange": [
+            255,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "Multi-Color 2",
+          "colors": [
+            "#3cabe2",
+            "#8ce43f",
+            "#fbee22",
+            "#f7931f"
+          ]
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "12-channel",
+      "shortName": "12ch",
+      "channels": [
+        "Mode",
+        "Pattern Selection",
+        "Strobe",
+        "X-Axis Movement",
+        "Y-Axis Movement",
+        "Zoom",
+        "Y-Axis Rotation",
+        "X-Axis Rotation",
+        "Z-Axis Rotation",
+        "Blanking",
+        "Sinus Movement",
+        "Color"
+      ]
+    }
+  ]
+}

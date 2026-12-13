@@ -1,0 +1,109 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Multieye_II",
+  "categories": [
+    "Other"
+  ],
+  "meta": {
+    "authors": [
+      "Varytec"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      220,
+      340,
+      220
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Motor": {
+      "defaultValue": 56,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            112
+          ],
+          "type": "Effect",
+          "effectName": "Motor 0-180"
+        },
+        {
+          "dmxRange": [
+            113,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "SelfRotation S-F"
+        }
+      ]
+    },
+    "Pattern": {
+      "defaultValue": 63,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Pattern"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Chase"
+        }
+      ]
+    },
+    "Pattern Strobe_Chase Speed": {
+      "defaultValue": 131,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            8,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "3-channel",
+      "shortName": "3ch",
+      "channels": [
+        "Motor",
+        "Pattern",
+        "Pattern Strobe_Chase Speed"
+      ]
+    }
+  ]
+}

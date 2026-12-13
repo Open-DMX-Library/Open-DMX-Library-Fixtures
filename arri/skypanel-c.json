@@ -1,0 +1,457 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "SkyPanel-C",
+  "categories": [
+    "Dimmer"
+  ],
+  "meta": {
+    "authors": [
+      "Arri"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      700,
+      30,
+      60
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Dimmer": {
+      "fineChannelAliases": [
+        "Dimmer fine"
+      ],
+      "defaultValue": "100%",
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "CCT": {
+      "fineChannelAliases": [
+        "CCT fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Effect",
+        "effectName": "CCT"
+      }
+    },
+    "GN Saturation": {
+      "fineChannelAliases": [
+        "GN Saturation fine"
+      ],
+      "defaultValue": "2%",
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "Neutral"
+        },
+        {
+          "dmxRange": [
+            11,
+            20
+          ],
+          "type": "Effect",
+          "effectName": "Full Minus Green"
+        },
+        {
+          "dmxRange": [
+            21,
+            119
+          ],
+          "type": "Effect",
+          "effectName": "-99% to -1%"
+        },
+        {
+          "dmxRange": [
+            120,
+            145
+          ],
+          "type": "Effect",
+          "effectName": "Neutral"
+        },
+        {
+          "dmxRange": [
+            146,
+            244
+          ],
+          "type": "Effect",
+          "effectName": "1% to 99%"
+        },
+        {
+          "dmxRange": [
+            245,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Full Plus Green"
+        }
+      ]
+    },
+    "Crossfade": {
+      "fineChannelAliases": [
+        "Crossfade fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Effect",
+        "effectName": "White to RGBW"
+      }
+    },
+    "Red": {
+      "fineChannelAliases": [
+        "Red fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "fineChannelAliases": [
+        "Green fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "fineChannelAliases": [
+        "Blue fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "White": {
+      "fineChannelAliases": [
+        "White fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "Reserved": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Reserved"
+      }
+    },
+    "Hue": {
+      "fineChannelAliases": [
+        "Hue fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Effect",
+        "effectName": "Hue"
+      }
+    },
+    "Saturation": {
+      "fineChannelAliases": [
+        "Saturation fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Effect",
+        "effectName": "Saturation"
+      }
+    },
+    "µGN Saturation": {
+      "capability": {
+        "type": "Generic",
+        "comment": "µGN Saturation"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "12-channel",
+      "shortName": "12ch",
+      "channels": [
+        "Dimmer",
+        "CCT",
+        "GN Saturation",
+        "Crossfade",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Reserved",
+        "Reserved",
+        "Reserved",
+        "Reserved"
+      ]
+    },
+    {
+      "name": "7-channel",
+      "shortName": "7ch",
+      "channels": [
+        "Dimmer",
+        "CCT",
+        "GN Saturation",
+        "Reserved",
+        "Reserved",
+        "Reserved",
+        "Reserved"
+      ]
+    },
+    {
+      "name": "10-channel",
+      "shortName": "10ch",
+      "channels": [
+        "Dimmer",
+        "CCT",
+        "GN Saturation",
+        "Crossfade",
+        "Hue",
+        "Saturation",
+        "Reserved",
+        "Reserved",
+        "Reserved",
+        "Reserved"
+      ]
+    },
+    {
+      "name": "9-channel",
+      "shortName": "9ch",
+      "channels": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Reserved",
+        "Reserved",
+        "Reserved",
+        "Reserved"
+      ]
+    },
+    {
+      "name": "7-channel (2)",
+      "shortName": "7ch",
+      "channels": [
+        "Dimmer",
+        "Hue",
+        "Saturation",
+        "Reserved",
+        "Reserved",
+        "Reserved",
+        "Reserved"
+      ]
+    },
+    {
+      "name": "18-channel",
+      "shortName": "18ch",
+      "channels": [
+        "Dimmer",
+        "Dimmer fine",
+        "GN Saturation",
+        "GN Saturation fine",
+        "µGN Saturation",
+        "Crossfade",
+        "Crossfade fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Reserved",
+        "Reserved",
+        "Reserved"
+      ]
+    },
+    {
+      "name": "10-channel (2)",
+      "shortName": "10ch",
+      "channels": [
+        "Dimmer",
+        "Dimmer fine",
+        "CCT",
+        "CCT fine",
+        "GN Saturation",
+        "GN Saturation fine",
+        "Reserved",
+        "Reserved",
+        "Reserved",
+        "Reserved"
+      ]
+    },
+    {
+      "name": "16-channel",
+      "shortName": "16ch",
+      "channels": [
+        "Dimmer",
+        "Dimmer fine",
+        "CCT",
+        "CCT fine",
+        "GN Saturation",
+        "GN Saturation fine",
+        "Crossfade",
+        "Crossfade fine",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "Saturation fine",
+        "Reserved",
+        "Reserved",
+        "Reserved",
+        "Reserved"
+      ]
+    },
+    {
+      "name": "14-channel",
+      "shortName": "14ch",
+      "channels": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Reserved",
+        "Reserved",
+        "Reserved",
+        "Reserved"
+      ]
+    },
+    {
+      "name": "10-channel (3)",
+      "shortName": "10ch",
+      "channels": [
+        "Dimmer",
+        "Dimmer fine",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "Saturation fine",
+        "Reserved",
+        "Reserved",
+        "Reserved",
+        "Reserved"
+      ]
+    },
+    {
+      "name": "18-channel (2)",
+      "shortName": "18ch",
+      "channels": [
+        "Dimmer",
+        "Dimmer fine",
+        "CCT",
+        "CCT fine",
+        "GN Saturation",
+        "Crossfade",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Reserved",
+        "Reserved",
+        "Reserved",
+        "Reserved"
+      ]
+    },
+    {
+      "name": "9-channel (2)",
+      "shortName": "9ch",
+      "channels": [
+        "Dimmer",
+        "Dimmer fine",
+        "CCT",
+        "CCT fine",
+        "GN Saturation",
+        "Reserved",
+        "Reserved",
+        "Reserved",
+        "Reserved"
+      ]
+    },
+    {
+      "name": "14-channel (2)",
+      "shortName": "14ch",
+      "channels": [
+        "Dimmer",
+        "Dimmer fine",
+        "CCT",
+        "CCT fine",
+        "GN Saturation",
+        "Crossfade",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "Saturation fine",
+        "Reserved",
+        "Reserved",
+        "Reserved",
+        "Reserved"
+      ]
+    },
+    {
+      "name": "14-channel (3)",
+      "shortName": "14ch",
+      "channels": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Reserved",
+        "Reserved",
+        "Reserved",
+        "Reserved"
+      ]
+    },
+    {
+      "name": "10-channel (4)",
+      "shortName": "10ch",
+      "channels": [
+        "Dimmer",
+        "Dimmer fine",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "Saturation fine",
+        "Reserved",
+        "Reserved",
+        "Reserved",
+        "Reserved"
+      ]
+    }
+  ]
+}

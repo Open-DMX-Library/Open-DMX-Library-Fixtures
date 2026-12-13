@@ -1,0 +1,856 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Led 15 Spider",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "X": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Y": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "X Y Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "X Rotation": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            10,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Unlimited Forwards Rotation"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Unlimited Backwards Rotation"
+        }
+      ]
+    },
+    "Y Rotation": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            6,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Unlimited Forwards Rotation"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Unlimited Backwards Rotation"
+        }
+      ]
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            10,
+            249
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    },
+    "LED Macro": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            7
+          ],
+          "type": "Effect",
+          "effectName": "Color Change"
+        },
+        {
+          "dmxRange": [
+            8,
+            140
+          ],
+          "type": "Effect",
+          "effectName": "Auto"
+        },
+        {
+          "dmxRange": [
+            141,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Auto": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            16,
+            44
+          ],
+          "type": "Effect",
+          "effectName": "Macro 00"
+        },
+        {
+          "dmxRange": [
+            45,
+            74
+          ],
+          "type": "Effect",
+          "effectName": "Macro 01"
+        },
+        {
+          "dmxRange": [
+            75,
+            104
+          ],
+          "type": "Effect",
+          "effectName": "Macro 02"
+        },
+        {
+          "dmxRange": [
+            105,
+            128
+          ],
+          "type": "Effect",
+          "effectName": "Macro 03"
+        },
+        {
+          "dmxRange": [
+            129,
+            157
+          ],
+          "type": "Effect",
+          "effectName": "Sound 00",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            158,
+            187
+          ],
+          "type": "Effect",
+          "effectName": "Sound 01",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            188,
+            217
+          ],
+          "type": "Effect",
+          "effectName": "Sound 02",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            218,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound 03",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Red1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red1"
+      }
+    },
+    "Green1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green1"
+      }
+    },
+    "Blue1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue1"
+      }
+    },
+    "White1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White1"
+      }
+    },
+    "Red2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red2"
+      }
+    },
+    "Green2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green2"
+      }
+    },
+    "Blue2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue2"
+      }
+    },
+    "White2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White2"
+      }
+    },
+    "Red3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red3"
+      }
+    },
+    "Green3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green3"
+      }
+    },
+    "Blue3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue3"
+      }
+    },
+    "White3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White3"
+      }
+    },
+    "Red4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red4"
+      }
+    },
+    "Green4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green4"
+      }
+    },
+    "Blue4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue4"
+      }
+    },
+    "White4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White4"
+      }
+    },
+    "Red5": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red5"
+      }
+    },
+    "Green5": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green5"
+      }
+    },
+    "Blue5": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue5"
+      }
+    },
+    "White5": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White5"
+      }
+    },
+    "Red6": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red6"
+      }
+    },
+    "Green6": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green6"
+      }
+    },
+    "Blue6": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue6"
+      }
+    },
+    "White6": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White6"
+      }
+    },
+    "Red7": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red7"
+      }
+    },
+    "Green7": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green7"
+      }
+    },
+    "Blue7": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue7"
+      }
+    },
+    "White7": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White7"
+      }
+    },
+    "Red8": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red8"
+      }
+    },
+    "Green8": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green8"
+      }
+    },
+    "Blue8": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue8"
+      }
+    },
+    "White8": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White8"
+      }
+    },
+    "Red9": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red9"
+      }
+    },
+    "Green9": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green9"
+      }
+    },
+    "Blue9": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue9"
+      }
+    },
+    "White9": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White9"
+      }
+    },
+    "Red10": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red10"
+      }
+    },
+    "Green10": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green10"
+      }
+    },
+    "Blue10": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue10"
+      }
+    },
+    "White10": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White10"
+      }
+    },
+    "Red11": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red11"
+      }
+    },
+    "Green11": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green11"
+      }
+    },
+    "Blue11": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue11"
+      }
+    },
+    "White11": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White11"
+      }
+    },
+    "Red12": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red12"
+      }
+    },
+    "Green12": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green12"
+      }
+    },
+    "Blue12": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue12"
+      }
+    },
+    "White12": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White12"
+      }
+    },
+    "Red13": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red13"
+      }
+    },
+    "Green13": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green13"
+      }
+    },
+    "Blue13": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue13"
+      }
+    },
+    "White13": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White13"
+      }
+    },
+    "Red14": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red14"
+      }
+    },
+    "Green14": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green14"
+      }
+    },
+    "Blue14": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue14"
+      }
+    },
+    "White14": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White14"
+      }
+    },
+    "Red15": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red15"
+      }
+    },
+    "Green15": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green15"
+      }
+    },
+    "Blue15": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue15"
+      }
+    },
+    "White15": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White15"
+      }
+    },
+    "Reset": {
+      "defaultValue": 124,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            249
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            250,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        }
+      ]
+    },
+    "Bar 1 Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Bar 2 Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Bar 3 Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Bar 4 Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Bar 5 Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Bar 6 Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Bar 7 Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Bar 8 Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Bar 9 Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Bar 10 Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Bar 11 Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Bar 12 Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Bar 13 Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Bar 14 Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Bar 15 Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "71-channel",
+      "shortName": "71ch",
+      "channels": [
+        "X",
+        "Y",
+        "X Y Speed",
+        "X Rotation",
+        "Y Rotation",
+        "Dimmer",
+        "Strobe",
+        "LED Macro",
+        "Auto",
+        "Speed",
+        "Red1",
+        "Green1",
+        "Blue1",
+        "White1",
+        "Red2",
+        "Green2",
+        "Blue2",
+        "White2",
+        "Red3",
+        "Green3",
+        "Blue3",
+        "White3",
+        "Red4",
+        "Green4",
+        "Blue4",
+        "White4",
+        "Red5",
+        "Green5",
+        "Blue5",
+        "White5",
+        "Red6",
+        "Green6",
+        "Blue6",
+        "White6",
+        "Red7",
+        "Green7",
+        "Blue7",
+        "White7",
+        "Red8",
+        "Green8",
+        "Blue8",
+        "White8",
+        "Red9",
+        "Green9",
+        "Blue9",
+        "White9",
+        "Red10",
+        "Green10",
+        "Blue10",
+        "White10",
+        "Red11",
+        "Green11",
+        "Blue11",
+        "White11",
+        "Red12",
+        "Green12",
+        "Blue12",
+        "White12",
+        "Red13",
+        "Green13",
+        "Blue13",
+        "White13",
+        "Red14",
+        "Green14",
+        "Blue14",
+        "White14",
+        "Red15",
+        "Green15",
+        "Blue15",
+        "White15",
+        "Reset"
+      ]
+    },
+    {
+      "name": "26-channel",
+      "shortName": "26ch",
+      "channels": [
+        "X",
+        "Y",
+        "X Y Speed",
+        "X Rotation",
+        "Y Rotation",
+        "Dimmer",
+        "Strobe",
+        "LED Macro",
+        "Auto",
+        "Speed",
+        "Bar 1 Dimmer",
+        "Bar 2 Dimmer",
+        "Bar 3 Dimmer",
+        "Bar 4 Dimmer",
+        "Bar 5 Dimmer",
+        "Bar 6 Dimmer",
+        "Bar 7 Dimmer",
+        "Bar 8 Dimmer",
+        "Bar 9 Dimmer",
+        "Bar 10 Dimmer",
+        "Bar 11 Dimmer",
+        "Bar 12 Dimmer",
+        "Bar 13 Dimmer",
+        "Bar 14 Dimmer",
+        "Bar 15 Dimmer",
+        "Reset"
+      ]
+    }
+  ]
+}

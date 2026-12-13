@@ -1,0 +1,726 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "XL1500",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "PR Lighting"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      290,
+      430,
+      290
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Shutter": {
+      "defaultValue": 5,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "Black"
+        },
+        {
+          "dmxRange": [
+            11,
+            25
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            26,
+            225
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            226,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Dimmer": {
+      "fineChannelAliases": [
+        "Dimmer fine"
+      ],
+      "defaultValue": "100%",
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "Intensity"
+        },
+        {
+          "dmxRange": [
+            8,
+            255
+          ],
+          "type": "Intensity"
+        }
+      ]
+    },
+    "CMY Macro": {
+      "defaultValue": 8,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            16
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            17,
+            35
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            36,
+            54
+          ],
+          "type": "ColorPreset",
+          "comment": "Yellow",
+          "colors": [
+            "#ffff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            55,
+            73
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            74,
+            92
+          ],
+          "type": "ColorPreset",
+          "comment": "Cyan",
+          "colors": [
+            "#00ffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            93,
+            110
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            111,
+            128
+          ],
+          "type": "ColorPreset",
+          "comment": "Magenta",
+          "colors": [
+            "#ff00ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            129,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "CMY Color Mixing"
+        }
+      ]
+    },
+    "Cyan": {
+      "fineChannelAliases": [
+        "Cyan fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Cyan"
+      }
+    },
+    "Yellow": {
+      "fineChannelAliases": [
+        "Yellow fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Yellow"
+      }
+    },
+    "Magenta": {
+      "fineChannelAliases": [
+        "Magenta fine"
+      ],
+      "capability": {
+        "type": "Generic",
+        "comment": "Magenta"
+      }
+    },
+    "CTO": {
+      "fineChannelAliases": [
+        "CTO fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Effect",
+        "effectName": "CTO"
+      }
+    },
+    "Color": {
+      "defaultValue": 8,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            16
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            17,
+            24
+          ],
+          "type": "Effect",
+          "effectName": "White- Color1"
+        },
+        {
+          "dmxRange": [
+            25,
+            32
+          ],
+          "type": "Effect",
+          "effectName": "Color01"
+        },
+        {
+          "dmxRange": [
+            33,
+            40
+          ],
+          "type": "Effect",
+          "effectName": "Color1- Color2"
+        },
+        {
+          "dmxRange": [
+            41,
+            48
+          ],
+          "type": "Effect",
+          "effectName": "Color02"
+        },
+        {
+          "dmxRange": [
+            49,
+            56
+          ],
+          "type": "Effect",
+          "effectName": "Color2- Color3"
+        },
+        {
+          "dmxRange": [
+            57,
+            64
+          ],
+          "type": "Effect",
+          "effectName": "Color03"
+        },
+        {
+          "dmxRange": [
+            65,
+            72
+          ],
+          "type": "Effect",
+          "effectName": "Color3- Color4"
+        },
+        {
+          "dmxRange": [
+            73,
+            80
+          ],
+          "type": "Effect",
+          "effectName": "Color04"
+        },
+        {
+          "dmxRange": [
+            81,
+            88
+          ],
+          "type": "Effect",
+          "effectName": "Color4- Color5"
+        },
+        {
+          "dmxRange": [
+            89,
+            96
+          ],
+          "type": "Effect",
+          "effectName": "Color05"
+        },
+        {
+          "dmxRange": [
+            97,
+            104
+          ],
+          "type": "Effect",
+          "effectName": "Color5- Color6"
+        },
+        {
+          "dmxRange": [
+            105,
+            112
+          ],
+          "type": "Effect",
+          "effectName": "Color06"
+        },
+        {
+          "dmxRange": [
+            113,
+            120
+          ],
+          "type": "Effect",
+          "effectName": "Color6- White"
+        },
+        {
+          "dmxRange": [
+            121,
+            127
+          ],
+          "type": "ColorPreset",
+          "comment": "White2",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            128,
+            187
+          ],
+          "type": "Effect",
+          "effectName": "CW Rotation"
+        },
+        {
+          "dmxRange": [
+            188,
+            195
+          ],
+          "type": "Effect",
+          "effectName": "Stop"
+        },
+        {
+          "dmxRange": [
+            196,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "CCW Rotation"
+        }
+      ]
+    },
+    "Color2": {
+      "defaultValue": 8,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            16
+          ],
+          "type": "ColorPreset",
+          "comment": "White",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            17,
+            24
+          ],
+          "type": "Effect",
+          "effectName": "White- Color1"
+        },
+        {
+          "dmxRange": [
+            25,
+            32
+          ],
+          "type": "Effect",
+          "effectName": "Color01"
+        },
+        {
+          "dmxRange": [
+            33,
+            40
+          ],
+          "type": "Effect",
+          "effectName": "Color1- Color2"
+        },
+        {
+          "dmxRange": [
+            41,
+            48
+          ],
+          "type": "Effect",
+          "effectName": "Color02"
+        },
+        {
+          "dmxRange": [
+            49,
+            56
+          ],
+          "type": "Effect",
+          "effectName": "Color2- Color3"
+        },
+        {
+          "dmxRange": [
+            57,
+            64
+          ],
+          "type": "Effect",
+          "effectName": "Color03"
+        },
+        {
+          "dmxRange": [
+            65,
+            72
+          ],
+          "type": "Effect",
+          "effectName": "Color3- Color4"
+        },
+        {
+          "dmxRange": [
+            73,
+            80
+          ],
+          "type": "Effect",
+          "effectName": "Color04"
+        },
+        {
+          "dmxRange": [
+            81,
+            88
+          ],
+          "type": "Effect",
+          "effectName": "Color4- Color5"
+        },
+        {
+          "dmxRange": [
+            89,
+            96
+          ],
+          "type": "Effect",
+          "effectName": "Color05"
+        },
+        {
+          "dmxRange": [
+            97,
+            104
+          ],
+          "type": "Effect",
+          "effectName": "Color5- Color6"
+        },
+        {
+          "dmxRange": [
+            105,
+            112
+          ],
+          "type": "Effect",
+          "effectName": "Color06"
+        },
+        {
+          "dmxRange": [
+            113,
+            120
+          ],
+          "type": "Effect",
+          "effectName": "Color6- White"
+        },
+        {
+          "dmxRange": [
+            121,
+            127
+          ],
+          "type": "ColorPreset",
+          "comment": "White2",
+          "colors": [
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            128,
+            187
+          ],
+          "type": "Effect",
+          "effectName": "CW Rotation"
+        },
+        {
+          "dmxRange": [
+            188,
+            195
+          ],
+          "type": "Effect",
+          "effectName": "Stop"
+        },
+        {
+          "dmxRange": [
+            196,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "CCW Rotation"
+        }
+      ]
+    },
+    "Zoom": {
+      "fineChannelAliases": [
+        "Zoom fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom linear"
+      }
+    },
+    "Narrow Angle": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Narrow Angle"
+      }
+    },
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Control": {
+      "defaultValue": 24,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            48
+          ],
+          "type": "Effect",
+          "effectName": "Reserved"
+        },
+        {
+          "dmxRange": [
+            49,
+            80
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        },
+        {
+          "dmxRange": [
+            81,
+            112
+          ],
+          "type": "Effect",
+          "effectName": "Reserved2"
+        },
+        {
+          "dmxRange": [
+            113,
+            144
+          ],
+          "type": "Effect",
+          "effectName": "Lamp Off"
+        },
+        {
+          "dmxRange": [
+            145,
+            168
+          ],
+          "type": "Effect",
+          "effectName": "Reserved3"
+        },
+        {
+          "dmxRange": [
+            169,
+            200
+          ],
+          "type": "Effect",
+          "effectName": "Lamp Power 50"
+        },
+        {
+          "dmxRange": [
+            201,
+            223
+          ],
+          "type": "Effect",
+          "effectName": "Reserved4"
+        },
+        {
+          "dmxRange": [
+            224,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Lamp On"
+        }
+      ]
+    },
+    "XY Speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "14-channel",
+      "shortName": "14ch",
+      "channels": [
+        "Shutter",
+        "Dimmer",
+        "CMY Macro",
+        "Cyan",
+        "Yellow",
+        "Magenta",
+        "CTO",
+        "Color",
+        "Color2",
+        "Zoom",
+        "Narrow Angle",
+        "Pan",
+        "Tilt",
+        "Control"
+      ]
+    },
+    {
+      "name": "17-channel",
+      "shortName": "17ch",
+      "channels": [
+        "Shutter",
+        "Dimmer",
+        "CMY Macro",
+        "Cyan",
+        "Yellow",
+        "Magenta",
+        "CTO",
+        "Color",
+        "Color2",
+        "Zoom",
+        "Narrow Angle",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "XY Speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "23-channel",
+      "shortName": "23ch",
+      "channels": [
+        "Shutter",
+        "Dimmer",
+        "Dimmer fine",
+        "CMY Macro",
+        "Cyan",
+        "Cyan fine",
+        "Yellow",
+        "Yellow fine",
+        "Magenta",
+        "Magenta fine",
+        "CTO",
+        "CTO fine",
+        "Color",
+        "Color2",
+        "Zoom",
+        "Zoom fine",
+        "Narrow Angle",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "XY Speed",
+        "Control"
+      ]
+    }
+  ]
+}

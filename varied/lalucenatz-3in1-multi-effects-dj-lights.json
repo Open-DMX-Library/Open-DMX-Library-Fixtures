@@ -1,0 +1,284 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LaluceNatz 3in1 Multi-Effects DJ Lights",
+  "categories": [
+    "Color Changer"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      350,
+      370,
+      180
+    ],
+    "power": 45,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "UV": {
+      "capability": {
+        "type": "Generic",
+        "comment": "UV"
+      }
+    },
+    "White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "Static Color Beams": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            10,
+            44
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Amber+Purple, Static Color Beams",
+          "colors": [
+            "#ff0000",
+            "#ffbb00",
+            "#ff00ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            45,
+            79
+          ],
+          "type": "ColorPreset",
+          "comment": "Orange+Yellow+White, Static Color Beams",
+          "colors": [
+            "#ff9d00",
+            "#ffff00",
+            "#ffffff"
+          ]
+        },
+        {
+          "dmxRange": [
+            80,
+            114
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue+Green+Pink, Static Color Beams",
+          "colors": [
+            "#0000ff",
+            "#00ff00",
+            "#ffbec9"
+          ]
+        },
+        {
+          "dmxRange": [
+            115,
+            149
+          ],
+          "type": "Effect",
+          "effectName": "6 Colors Combination, Static Color Beams"
+        },
+        {
+          "dmxRange": [
+            150,
+            184
+          ],
+          "type": "Effect",
+          "effectName": "6 Colors Combination, Static Color Beams"
+        },
+        {
+          "dmxRange": [
+            185,
+            219
+          ],
+          "type": "Effect",
+          "effectName": "6 Colors Combination, Static Color Beams"
+        },
+        {
+          "dmxRange": [
+            220,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "9 Colors Combination, Static Color Beams"
+        }
+      ]
+    },
+    "Channel Selection": {
+      "defaultValue": 18,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            36
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            37,
+            73
+          ],
+          "type": "Effect",
+          "effectName": "Only CH1 Works when CH1-3 Are On"
+        },
+        {
+          "dmxRange": [
+            74,
+            110
+          ],
+          "type": "Effect",
+          "effectName": "Only CH2 Works when CH1-3 Are On"
+        },
+        {
+          "dmxRange": [
+            111,
+            147
+          ],
+          "type": "Effect",
+          "effectName": "Only CH3 Works when CH1-3 Are On"
+        },
+        {
+          "dmxRange": [
+            148,
+            184
+          ],
+          "type": "Effect",
+          "effectName": "Only CH2 Works when CH1-3 Are On"
+        },
+        {
+          "dmxRange": [
+            185,
+            221
+          ],
+          "type": "Effect",
+          "effectName": "Both CH1 CH3 Works when CH1-3 Are On"
+        },
+        {
+          "dmxRange": [
+            222,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Both CH2 CH3 Works when CH1-3 Are On"
+        }
+      ]
+    },
+    "Strobe": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            10,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Rotating Speed": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            9
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            10,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Rotating Speed"
+        }
+      ]
+    },
+    "Auto/Sound": {
+      "defaultValue": 25,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            50
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            51,
+            200
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode"
+        },
+        {
+          "dmxRange": [
+            201,
+            250
+          ],
+          "type": "Effect",
+          "effectName": "Sound Active Mode (with Color Background)",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Active Mode (without Color Background)",
+          "soundControlled": true
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "7-channel",
+      "shortName": "7ch",
+      "channels": [
+        "UV",
+        "White",
+        "Static Color Beams",
+        "Channel Selection",
+        "Strobe",
+        "Rotating Speed",
+        "Auto/Sound"
+      ]
+    }
+  ]
+}

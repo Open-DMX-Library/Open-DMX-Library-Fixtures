@@ -1,0 +1,574 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LED Spider Moving Head",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Lixada"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 540,
+      "tiltMax": 105
+    }
+  },
+  "availableChannels": {
+    "Pan 1": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Pan 2": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt 1": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt 2": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt 3": {
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Pan/Tilt Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "fast",
+        "speedEnd": "slow"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Function": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            7
+          ],
+          "type": "Effect",
+          "effectName": "Slow Effect"
+        },
+        {
+          "dmxRange": [
+            8,
+            140
+          ],
+          "type": "Effect",
+          "effectName": "Auto Effect"
+        },
+        {
+          "dmxRange": [
+            141,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Effect",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Auto/Sound": {
+      "defaultValue": 7,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            16,
+            44
+          ],
+          "type": "Effect",
+          "effectName": "Auto Effect 0"
+        },
+        {
+          "dmxRange": [
+            45,
+            74
+          ],
+          "type": "Effect",
+          "effectName": "Auto Effect 1"
+        },
+        {
+          "dmxRange": [
+            75,
+            104
+          ],
+          "type": "Effect",
+          "effectName": "Auto Effect 2"
+        },
+        {
+          "dmxRange": [
+            105,
+            128
+          ],
+          "type": "Effect",
+          "effectName": "Auto Effect 3"
+        },
+        {
+          "dmxRange": [
+            129,
+            157
+          ],
+          "type": "Effect",
+          "effectName": "Sound Effect 0",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            158,
+            187
+          ],
+          "type": "Effect",
+          "effectName": "Sound Effect 1",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            188,
+            217
+          ],
+          "type": "Effect",
+          "effectName": "Sound Effect 2",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            218,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Sound Effect 3",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Auto/Sound Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White"
+      }
+    },
+    "Reset": {
+      "defaultValue": 125,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            250
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            251,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        }
+      ]
+    },
+    "Red 1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red 1"
+      }
+    },
+    "Green 1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green 1"
+      }
+    },
+    "Blue 1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue 1"
+      }
+    },
+    "White 1": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White 1"
+      }
+    },
+    "Red 2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red 2"
+      }
+    },
+    "Green 2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green 2"
+      }
+    },
+    "Blue 2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue 2"
+      }
+    },
+    "White 2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White 2"
+      }
+    },
+    "Red 3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red 3"
+      }
+    },
+    "Green 3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green 3"
+      }
+    },
+    "Blue 3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue 3"
+      }
+    },
+    "White 3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White 3"
+      }
+    },
+    "Red 4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red 4"
+      }
+    },
+    "Green 4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green 4"
+      }
+    },
+    "Blue 4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue 4"
+      }
+    },
+    "White 4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White 4"
+      }
+    },
+    "Red 5": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red 5"
+      }
+    },
+    "Green 5": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green 5"
+      }
+    },
+    "Blue 5": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue 5"
+      }
+    },
+    "White 5": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White 5"
+      }
+    },
+    "Red 6": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red 6"
+      }
+    },
+    "Green 6": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green 6"
+      }
+    },
+    "Blue 6": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue 6"
+      }
+    },
+    "White 6": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White 6"
+      }
+    },
+    "Red 7": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red 7"
+      }
+    },
+    "Green 7": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green 7"
+      }
+    },
+    "Blue 7": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue 7"
+      }
+    },
+    "White 7": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White 7"
+      }
+    },
+    "Red 8": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red 8"
+      }
+    },
+    "Green 8": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green 8"
+      }
+    },
+    "Blue 8": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue 8"
+      }
+    },
+    "White 8": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White 8"
+      }
+    },
+    "Red 9": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red 9"
+      }
+    },
+    "Green 9": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green 9"
+      }
+    },
+    "Blue 9": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue 9"
+      }
+    },
+    "White 9": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White 9"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "16-channel",
+      "shortName": "16ch",
+      "channels": [
+        "Pan 1",
+        "Pan 2",
+        "Tilt 1",
+        "Tilt 2",
+        "Tilt 3",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "Function",
+        "Auto/Sound",
+        "Auto/Sound Speed",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Reset"
+      ]
+    },
+    {
+      "name": "48-channel",
+      "shortName": "48ch",
+      "channels": [
+        "Pan 1",
+        "Pan 2",
+        "Tilt 1",
+        "Tilt 2",
+        "Tilt 3",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "Function",
+        "Auto/Sound",
+        "Auto/Sound Speed",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "White 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "White 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "White 6",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "White 7",
+        "Red 8",
+        "Green 8",
+        "Blue 8",
+        "White 8",
+        "Red 9",
+        "Green 9",
+        "Blue 9",
+        "White 9",
+        "Reset"
+      ]
+    }
+  ]
+}

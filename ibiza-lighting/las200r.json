@@ -1,0 +1,241 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LAS200R",
+  "categories": [
+    "Other"
+  ],
+  "meta": {
+    "authors": [
+      "Ibiza Lighting"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      280,
+      240,
+      140
+    ],
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Control mode": {
+      "defaultValue": 34,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            69
+          ],
+          "type": "Effect",
+          "effectName": "Shut off"
+        },
+        {
+          "dmxRange": [
+            70,
+            139
+          ],
+          "type": "Effect",
+          "effectName": "Sound control",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            140,
+            209
+          ],
+          "type": "Effect",
+          "effectName": "Auto play"
+        },
+        {
+          "dmxRange": [
+            210,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Manual"
+        }
+      ]
+    },
+    "Pattern select": {
+      "defaultValue": 16,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            33
+          ],
+          "type": "Effect",
+          "effectName": "Static pattern"
+        },
+        {
+          "dmxRange": [
+            34,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Dynamic geo pattern"
+        }
+      ]
+    },
+    "Strobe": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "ShutterStrobe",
+        "shutterEffect": "Strobe",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Spot and line": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Scenechaser"
+      }
+    },
+    "Horizontal move": {
+      "defaultValue": 80,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            160
+          ],
+          "type": "Effect",
+          "effectName": "Manual"
+        },
+        {
+          "dmxRange": [
+            161,
+            190
+          ],
+          "type": "Effect",
+          "effectName": "Left to right"
+        },
+        {
+          "dmxRange": [
+            191,
+            220
+          ],
+          "type": "Effect",
+          "effectName": "Right to left"
+        },
+        {
+          "dmxRange": [
+            221,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Right and left in phase"
+        }
+      ]
+    },
+    "Vertical move": {
+      "defaultValue": 80,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            160
+          ],
+          "type": "Effect",
+          "effectName": "Manual"
+        },
+        {
+          "dmxRange": [
+            161,
+            190
+          ],
+          "type": "Effect",
+          "effectName": "Down to up"
+        },
+        {
+          "dmxRange": [
+            191,
+            220
+          ],
+          "type": "Effect",
+          "effectName": "Up to down"
+        },
+        {
+          "dmxRange": [
+            221,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Up and down in phase"
+        }
+      ]
+    },
+    "Zoom": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Zoom linear"
+      }
+    },
+    "Color select": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Color select"
+      }
+    },
+    "Reset": {
+      "defaultValue": 99,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            199
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            200,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        }
+      ]
+    },
+    "Gradual paint": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "gradual"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "10-channel",
+      "shortName": "10ch",
+      "channels": [
+        "Control mode",
+        "Pattern select",
+        "Strobe",
+        "Spot and line",
+        "Horizontal move",
+        "Vertical move",
+        "Zoom",
+        "Color select",
+        "Reset",
+        "Gradual paint"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LED Quad Beam",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Acue Lighting"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 300
+    }
+  },
+  "availableChannels": {
+    "X": {
+      "fineChannelAliases": [
+        "X fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Y": {
+      "fineChannelAliases": [
+        "Y fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "X/Y Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Face Rotation": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "LLoop"
+      }
+    },
+    "Color": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            127
+          ],
+          "type": "ColorPreset",
+          "comment": "Color01",
+          "colors": [
+            "#6fcf6f"
+          ]
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "LLoop",
+          "colors": [
+            "#419ffd"
+          ]
+        }
+      ]
+    },
+    "Effect Rot": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Dim 1": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dim"
+      }
+    },
+    "Dim 2": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dim"
+      }
+    },
+    "Dim 3": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dim"
+      }
+    },
+    "Dim 4": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Dim"
+      }
+    },
+    "Shutter": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Strob"
+        }
+      ]
+    },
+    "Auto": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "Effect",
+        "effectName": "Auto"
+      }
+    },
+    "Auto Speed": {
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "16-channel",
+      "shortName": "16ch",
+      "channels": [
+        "X",
+        "X fine",
+        "Y",
+        "Y fine",
+        "X/Y Speed",
+        "Face Rotation",
+        "Color",
+        "Effect Rot",
+        "Dimmer",
+        "Dim 1",
+        "Dim 2",
+        "Dim 3",
+        "Dim 4",
+        "Shutter",
+        "Auto",
+        "Auto Speed"
+      ]
+    }
+  ]
+}

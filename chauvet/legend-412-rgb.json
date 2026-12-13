@@ -1,0 +1,793 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "LEGEND 412 RGB",
+  "categories": [
+    "Moving Head"
+  ],
+  "meta": {
+    "authors": [
+      "Chauvet"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "bulb": {
+      "type": "0",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    },
+    "focus": {
+      "type": "Head",
+      "panMax": 360,
+      "tiltMax": 220
+    }
+  },
+  "availableChannels": {
+    "Pan": {
+      "fineChannelAliases": [
+        "Pan fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Pan",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "Tilt": {
+      "fineChannelAliases": [
+        "Tilt fine"
+      ],
+      "defaultValue": "50%",
+      "capability": {
+        "type": "Tilt",
+        "angleStart": "0%",
+        "angleEnd": "100%"
+      }
+    },
+    "XY Speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Strobe": {
+      "defaultValue": 237,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            19
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            20,
+            219
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        },
+        {
+          "dmxRange": [
+            220,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        }
+      ]
+    },
+    "Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red"
+      }
+    },
+    "Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green"
+      }
+    },
+    "Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue"
+      }
+    },
+    "White / Amber": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White / Amber"
+      }
+    },
+    "Control": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            7
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            8,
+            69
+          ],
+          "type": "Maintenance",
+          "comment": "Reset XY"
+        },
+        {
+          "dmxRange": [
+            70,
+            129
+          ],
+          "type": "Maintenance",
+          "comment": "Reset All"
+        },
+        {
+          "dmxRange": [
+            130,
+            190
+          ],
+          "type": "Effect",
+          "effectName": "Move in Black"
+        },
+        {
+          "dmxRange": [
+            191,
+            205
+          ],
+          "type": "Effect",
+          "effectName": "Reserved Future Use"
+        },
+        {
+          "dmxRange": [
+            206,
+            221
+          ],
+          "type": "Effect",
+          "effectName": "Reserved Future Use"
+        },
+        {
+          "dmxRange": [
+            222,
+            236
+          ],
+          "type": "Effect",
+          "effectName": "Reserved Future Use"
+        },
+        {
+          "dmxRange": [
+            237,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Reserved Future Use"
+        }
+      ]
+    },
+    "Red2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red2"
+      }
+    },
+    "Green2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green2"
+      }
+    },
+    "Blue2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue2"
+      }
+    },
+    "White / Amber2": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White / Amber2"
+      }
+    },
+    "Red3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red3"
+      }
+    },
+    "Green3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green3"
+      }
+    },
+    "Blue3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue3"
+      }
+    },
+    "White / Amber3": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White / Amber3"
+      }
+    },
+    "Red4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Red4"
+      }
+    },
+    "Green4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Green4"
+      }
+    },
+    "Blue4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Blue4"
+      }
+    },
+    "White / Amber4": {
+      "capability": {
+        "type": "Generic",
+        "comment": "White / Amber4"
+      }
+    },
+    "Color Macros": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            19
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            20,
+            29
+          ],
+          "type": "Effect",
+          "effectName": "Macro 1"
+        },
+        {
+          "dmxRange": [
+            30,
+            39
+          ],
+          "type": "Effect",
+          "effectName": "Macro 2"
+        },
+        {
+          "dmxRange": [
+            40,
+            49
+          ],
+          "type": "Effect",
+          "effectName": "Macro 3"
+        },
+        {
+          "dmxRange": [
+            50,
+            59
+          ],
+          "type": "Effect",
+          "effectName": "Macro 4"
+        },
+        {
+          "dmxRange": [
+            60,
+            69
+          ],
+          "type": "Effect",
+          "effectName": "Macro 5"
+        },
+        {
+          "dmxRange": [
+            70,
+            79
+          ],
+          "type": "Effect",
+          "effectName": "Macro 6"
+        },
+        {
+          "dmxRange": [
+            80,
+            89
+          ],
+          "type": "Effect",
+          "effectName": "Macro 7"
+        },
+        {
+          "dmxRange": [
+            90,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Macro 8"
+        },
+        {
+          "dmxRange": [
+            100,
+            109
+          ],
+          "type": "Effect",
+          "effectName": "Macro 9"
+        },
+        {
+          "dmxRange": [
+            110,
+            119
+          ],
+          "type": "Effect",
+          "effectName": "Macro 10"
+        },
+        {
+          "dmxRange": [
+            120,
+            129
+          ],
+          "type": "Effect",
+          "effectName": "Macro 11"
+        },
+        {
+          "dmxRange": [
+            130,
+            139
+          ],
+          "type": "Effect",
+          "effectName": "Macro 12"
+        },
+        {
+          "dmxRange": [
+            140,
+            149
+          ],
+          "type": "Effect",
+          "effectName": "Macro 13"
+        },
+        {
+          "dmxRange": [
+            150,
+            159
+          ],
+          "type": "Effect",
+          "effectName": "Macro 14"
+        },
+        {
+          "dmxRange": [
+            160,
+            169
+          ],
+          "type": "Effect",
+          "effectName": "Macro 15"
+        },
+        {
+          "dmxRange": [
+            170,
+            179
+          ],
+          "type": "Effect",
+          "effectName": "Macro 16"
+        },
+        {
+          "dmxRange": [
+            180,
+            189
+          ],
+          "type": "Effect",
+          "effectName": "Macro 17"
+        },
+        {
+          "dmxRange": [
+            190,
+            199
+          ],
+          "type": "Effect",
+          "effectName": "Macro 18"
+        },
+        {
+          "dmxRange": [
+            200,
+            209
+          ],
+          "type": "Effect",
+          "effectName": "Macro 19"
+        },
+        {
+          "dmxRange": [
+            210,
+            219
+          ],
+          "type": "Effect",
+          "effectName": "Macro 20"
+        },
+        {
+          "dmxRange": [
+            220,
+            229
+          ],
+          "type": "Effect",
+          "effectName": "Macro 21"
+        },
+        {
+          "dmxRange": [
+            230,
+            239
+          ],
+          "type": "Effect",
+          "effectName": "Macro 22"
+        },
+        {
+          "dmxRange": [
+            240,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Macro 23"
+        }
+      ]
+    },
+    "Color Macro Speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "XY Macro": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            15
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            16,
+            35
+          ],
+          "type": "Effect",
+          "effectName": "macro01"
+        },
+        {
+          "dmxRange": [
+            36,
+            55
+          ],
+          "type": "Effect",
+          "effectName": "macro02"
+        },
+        {
+          "dmxRange": [
+            56,
+            75
+          ],
+          "type": "Effect",
+          "effectName": "macro03"
+        },
+        {
+          "dmxRange": [
+            76,
+            95
+          ],
+          "type": "Effect",
+          "effectName": "macro04"
+        },
+        {
+          "dmxRange": [
+            96,
+            115
+          ],
+          "type": "Effect",
+          "effectName": "macro05"
+        },
+        {
+          "dmxRange": [
+            116,
+            135
+          ],
+          "type": "Effect",
+          "effectName": "macro06"
+        },
+        {
+          "dmxRange": [
+            136,
+            155
+          ],
+          "type": "Effect",
+          "effectName": "macro07"
+        },
+        {
+          "dmxRange": [
+            156,
+            175
+          ],
+          "type": "Effect",
+          "effectName": "macro08"
+        },
+        {
+          "dmxRange": [
+            176,
+            195
+          ],
+          "type": "Effect",
+          "effectName": "macro09"
+        },
+        {
+          "dmxRange": [
+            196,
+            215
+          ],
+          "type": "Effect",
+          "effectName": "macro10"
+        },
+        {
+          "dmxRange": [
+            216,
+            235
+          ],
+          "type": "Effect",
+          "effectName": "macro11"
+        },
+        {
+          "dmxRange": [
+            236,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "macro12"
+        }
+      ]
+    },
+    "XY Macro Speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Warm White": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "ColorPreset",
+        "comment": "Warm White",
+        "colors": [
+          "#fef7db"
+        ]
+      }
+    },
+    "Cool White": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "ColorPreset",
+        "comment": "Cool White",
+        "colors": [
+          "#eff6fc"
+        ]
+      }
+    },
+    "Xy Speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    },
+    "Warm White1": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "ColorPreset",
+        "comment": "Warm White",
+        "colors": [
+          "#fef7db"
+        ]
+      }
+    },
+    "Cool White1": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "ColorPreset",
+        "comment": "Cool White",
+        "colors": [
+          "#eff6fc"
+        ]
+      }
+    },
+    "Warm White2": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "ColorPreset",
+        "comment": "Warm White",
+        "colors": [
+          "#fef7db"
+        ]
+      }
+    },
+    "Cool White2": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "ColorPreset",
+        "comment": "Cool White",
+        "colors": [
+          "#eff6fc"
+        ]
+      }
+    },
+    "Warm White3": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "ColorPreset",
+        "comment": "Warm White",
+        "colors": [
+          "#fef7db"
+        ]
+      }
+    },
+    "Cool White3": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "ColorPreset",
+        "comment": "Cool White",
+        "colors": [
+          "#eff6fc"
+        ]
+      }
+    },
+    "Warm White4": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "ColorPreset",
+        "comment": "Warm White",
+        "colors": [
+          "#fef7db"
+        ]
+      }
+    },
+    "Cool White4": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "ColorPreset",
+        "comment": "Cool White",
+        "colors": [
+          "#eff6fc"
+        ]
+      }
+    },
+    "Xy Macro Speed": {
+      "defaultValue": 127,
+      "capability": {
+        "type": "PanTiltSpeed",
+        "speedStart": "slow",
+        "speedEnd": "fast"
+      }
+    }
+  },
+  "modes": [
+    {
+      "name": "12-channel",
+      "shortName": "12ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "XY Speed",
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White / Amber",
+        "Control"
+      ]
+    },
+    {
+      "name": "28-channel",
+      "shortName": "28ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "XY Speed",
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White / Amber",
+        "Red2",
+        "Green2",
+        "Blue2",
+        "White / Amber2",
+        "Red3",
+        "Green3",
+        "Blue3",
+        "White / Amber3",
+        "Red4",
+        "Green4",
+        "Blue4",
+        "White / Amber4",
+        "Color Macros",
+        "Color Macro Speed",
+        "XY Macro",
+        "XY Macro Speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "10-channel",
+      "shortName": "10ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "XY Speed",
+        "Dimmer",
+        "Strobe",
+        "Warm White",
+        "Cool White",
+        "Control"
+      ]
+    },
+    {
+      "name": "20-channel",
+      "shortName": "20ch",
+      "channels": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Xy Speed",
+        "Dimmer",
+        "Strobe",
+        "Warm White1",
+        "Cool White1",
+        "Warm White2",
+        "Cool White2",
+        "Warm White3",
+        "Cool White3",
+        "Warm White4",
+        "Cool White4",
+        "Color Macros",
+        "Color Macro Speed",
+        "XY Macro",
+        "Xy Macro Speed",
+        "Control"
+      ]
+    }
+  ]
+}

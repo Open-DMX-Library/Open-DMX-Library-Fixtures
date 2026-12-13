@@ -1,0 +1,298 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "96 Patterns Butterfly Laser Light",
+  "categories": [
+    "Color Changer"
+  ],
+  "meta": {
+    "authors": [
+      "_varied"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "power": 35,
+    "bulb": {
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Total Dimmer": {
+      "defaultValue": 255,
+      "capability": {
+        "type": "Intensity"
+      }
+    },
+    "Butterfly Red": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Butterfly Red"
+      }
+    },
+    "Butterfly Green": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Butterfly Green"
+      }
+    },
+    "Butterfly Blue": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Butterfly Blue"
+      }
+    },
+    "Butterfly White": {
+      "capability": {
+        "type": "Generic",
+        "comment": "Butterfly White"
+      }
+    },
+    "Butterfly Strobe": {
+      "defaultValue": 4,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            4
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Open"
+        },
+        {
+          "dmxRange": [
+            5,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Butterfly Motor": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            4
+          ],
+          "type": "Effect",
+          "effectName": "Rotation off"
+        },
+        {
+          "dmxRange": [
+            5,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Index"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Motor Auto"
+        }
+      ]
+    },
+    "Laser Color": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            49
+          ],
+          "type": "Effect",
+          "effectName": "Laser Shut Light"
+        },
+        {
+          "dmxRange": [
+            50,
+            99
+          ],
+          "type": "ColorPreset",
+          "comment": "Red Laser Bight",
+          "colors": [
+            "#ff0000"
+          ]
+        },
+        {
+          "dmxRange": [
+            100,
+            149
+          ],
+          "type": "ColorPreset",
+          "comment": "Green Laser Bright",
+          "colors": [
+            "#00ff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            150,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "Red+Green Laser Bright",
+          "colors": [
+            "#ffff00"
+          ]
+        }
+      ]
+    },
+    "Laser Motor": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            4
+          ],
+          "type": "Effect",
+          "effectName": "Rotation off"
+        },
+        {
+          "dmxRange": [
+            5,
+            127
+          ],
+          "type": "Effect",
+          "effectName": "Rotation Index"
+        },
+        {
+          "dmxRange": [
+            128,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Motor Auto"
+        }
+      ]
+    },
+    "Butterfly Function": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            10
+          ],
+          "type": "Effect",
+          "effectName": "CH1-CH6 Channels Valid"
+        },
+        {
+          "dmxRange": [
+            11,
+            69
+          ],
+          "type": "Effect",
+          "effectName": "Butterfly Single Color"
+        },
+        {
+          "dmxRange": [
+            70,
+            129
+          ],
+          "type": "Effect",
+          "effectName": "Butterfly Mixed Color"
+        },
+        {
+          "dmxRange": [
+            130,
+            169
+          ],
+          "type": "Effect",
+          "effectName": "Butterfly Sound Control Effect 01",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            170,
+            209
+          ],
+          "type": "Effect",
+          "effectName": "Butterfly Sound Control Effect 02",
+          "soundControlled": true
+        },
+        {
+          "dmxRange": [
+            210,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Butterfly Sound Control Effect 03",
+          "soundControlled": true
+        }
+      ]
+    },
+    "Mixed Function": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            49
+          ],
+          "type": "Effect",
+          "effectName": "CH1-CH10 Channels Valid"
+        },
+        {
+          "dmxRange": [
+            50,
+            99
+          ],
+          "type": "Effect",
+          "effectName": "Combination Effect 01"
+        },
+        {
+          "dmxRange": [
+            100,
+            189
+          ],
+          "type": "Effect",
+          "effectName": "Combination Effect 02"
+        },
+        {
+          "dmxRange": [
+            190,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Butterfly+Laser Combination Sound Control Effect",
+          "soundControlled": true
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "11-channel",
+      "shortName": "11ch",
+      "channels": [
+        "Total Dimmer",
+        "Butterfly Red",
+        "Butterfly Green",
+        "Butterfly Blue",
+        "Butterfly White",
+        "Butterfly Strobe",
+        "Butterfly Motor",
+        "Laser Color",
+        "Laser Motor",
+        "Butterfly Function",
+        "Mixed Function"
+      ]
+    }
+  ]
+}

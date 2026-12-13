@@ -1,0 +1,186 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "Color Jet",
+  "categories": [
+    "Color Changer"
+  ],
+  "meta": {
+    "authors": [
+      "JB Systems"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      340,
+      130,
+      250
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Smoke": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "Effect",
+          "effectName": "Smoke off"
+        },
+        {
+          "dmxRange": [
+            6,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Smoke linear"
+        }
+      ]
+    },
+    "Color": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            6,
+            85
+          ],
+          "type": "ColorPreset",
+          "comment": "Red",
+          "colors": [
+            "#ff0008"
+          ]
+        },
+        {
+          "dmxRange": [
+            86,
+            170
+          ],
+          "type": "ColorPreset",
+          "comment": "Green",
+          "colors": [
+            "#3bff00"
+          ]
+        },
+        {
+          "dmxRange": [
+            171,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue",
+          "colors": [
+            "#0800ff"
+          ]
+        }
+      ]
+    },
+    "Color Mix": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            6,
+            85
+          ],
+          "type": "ColorPreset",
+          "comment": "Red/Blue",
+          "colors": [
+            "#ff0008",
+            "#0000ff"
+          ]
+        },
+        {
+          "dmxRange": [
+            86,
+            170
+          ],
+          "type": "ColorPreset",
+          "comment": "Green/Red",
+          "colors": [
+            "#3bff00",
+            "#ff0022"
+          ]
+        },
+        {
+          "dmxRange": [
+            171,
+            255
+          ],
+          "type": "ColorPreset",
+          "comment": "Blue/Green",
+          "colors": [
+            "#1100ff",
+            "#44ff00"
+          ]
+        }
+      ]
+    },
+    "Random Color": {
+      "defaultValue": 2,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            5
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            6,
+            85
+          ],
+          "type": "Effect",
+          "effectName": "Random Color"
+        },
+        {
+          "dmxRange": [
+            86,
+            255
+          ],
+          "type": "NoFunction"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "4-channel",
+      "shortName": "4ch",
+      "channels": [
+        "Smoke",
+        "Color",
+        "Color Mix",
+        "Random Color"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
+  "name": "F01 Laser",
+  "categories": [
+    "Other"
+  ],
+  "meta": {
+    "authors": [
+      "Seven Stars"
+    ],
+    "createDate": "2026-12-12",
+    "lastModifyDate": "2026-12-12"
+  },
+  "physical": {
+    "dimensions": [
+      10,
+      10,
+      10
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degreesMinMax": [
+        16,
+        60
+      ]
+    }
+  },
+  "availableChannels": {
+    "Control Mode": {
+      "defaultValue": 34,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            69
+          ],
+          "type": "Effect",
+          "effectName": "Shut Off the Laser Diode"
+        },
+        {
+          "dmxRange": [
+            70,
+            139
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode (Music Active)"
+        },
+        {
+          "dmxRange": [
+            140,
+            209
+          ],
+          "type": "Effect",
+          "effectName": "Auto Mode (Auto Active)"
+        },
+        {
+          "dmxRange": [
+            210,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Manual Mode"
+        }
+      ]
+    },
+    "Pattern": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            33
+          ],
+          "type": "Effect",
+          "effectName": "Static Pattern"
+        },
+        {
+          "dmxRange": [
+            34,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Dynamic Pattern"
+        }
+      ]
+    },
+    "Strobe": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            255
+          ],
+          "type": "ShutterStrobe",
+          "shutterEffect": "Strobe",
+          "speedStart": "slow",
+          "speedEnd": "fast"
+        }
+      ]
+    },
+    "Dot and Line": {
+      "defaultValue": 34,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            69
+          ],
+          "type": "Effect",
+          "effectName": "Normal Display"
+        },
+        {
+          "dmxRange": [
+            70,
+            139
+          ],
+          "type": "Effect",
+          "effectName": "Dot and Line Display"
+        },
+        {
+          "dmxRange": [
+            140,
+            209
+          ],
+          "type": "Effect",
+          "effectName": "Subsection Display"
+        },
+        {
+          "dmxRange": [
+            210,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Dot Display"
+        }
+      ]
+    },
+    "Horizontal Move": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            160
+          ],
+          "type": "Effect",
+          "effectName": "Manual Move"
+        },
+        {
+          "dmxRange": [
+            161,
+            190
+          ],
+          "type": "Effect",
+          "effectName": "Automatic Loop (Left to Right)"
+        },
+        {
+          "dmxRange": [
+            191,
+            220
+          ],
+          "type": "Effect",
+          "effectName": "Automatic Loop (Right to Left)"
+        },
+        {
+          "dmxRange": [
+            221,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Automatic Loop (Right to Left and Left to Right)"
+        }
+      ]
+    },
+    "Vertical Move": {
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            0
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            1,
+            160
+          ],
+          "type": "Effect",
+          "effectName": "Manual Move"
+        },
+        {
+          "dmxRange": [
+            161,
+            190
+          ],
+          "type": "Effect",
+          "effectName": "Automatic Loop (Down to Up)"
+        },
+        {
+          "dmxRange": [
+            191,
+            220
+          ],
+          "type": "Effect",
+          "effectName": "Automatic Loop (Up to Down)"
+        },
+        {
+          "dmxRange": [
+            221,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Automatic Loop (Up to Down and Down to Up)"
+        }
+      ]
+    },
+    "Zoom": {
+      "defaultValue": 1,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            2
+          ],
+          "type": "Effect",
+          "effectName": "Original Size"
+        },
+        {
+          "dmxRange": [
+            3,
+            92
+          ],
+          "type": "Effect",
+          "effectName": "Manual Zoom"
+        },
+        {
+          "dmxRange": [
+            93,
+            146
+          ],
+          "type": "Effect",
+          "effectName": "Automatic Loop (Small to Big)"
+        },
+        {
+          "dmxRange": [
+            147,
+            200
+          ],
+          "type": "Effect",
+          "effectName": "Automatic Loop (Big to Small)"
+        },
+        {
+          "dmxRange": [
+            201,
+            255
+          ],
+          "type": "Effect",
+          "effectName": "Automatic Loop (Big to Small and Small to Big)"
+        }
+      ]
+    },
+    "Color": {
+      "capability": {
+        "type": "Effect",
+        "effectName": "Color"
+      }
+    },
+    "Reset": {
+      "defaultValue": 99,
+      "capabilities": [
+        {
+          "dmxRange": [
+            0,
+            199
+          ],
+          "type": "NoFunction"
+        },
+        {
+          "dmxRange": [
+            200,
+            255
+          ],
+          "type": "Maintenance",
+          "comment": "Reset"
+        }
+      ]
+    }
+  },
+  "modes": [
+    {
+      "name": "9-channel",
+      "shortName": "9ch",
+      "channels": [
+        "Control Mode",
+        "Pattern",
+        "Strobe",
+        "Dot and Line",
+        "Horizontal Move",
+        "Vertical Move",
+        "Zoom",
+        "Color",
+        "Reset"
+      ]
+    }
+  ]
+}
