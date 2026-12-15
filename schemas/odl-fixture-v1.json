@@ -2,18 +2,75 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/Open-DMX-Library/Open-DMX-Library-Fixtures/main/schemas/odl-fixture-v1.json",
   "title": "Open DMX Library fixture",
-  "description": "Open DMX Library's ODL fixture format: an OFL-compatible fixture definition with ODL catalog metadata.",
+  "description": "Open DMX Library's own fixture format with catalog metadata and DMX control data.",
   "type": "object",
+  "$defs": {
+    "capability": {
+      "type": "object",
+      "properties": {
+        "type": { "type": "string", "minLength": 1 },
+        "dmxRange": {
+          "type": "array",
+          "items": { "type": "integer", "minimum": 0, "maximum": 255 },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "comment": { "type": "string" },
+        "color": {
+          "oneOf": [
+            { "type": "string" },
+            { "type": "array", "items": { "type": "string" } }
+          ]
+        },
+        "effectName": { "type": "string" }
+      },
+      "required": ["type", "dmxRange"],
+      "additionalProperties": true
+    },
+    "channel": {
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "defaultValue": { "type": ["integer", "string"], "minimum": 0, "maximum": 255 },
+        "fineChannelAliases": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "capability": { "$ref": "#/$defs/capability" },
+        "capabilities": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/capability" }
+        }
+      },
+      "required": ["name"],
+      "additionalProperties": true
+    },
+    "mode": {
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "shortName": { "type": "string" },
+        "channels": {
+          "type": "array",
+          "items": {
+            "oneOf": [
+              { "type": "string", "minLength": 1 },
+              { "type": "null" },
+              { "type": "object" }
+            ]
+          }
+        }
+      },
+      "required": ["name", "channels"],
+      "additionalProperties": true
+    }
+  },
   "properties": {
     "$schema": {
       "const": "https://raw.githubusercontent.com/Open-DMX-Library/Open-DMX-Library-Fixtures/main/schemas/odl-fixture-v1.json"
     },
-    "name": {
-      "$ref": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json#/properties/name"
-    },
-    "shortName": {
-      "$ref": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json#/properties/shortName"
-    },
+    "name": { "type": "string", "minLength": 1 },
+    "shortName": { "type": "string", "minLength": 1 },
     "categories": {
       "type": "array",
       "uniqueItems": true,
@@ -58,15 +115,8 @@
       "required": ["createDate", "lastModifyDate"],
       "additionalProperties": true
     },
-    "comment": {
-      "$ref": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json#/properties/comment"
-    },
-    "helpWanted": {
-      "$ref": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json#/properties/helpWanted"
-    },
-    "rdm": {
-      "$ref": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json#/properties/rdm"
-    },
+    "comment": { "type": "string" },
+    "rdm": { "type": "object" },
     "physical": {
       "type": "object",
       "properties": {
@@ -87,20 +137,19 @@
       },
       "additionalProperties": true
     },
-    "matrix": {
-      "$ref": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json#/properties/matrix"
-    },
-    "wheels": {
-      "$ref": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json#/properties/wheels"
-    },
+    "matrix": { "type": "object" },
+    "wheels": { "type": "object" },
     "availableChannels": {
-      "$ref": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json#/properties/availableChannels"
+      "type": "object",
+      "additionalProperties": { "$ref": "#/$defs/channel" }
     },
     "templateChannels": {
-      "$ref": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json#/properties/templateChannels"
+      "type": "object",
+      "additionalProperties": { "$ref": "#/$defs/channel" }
     },
     "modes": {
-      "$ref": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json#/properties/modes"
+      "type": "array",
+      "items": { "$ref": "#/$defs/mode" }
     },
     "links": {
       "type": "object",
