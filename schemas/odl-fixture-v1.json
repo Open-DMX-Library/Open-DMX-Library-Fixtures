@@ -1,0 +1,210 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Open-DMX-Library/Open-DMX-Library-Fixtures/main/schemas/odl-fixture-v1.json",
+  "title": "Open DMX Library fixture",
+  "description": "Open DMX Library's ODL fixture format: an OFL-compatible fixture definition with ODL catalog metadata.",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "const": "https://raw.githubusercontent.com/Open-DMX-Library/Open-DMX-Library-Fixtures/main/schemas/odl-fixture-v1.json"
+    },
+    "name": {
+      "$ref": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json#/properties/name"
+    },
+    "shortName": {
+      "$ref": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json#/properties/shortName"
+    },
+    "categories": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "Barrel Scanner",
+          "Beam",
+          "Blinder",
+          "Color Changer",
+          "Dimmer",
+          "Effect",
+          "Fan",
+          "Flower",
+          "Fog Machine",
+          "Hazer",
+          "Laser",
+          "LED",
+          "Matrix",
+          "Moving Head",
+          "Other",
+          "PAR",
+          "Pixel Bar",
+          "Scanner",
+          "Smoke",
+          "Spot",
+          "Stand",
+          "Strobe",
+          "Wash"
+        ]
+      }
+    },
+    "meta": {
+      "type": "object",
+      "properties": {
+        "authors": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "createDate": { "type": "string", "format": "date" },
+        "lastModifyDate": { "type": "string", "format": "date" }
+      },
+      "required": ["createDate", "lastModifyDate"],
+      "additionalProperties": true
+    },
+    "comment": {
+      "$ref": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json#/properties/comment"
+    },
+    "helpWanted": {
+      "$ref": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json#/properties/helpWanted"
+    },
+    "rdm": {
+      "$ref": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json#/properties/rdm"
+    },
+    "physical": {
+      "type": "object",
+      "properties": {
+        "dimensions": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": { "type": "number", "minimum": 0 }
+        },
+        "weight": { "type": "number", "exclusiveMinimum": 0 },
+        "power": { "type": "number", "exclusiveMinimum": 0 },
+        "DMXconnector": { "type": "string", "minLength": 1 },
+        "IPRating": { "type": "string", "minLength": 1 },
+        "bulb": { "type": "object" },
+        "lens": { "type": "object" },
+        "focus": { "type": "object" },
+        "matrixPixels": { "type": "object" }
+      },
+      "additionalProperties": true
+    },
+    "matrix": {
+      "$ref": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json#/properties/matrix"
+    },
+    "wheels": {
+      "$ref": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json#/properties/wheels"
+    },
+    "availableChannels": {
+      "$ref": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json#/properties/availableChannels"
+    },
+    "templateChannels": {
+      "$ref": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json#/properties/templateChannels"
+    },
+    "modes": {
+      "$ref": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json#/properties/modes"
+    },
+    "links": {
+      "type": "object",
+      "additionalProperties": {
+        "oneOf": [
+          { "type": "string", "format": "uri" },
+          {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "format": "uri" }
+          }
+        ]
+      }
+    },
+    "odlVersion": { "const": 1 },
+    "manufacturer": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "manufacturerName": { "type": "string", "minLength": 1 },
+    "fixture": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "summary": {
+      "type": "object",
+      "properties": {
+        "manufacturer": { "type": "string", "minLength": 1 },
+        "fixture": { "type": "string", "minLength": 1 },
+        "name": { "type": "string", "minLength": 1 },
+        "manufacturerName": { "type": "string", "minLength": 1 },
+        "categories": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "Barrel Scanner",
+              "Beam",
+              "Blinder",
+              "Color Changer",
+              "Dimmer",
+              "Effect",
+              "Fan",
+              "Flower",
+              "Fog Machine",
+              "Hazer",
+              "Laser",
+              "LED",
+              "Matrix",
+              "Moving Head",
+              "Other",
+              "PAR",
+              "Pixel Bar",
+              "Scanner",
+              "Smoke",
+              "Spot",
+              "Stand",
+              "Strobe",
+              "Wash"
+            ]
+          }
+        },
+        "channelCount": { "type": "integer", "minimum": 0 },
+        "modeCount": { "type": "integer", "minimum": 0 }
+      },
+      "required": [
+        "manufacturer",
+        "fixture",
+        "name",
+        "manufacturerName",
+        "categories",
+        "channelCount",
+        "modeCount"
+      ],
+      "additionalProperties": true
+    },
+    "modesSummary": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string", "minLength": 1 },
+          "shortName": { "type": "string" },
+          "channelCount": { "type": "integer", "minimum": 0 }
+        },
+        "required": ["name", "channelCount"],
+        "additionalProperties": true
+      }
+    }
+  },
+  "required": [
+    "$schema",
+    "name",
+    "categories",
+    "modes",
+    "odlVersion",
+    "manufacturer",
+    "manufacturerName",
+    "fixture",
+    "summary",
+    "modesSummary"
+  ],
+  "anyOf": [
+    { "required": ["availableChannels"] },
+    { "required": ["templateChannels"] }
+  ],
+  "additionalProperties": true
+}
