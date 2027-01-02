@@ -1,11 +1,11 @@
 {
-  "qlc": "/data/fixtures/ayra/ayra-ero-hexabeam.qxf",
   "$schema": "https://raw.githubusercontent.com/Open-DMX-Library/Open-DMX-Library-Fixtures/main/schemas/odl-fixture-v1.json",
   "odlVersion": 1,
   "manufacturer": "ayra",
   "manufacturerName": "Ayra",
   "fixture": "ayra-ero-hexabeam",
   "name": "Ayra ERO Hexabeam",
+  "shortName": "ERO Hexabeam",
   "categories": [
     "Moving Head",
     "LED"
@@ -15,7 +15,7 @@
       "ShitDevScripts"
     ],
     "createDate": "2026-12-12",
-    "lastModifyDate": "2026-12-16"
+    "lastModifyDate": "2027-01-02"
   },
   "summary": {
     "manufacturer": "ayra",
@@ -27,7 +27,9 @@
       "LED"
     ],
     "channelCount": 27,
-    "modeCount": 4
+    "modeCount": 4,
+    "description": "Ayra ERO Hexabeam is a moving head fixture from Ayra. It offers 4 DMX modes and up to 27 DMX channels.",
+    "model": "ERO Hexabeam"
   },
   "physical": {
     "dimensions": [
@@ -35,7 +37,11 @@
       720,
       460
     ],
+    "weight": 8.4,
+    "power": 97.8,
+    "voltage": 240,
     "DMXconnector": "3-pin DMX",
+    "powerConnector": "IEC C13",
     "bulb": {
       "type": "LED",
       "colorTemperature": 7000
@@ -49,13 +55,18 @@
     "focus": {
       "type": "Head",
       "tiltMax": 220
-    }
+    },
+    "colorSystem": "RGBW",
+    "cooling": "Fan"
   },
   "links": {
     "manual": "https://www.bax-shop.nl/downloads/products/9000-0031-5579/ayra_ero_hexabeam_handleidingeng.pdf"
   },
   "availableChannels": {
-    "Dimmer": {
+    "dimmer": {
+      "channelType": "Intensity",
+      "group": "Intensity",
+      "function": "dimmer",
       "name": "Dimmer",
       "defaultValue": 255,
       "capabilities": [
@@ -68,7 +79,10 @@
         }
       ]
     },
-    "Shutter": {
+    "shutter": {
+      "channelType": "Intensity",
+      "group": "Intensity",
+      "function": "shutter",
       "name": "Shutter",
       "capabilities": [
         {
@@ -91,7 +105,10 @@
         }
       ]
     },
-    "Shows": {
+    "shows": {
+      "channelType": "Control",
+      "group": "Control",
+      "function": "control",
       "name": "Shows",
       "defaultValue": 3,
       "capabilities": [
@@ -241,7 +258,10 @@
         }
       ]
     },
-    "Show Speed": {
+    "showSpeed": {
+      "channelType": "Speed",
+      "group": "Control",
+      "function": "speed",
       "name": "Show Speed",
       "defaultValue": 127,
       "capabilities": [
@@ -256,7 +276,7 @@
         }
       ]
     },
-    "LED Chases": {
+    "lEDChases": {
       "name": "LED Chases",
       "defaultValue": 7,
       "capabilities": [
@@ -278,7 +298,10 @@
         }
       ]
     },
-    "LED Chase Speed": {
+    "lEDChaseSpeed": {
+      "channelType": "Speed",
+      "group": "Control",
+      "function": "speed",
       "name": "LED Chase Speed",
       "defaultValue": 127,
       "capabilities": [
@@ -293,7 +316,10 @@
         }
       ]
     },
-    "1.Tilt": {
+    "channel71Tilt": {
+      "channelType": "Position",
+      "group": "Movement",
+      "function": "tilt",
       "name": "1.Tilt",
       "defaultValue": "50%",
       "fineChannelAliases": [
@@ -311,206 +337,163 @@
         }
       ]
     },
-    "Color Wheel 1": {
+    "colorWheel1": {
+      "channelType": "Color",
+      "group": "Color",
+      "function": "color-wheel",
       "name": "Color Wheel 1",
       "defaultValue": 66,
       "capabilities": [
         {
-          "colors": [
-            "#000000"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             0,
             7
           ],
-          "comment": "Blackout"
+          "comment": "Blackout",
+          "color": "#000000"
         },
         {
-          "colors": [
-            "#ff0004"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             8,
             24
           ],
-          "comment": "R"
+          "comment": "R",
+          "color": "#ff0004"
         },
         {
-          "colors": [
-            "#33ff00"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             25,
             41
           ],
-          "comment": "G"
+          "comment": "G",
+          "color": "#33ff00"
         },
         {
-          "colors": [
-            "#0004ff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             42,
             57
           ],
-          "comment": "B"
+          "comment": "B",
+          "color": "#0004ff"
         },
         {
-          "colors": [
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             58,
             74
           ],
-          "comment": "W"
+          "comment": "W",
+          "color": "#ffffff"
         },
         {
-          "colors": [
-            "#ff0400",
-            "#2eff00"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             75,
             90
           ],
-          "comment": "RG"
+          "comment": "RG",
+          "color": "#ff0400"
         },
         {
-          "colors": [
-            "#ff0400",
-            "#0004ff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             91,
             107
           ],
-          "comment": "RB"
+          "comment": "RB",
+          "color": "#ff0400"
         },
         {
-          "colors": [
-            "#ff0400",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             108,
             123
           ],
-          "comment": "RW"
+          "comment": "RW",
+          "color": "#ff0400"
         },
         {
-          "colors": [
-            "#3bff00",
-            "#0400ff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             124,
             140
           ],
-          "comment": "GB"
+          "comment": "GB",
+          "color": "#3bff00"
         },
         {
-          "colors": [
-            "#3bff00",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             141,
             156
           ],
-          "comment": "GW"
+          "comment": "GW",
+          "color": "#3bff00"
         },
         {
-          "colors": [
-            "#0c00ff",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             157,
             173
           ],
-          "comment": "BW"
+          "comment": "BW",
+          "color": "#0c00ff"
         },
         {
-          "colors": [
-            "#ff0008",
-            "#3bff00",
-            "#0000ff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             174,
             189
           ],
-          "comment": "RGB"
+          "comment": "RGB",
+          "color": "#ff0008"
         },
         {
-          "colors": [
-            "#ff0008",
-            "#3bff00",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             190,
             206
           ],
-          "comment": "RGW"
+          "comment": "RGW",
+          "color": "#ff0008"
         },
         {
-          "colors": [
-            "#ff0008",
-            "#0000ff",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             207,
             222
           ],
-          "comment": "RBW"
+          "comment": "RBW",
+          "color": "#ff0008"
         },
         {
-          "colors": [
-            "#2aff00",
-            "#0000ff",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             223,
             239
           ],
-          "comment": "GBW"
+          "comment": "GBW",
+          "color": "#2aff00"
         },
         {
-          "colors": [
-            "#ff0000",
-            "#33ff00",
-            "#0004ff",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             240,
             255
           ],
-          "comment": "RGBW"
+          "comment": "RGBW",
+          "color": "#ff0000"
         }
       ]
     },
-    "2.Tilt": {
+    "channel92Tilt": {
+      "channelType": "Position",
+      "group": "Movement",
+      "function": "tilt",
       "name": "2.Tilt",
       "defaultValue": "50%",
       "fineChannelAliases": [
@@ -528,206 +511,163 @@
         }
       ]
     },
-    "Color Wheel 2": {
+    "colorWheel2": {
+      "channelType": "Color",
+      "group": "Color",
+      "function": "color-wheel",
       "name": "Color Wheel 2",
       "defaultValue": 66,
       "capabilities": [
         {
-          "colors": [
-            "#000000"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             0,
             7
           ],
-          "comment": "Blackout"
+          "comment": "Blackout",
+          "color": "#000000"
         },
         {
-          "colors": [
-            "#ff0004"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             8,
             24
           ],
-          "comment": "R"
+          "comment": "R",
+          "color": "#ff0004"
         },
         {
-          "colors": [
-            "#33ff00"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             25,
             41
           ],
-          "comment": "G"
+          "comment": "G",
+          "color": "#33ff00"
         },
         {
-          "colors": [
-            "#0004ff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             42,
             57
           ],
-          "comment": "B"
+          "comment": "B",
+          "color": "#0004ff"
         },
         {
-          "colors": [
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             58,
             74
           ],
-          "comment": "W"
+          "comment": "W",
+          "color": "#ffffff"
         },
         {
-          "colors": [
-            "#ff0400",
-            "#2eff00"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             75,
             90
           ],
-          "comment": "RG"
+          "comment": "RG",
+          "color": "#ff0400"
         },
         {
-          "colors": [
-            "#ff0400",
-            "#0004ff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             91,
             107
           ],
-          "comment": "RB"
+          "comment": "RB",
+          "color": "#ff0400"
         },
         {
-          "colors": [
-            "#ff0400",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             108,
             123
           ],
-          "comment": "RW"
+          "comment": "RW",
+          "color": "#ff0400"
         },
         {
-          "colors": [
-            "#3bff00",
-            "#0400ff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             124,
             140
           ],
-          "comment": "GB"
+          "comment": "GB",
+          "color": "#3bff00"
         },
         {
-          "colors": [
-            "#3bff00",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             141,
             156
           ],
-          "comment": "GW"
+          "comment": "GW",
+          "color": "#3bff00"
         },
         {
-          "colors": [
-            "#0c00ff",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             157,
             173
           ],
-          "comment": "BW"
+          "comment": "BW",
+          "color": "#0c00ff"
         },
         {
-          "colors": [
-            "#ff0008",
-            "#3bff00",
-            "#0000ff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             174,
             189
           ],
-          "comment": "RGB"
+          "comment": "RGB",
+          "color": "#ff0008"
         },
         {
-          "colors": [
-            "#ff0008",
-            "#3bff00",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             190,
             206
           ],
-          "comment": "RGW"
+          "comment": "RGW",
+          "color": "#ff0008"
         },
         {
-          "colors": [
-            "#ff0008",
-            "#0000ff",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             207,
             222
           ],
-          "comment": "RBW"
+          "comment": "RBW",
+          "color": "#ff0008"
         },
         {
-          "colors": [
-            "#2aff00",
-            "#0000ff",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             223,
             239
           ],
-          "comment": "GBW"
+          "comment": "GBW",
+          "color": "#2aff00"
         },
         {
-          "colors": [
-            "#ff0000",
-            "#33ff00",
-            "#0004ff",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             240,
             255
           ],
-          "comment": "RGBW"
+          "comment": "RGBW",
+          "color": "#ff0000"
         }
       ]
     },
-    "3.Tilt": {
+    "channel113Tilt": {
+      "channelType": "Position",
+      "group": "Movement",
+      "function": "tilt",
       "name": "3.Tilt",
       "defaultValue": "50%",
       "fineChannelAliases": [
@@ -745,206 +685,163 @@
         }
       ]
     },
-    "Color Wheel 3": {
+    "colorWheel3": {
+      "channelType": "Color",
+      "group": "Color",
+      "function": "color-wheel",
       "name": "Color Wheel 3",
       "defaultValue": 66,
       "capabilities": [
         {
-          "colors": [
-            "#000000"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             0,
             7
           ],
-          "comment": "Blackout"
+          "comment": "Blackout",
+          "color": "#000000"
         },
         {
-          "colors": [
-            "#ff0004"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             8,
             24
           ],
-          "comment": "R"
+          "comment": "R",
+          "color": "#ff0004"
         },
         {
-          "colors": [
-            "#33ff00"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             25,
             41
           ],
-          "comment": "G"
+          "comment": "G",
+          "color": "#33ff00"
         },
         {
-          "colors": [
-            "#0004ff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             42,
             57
           ],
-          "comment": "B"
+          "comment": "B",
+          "color": "#0004ff"
         },
         {
-          "colors": [
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             58,
             74
           ],
-          "comment": "W"
+          "comment": "W",
+          "color": "#ffffff"
         },
         {
-          "colors": [
-            "#ff0400",
-            "#2eff00"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             75,
             90
           ],
-          "comment": "RG"
+          "comment": "RG",
+          "color": "#ff0400"
         },
         {
-          "colors": [
-            "#ff0400",
-            "#0004ff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             91,
             107
           ],
-          "comment": "RB"
+          "comment": "RB",
+          "color": "#ff0400"
         },
         {
-          "colors": [
-            "#ff0400",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             108,
             123
           ],
-          "comment": "RW"
+          "comment": "RW",
+          "color": "#ff0400"
         },
         {
-          "colors": [
-            "#3bff00",
-            "#0400ff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             124,
             140
           ],
-          "comment": "GB"
+          "comment": "GB",
+          "color": "#3bff00"
         },
         {
-          "colors": [
-            "#3bff00",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             141,
             156
           ],
-          "comment": "GW"
+          "comment": "GW",
+          "color": "#3bff00"
         },
         {
-          "colors": [
-            "#0c00ff",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             157,
             173
           ],
-          "comment": "BW"
+          "comment": "BW",
+          "color": "#0c00ff"
         },
         {
-          "colors": [
-            "#ff0008",
-            "#3bff00",
-            "#0000ff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             174,
             189
           ],
-          "comment": "RGB"
+          "comment": "RGB",
+          "color": "#ff0008"
         },
         {
-          "colors": [
-            "#ff0008",
-            "#3bff00",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             190,
             206
           ],
-          "comment": "RGW"
+          "comment": "RGW",
+          "color": "#ff0008"
         },
         {
-          "colors": [
-            "#ff0008",
-            "#0000ff",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             207,
             222
           ],
-          "comment": "RBW"
+          "comment": "RBW",
+          "color": "#ff0008"
         },
         {
-          "colors": [
-            "#2aff00",
-            "#0000ff",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             223,
             239
           ],
-          "comment": "GBW"
+          "comment": "GBW",
+          "color": "#2aff00"
         },
         {
-          "colors": [
-            "#ff0000",
-            "#33ff00",
-            "#0004ff",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             240,
             255
           ],
-          "comment": "RGBW"
+          "comment": "RGBW",
+          "color": "#ff0000"
         }
       ]
     },
-    "4.Tilt": {
+    "channel134Tilt": {
+      "channelType": "Position",
+      "group": "Movement",
+      "function": "tilt",
       "name": "4.Tilt",
       "defaultValue": "50%",
       "fineChannelAliases": [
@@ -962,206 +859,163 @@
         }
       ]
     },
-    "Color Wheel 4": {
+    "colorWheel4": {
+      "channelType": "Color",
+      "group": "Color",
+      "function": "color-wheel",
       "name": "Color Wheel 4",
       "defaultValue": 66,
       "capabilities": [
         {
-          "colors": [
-            "#000000"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             0,
             7
           ],
-          "comment": "Blackout"
+          "comment": "Blackout",
+          "color": "#000000"
         },
         {
-          "colors": [
-            "#ff0004"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             8,
             24
           ],
-          "comment": "R"
+          "comment": "R",
+          "color": "#ff0004"
         },
         {
-          "colors": [
-            "#33ff00"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             25,
             41
           ],
-          "comment": "G"
+          "comment": "G",
+          "color": "#33ff00"
         },
         {
-          "colors": [
-            "#0004ff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             42,
             57
           ],
-          "comment": "B"
+          "comment": "B",
+          "color": "#0004ff"
         },
         {
-          "colors": [
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             58,
             74
           ],
-          "comment": "W"
+          "comment": "W",
+          "color": "#ffffff"
         },
         {
-          "colors": [
-            "#ff0400",
-            "#2eff00"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             75,
             90
           ],
-          "comment": "RG"
+          "comment": "RG",
+          "color": "#ff0400"
         },
         {
-          "colors": [
-            "#ff0400",
-            "#0004ff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             91,
             107
           ],
-          "comment": "RB"
+          "comment": "RB",
+          "color": "#ff0400"
         },
         {
-          "colors": [
-            "#ff0400",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             108,
             123
           ],
-          "comment": "RW"
+          "comment": "RW",
+          "color": "#ff0400"
         },
         {
-          "colors": [
-            "#3bff00",
-            "#0400ff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             124,
             140
           ],
-          "comment": "GB"
+          "comment": "GB",
+          "color": "#3bff00"
         },
         {
-          "colors": [
-            "#3bff00",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             141,
             156
           ],
-          "comment": "GW"
+          "comment": "GW",
+          "color": "#3bff00"
         },
         {
-          "colors": [
-            "#0c00ff",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             157,
             173
           ],
-          "comment": "BW"
+          "comment": "BW",
+          "color": "#0c00ff"
         },
         {
-          "colors": [
-            "#ff0008",
-            "#3bff00",
-            "#0000ff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             174,
             189
           ],
-          "comment": "RGB"
+          "comment": "RGB",
+          "color": "#ff0008"
         },
         {
-          "colors": [
-            "#ff0008",
-            "#3bff00",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             190,
             206
           ],
-          "comment": "RGW"
+          "comment": "RGW",
+          "color": "#ff0008"
         },
         {
-          "colors": [
-            "#ff0008",
-            "#0000ff",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             207,
             222
           ],
-          "comment": "RBW"
+          "comment": "RBW",
+          "color": "#ff0008"
         },
         {
-          "colors": [
-            "#2aff00",
-            "#0000ff",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             223,
             239
           ],
-          "comment": "GBW"
+          "comment": "GBW",
+          "color": "#2aff00"
         },
         {
-          "colors": [
-            "#ff0000",
-            "#33ff00",
-            "#0004ff",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             240,
             255
           ],
-          "comment": "RGBW"
+          "comment": "RGBW",
+          "color": "#ff0000"
         }
       ]
     },
-    "5.Tilt": {
+    "channel155Tilt": {
+      "channelType": "Position",
+      "group": "Movement",
+      "function": "tilt",
       "name": "5.Tilt",
       "defaultValue": "50%",
       "fineChannelAliases": [
@@ -1179,206 +1033,163 @@
         }
       ]
     },
-    "Color Wheel 5": {
+    "colorWheel5": {
+      "channelType": "Color",
+      "group": "Color",
+      "function": "color-wheel",
       "name": "Color Wheel 5",
       "defaultValue": 66,
       "capabilities": [
         {
-          "colors": [
-            "#000000"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             0,
             7
           ],
-          "comment": "Blackout"
+          "comment": "Blackout",
+          "color": "#000000"
         },
         {
-          "colors": [
-            "#ff0004"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             8,
             24
           ],
-          "comment": "R"
+          "comment": "R",
+          "color": "#ff0004"
         },
         {
-          "colors": [
-            "#33ff00"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             25,
             41
           ],
-          "comment": "G"
+          "comment": "G",
+          "color": "#33ff00"
         },
         {
-          "colors": [
-            "#0004ff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             42,
             57
           ],
-          "comment": "B"
+          "comment": "B",
+          "color": "#0004ff"
         },
         {
-          "colors": [
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             58,
             74
           ],
-          "comment": "W"
+          "comment": "W",
+          "color": "#ffffff"
         },
         {
-          "colors": [
-            "#ff0400",
-            "#2eff00"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             75,
             90
           ],
-          "comment": "RG"
+          "comment": "RG",
+          "color": "#ff0400"
         },
         {
-          "colors": [
-            "#ff0400",
-            "#0004ff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             91,
             107
           ],
-          "comment": "RB"
+          "comment": "RB",
+          "color": "#ff0400"
         },
         {
-          "colors": [
-            "#ff0400",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             108,
             123
           ],
-          "comment": "RW"
+          "comment": "RW",
+          "color": "#ff0400"
         },
         {
-          "colors": [
-            "#3bff00",
-            "#0400ff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             124,
             140
           ],
-          "comment": "GB"
+          "comment": "GB",
+          "color": "#3bff00"
         },
         {
-          "colors": [
-            "#3bff00",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             141,
             156
           ],
-          "comment": "GW"
+          "comment": "GW",
+          "color": "#3bff00"
         },
         {
-          "colors": [
-            "#0c00ff",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             157,
             173
           ],
-          "comment": "BW"
+          "comment": "BW",
+          "color": "#0c00ff"
         },
         {
-          "colors": [
-            "#ff0008",
-            "#3bff00",
-            "#0000ff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             174,
             189
           ],
-          "comment": "RGB"
+          "comment": "RGB",
+          "color": "#ff0008"
         },
         {
-          "colors": [
-            "#ff0008",
-            "#3bff00",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             190,
             206
           ],
-          "comment": "RGW"
+          "comment": "RGW",
+          "color": "#ff0008"
         },
         {
-          "colors": [
-            "#ff0008",
-            "#0000ff",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             207,
             222
           ],
-          "comment": "RBW"
+          "comment": "RBW",
+          "color": "#ff0008"
         },
         {
-          "colors": [
-            "#2aff00",
-            "#0000ff",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             223,
             239
           ],
-          "comment": "GBW"
+          "comment": "GBW",
+          "color": "#2aff00"
         },
         {
-          "colors": [
-            "#ff0000",
-            "#33ff00",
-            "#0004ff",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             240,
             255
           ],
-          "comment": "RGBW"
+          "comment": "RGBW",
+          "color": "#ff0000"
         }
       ]
     },
-    "6.Tilt": {
+    "channel176Tilt": {
+      "channelType": "Position",
+      "group": "Movement",
+      "function": "tilt",
       "name": "6.Tilt",
       "defaultValue": "50%",
       "fineChannelAliases": [
@@ -1396,206 +1207,163 @@
         }
       ]
     },
-    "Color Wheel 6": {
+    "colorWheel6": {
+      "channelType": "Color",
+      "group": "Color",
+      "function": "color-wheel",
       "name": "Color Wheel 6",
       "defaultValue": 66,
       "capabilities": [
         {
-          "colors": [
-            "#000000"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             0,
             7
           ],
-          "comment": "Blackout"
+          "comment": "Blackout",
+          "color": "#000000"
         },
         {
-          "colors": [
-            "#ff0004"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             8,
             24
           ],
-          "comment": "R"
+          "comment": "R",
+          "color": "#ff0004"
         },
         {
-          "colors": [
-            "#33ff00"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             25,
             41
           ],
-          "comment": "G"
+          "comment": "G",
+          "color": "#33ff00"
         },
         {
-          "colors": [
-            "#0004ff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             42,
             57
           ],
-          "comment": "B"
+          "comment": "B",
+          "color": "#0004ff"
         },
         {
-          "colors": [
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             58,
             74
           ],
-          "comment": "W"
+          "comment": "W",
+          "color": "#ffffff"
         },
         {
-          "colors": [
-            "#ff0400",
-            "#2eff00"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             75,
             90
           ],
-          "comment": "RG"
+          "comment": "RG",
+          "color": "#ff0400"
         },
         {
-          "colors": [
-            "#ff0400",
-            "#0004ff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             91,
             107
           ],
-          "comment": "RB"
+          "comment": "RB",
+          "color": "#ff0400"
         },
         {
-          "colors": [
-            "#ff0400",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             108,
             123
           ],
-          "comment": "RW"
+          "comment": "RW",
+          "color": "#ff0400"
         },
         {
-          "colors": [
-            "#3bff00",
-            "#0400ff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             124,
             140
           ],
-          "comment": "GB"
+          "comment": "GB",
+          "color": "#3bff00"
         },
         {
-          "colors": [
-            "#3bff00",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             141,
             156
           ],
-          "comment": "GW"
+          "comment": "GW",
+          "color": "#3bff00"
         },
         {
-          "colors": [
-            "#0c00ff",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             157,
             173
           ],
-          "comment": "BW"
+          "comment": "BW",
+          "color": "#0c00ff"
         },
         {
-          "colors": [
-            "#ff0008",
-            "#3bff00",
-            "#0000ff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             174,
             189
           ],
-          "comment": "RGB"
+          "comment": "RGB",
+          "color": "#ff0008"
         },
         {
-          "colors": [
-            "#ff0008",
-            "#3bff00",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             190,
             206
           ],
-          "comment": "RGW"
+          "comment": "RGW",
+          "color": "#ff0008"
         },
         {
-          "colors": [
-            "#ff0008",
-            "#0000ff",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             207,
             222
           ],
-          "comment": "RBW"
+          "comment": "RBW",
+          "color": "#ff0008"
         },
         {
-          "colors": [
-            "#2aff00",
-            "#0000ff",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             223,
             239
           ],
-          "comment": "GBW"
+          "comment": "GBW",
+          "color": "#2aff00"
         },
         {
-          "colors": [
-            "#ff0000",
-            "#33ff00",
-            "#0004ff",
-            "#ffffff"
-          ],
           "type": "ColorPreset",
           "dmxRange": [
             240,
             255
           ],
-          "comment": "RGBW"
+          "comment": "RGBW",
+          "color": "#ff0000"
         }
       ]
     },
-    "1.Tilt Speed": {
+    "channel191TiltSpeed": {
+      "channelType": "Position",
+      "group": "Movement",
+      "function": "tilt",
       "name": "1.Tilt Speed",
       "defaultValue": 127,
       "capabilities": [
@@ -1610,7 +1378,10 @@
         }
       ]
     },
-    "2.Tilt Speed": {
+    "channel202TiltSpeed": {
+      "channelType": "Position",
+      "group": "Movement",
+      "function": "tilt",
       "name": "2.Tilt Speed",
       "defaultValue": 127,
       "capabilities": [
@@ -1625,7 +1396,10 @@
         }
       ]
     },
-    "3.Tilt Speed": {
+    "channel213TiltSpeed": {
+      "channelType": "Position",
+      "group": "Movement",
+      "function": "tilt",
       "name": "3.Tilt Speed",
       "defaultValue": 127,
       "capabilities": [
@@ -1640,7 +1414,10 @@
         }
       ]
     },
-    "4.Tilt Speed": {
+    "channel224TiltSpeed": {
+      "channelType": "Position",
+      "group": "Movement",
+      "function": "tilt",
       "name": "4.Tilt Speed",
       "defaultValue": 127,
       "capabilities": [
@@ -1655,7 +1432,10 @@
         }
       ]
     },
-    "5.Tilt Speed": {
+    "channel235TiltSpeed": {
+      "channelType": "Position",
+      "group": "Movement",
+      "function": "tilt",
       "name": "5.Tilt Speed",
       "defaultValue": 127,
       "capabilities": [
@@ -1670,7 +1450,10 @@
         }
       ]
     },
-    "6.Tilt Speed": {
+    "channel246TiltSpeed": {
+      "channelType": "Position",
+      "group": "Movement",
+      "function": "tilt",
       "name": "6.Tilt Speed",
       "defaultValue": 127,
       "capabilities": [
@@ -1685,7 +1468,10 @@
         }
       ]
     },
-    "Operating Modes": {
+    "operatingModes": {
+      "channelType": "Control",
+      "group": "Control",
+      "function": "control",
       "name": "Operating Modes",
       "defaultValue": 99,
       "capabilities": [
@@ -1722,7 +1508,10 @@
         }
       ]
     },
-    "1.Tilt fine": {
+    "channel261TiltFine": {
+      "channelType": "Position",
+      "group": "Movement",
+      "function": "tilt-fine",
       "name": "1.Tilt fine",
       "capabilities": [
         {
@@ -1734,7 +1523,10 @@
         }
       ]
     },
-    "2.Tilt fine": {
+    "channel272TiltFine": {
+      "channelType": "Position",
+      "group": "Movement",
+      "function": "tilt-fine",
       "name": "2.Tilt fine",
       "capabilities": [
         {
@@ -1746,7 +1538,10 @@
         }
       ]
     },
-    "3.Tilt fine": {
+    "channel283TiltFine": {
+      "channelType": "Position",
+      "group": "Movement",
+      "function": "tilt-fine",
       "name": "3.Tilt fine",
       "capabilities": [
         {
@@ -1758,7 +1553,10 @@
         }
       ]
     },
-    "4.Tilt fine": {
+    "channel294TiltFine": {
+      "channelType": "Position",
+      "group": "Movement",
+      "function": "tilt-fine",
       "name": "4.Tilt fine",
       "capabilities": [
         {
@@ -1770,7 +1568,10 @@
         }
       ]
     },
-    "5.Tilt fine": {
+    "channel305TiltFine": {
+      "channelType": "Position",
+      "group": "Movement",
+      "function": "tilt-fine",
       "name": "5.Tilt fine",
       "capabilities": [
         {
@@ -1782,7 +1583,10 @@
         }
       ]
     },
-    "6.Tilt fine": {
+    "channel316TiltFine": {
+      "channelType": "Position",
+      "group": "Movement",
+      "function": "tilt-fine",
       "name": "6.Tilt fine",
       "capabilities": [
         {
@@ -1799,83 +1603,83 @@
     {
       "name": "6-channel",
       "channels": [
-        "Dimmer",
-        "Shutter",
-        "Shows",
-        "Show Speed",
-        "LED Chases",
-        "LED Chase Speed"
+        "dimmer",
+        "shutter",
+        "shows",
+        "showSpeed",
+        "lEDChases",
+        "lEDChaseSpeed"
       ],
       "shortName": "6ch"
     },
     {
       "name": "12-channel",
       "channels": [
-        "1.Tilt",
-        "Color Wheel 1",
-        "2.Tilt",
-        "Color Wheel 2",
-        "3.Tilt",
-        "Color Wheel 3",
-        "4.Tilt",
-        "Color Wheel 4",
-        "5.Tilt",
-        "Color Wheel 5",
-        "6.Tilt",
-        "Color Wheel 6"
+        "channel71Tilt",
+        "colorWheel1",
+        "channel92Tilt",
+        "colorWheel2",
+        "channel113Tilt",
+        "colorWheel3",
+        "channel134Tilt",
+        "colorWheel4",
+        "channel155Tilt",
+        "colorWheel5",
+        "channel176Tilt",
+        "colorWheel6"
       ],
       "shortName": "12ch"
     },
     {
       "name": "14-channel",
       "channels": [
-        "Dimmer",
-        "Shutter",
-        "1.Tilt",
-        "Color Wheel 1",
-        "2.Tilt",
-        "Color Wheel 2",
-        "3.Tilt",
-        "Color Wheel 3",
-        "4.Tilt",
-        "Color Wheel 4",
-        "5.Tilt",
-        "Color Wheel 5",
-        "6.Tilt",
-        "Color Wheel 6"
+        "dimmer",
+        "shutter",
+        "channel71Tilt",
+        "colorWheel1",
+        "channel92Tilt",
+        "colorWheel2",
+        "channel113Tilt",
+        "colorWheel3",
+        "channel134Tilt",
+        "colorWheel4",
+        "channel155Tilt",
+        "colorWheel5",
+        "channel176Tilt",
+        "colorWheel6"
       ],
       "shortName": "14ch"
     },
     {
       "name": "27-channel",
       "channels": [
-        "Dimmer",
-        "Shutter",
-        "1.Tilt",
+        "dimmer",
+        "shutter",
+        "channel71Tilt",
         "1.Tilt fine",
-        "1.Tilt Speed",
-        "Color Wheel 1",
-        "2.Tilt",
+        "channel191TiltSpeed",
+        "colorWheel1",
+        "channel92Tilt",
         "2.Tilt fine",
-        "2.Tilt Speed",
-        "Color Wheel 2",
-        "3.Tilt",
+        "channel202TiltSpeed",
+        "colorWheel2",
+        "channel113Tilt",
         "3.Tilt fine",
-        "3.Tilt Speed",
-        "Color Wheel 3",
-        "4.Tilt",
+        "channel213TiltSpeed",
+        "colorWheel3",
+        "channel134Tilt",
         "4.Tilt fine",
-        "4.Tilt Speed",
-        "Color Wheel 4",
-        "5.Tilt",
+        "channel224TiltSpeed",
+        "colorWheel4",
+        "channel155Tilt",
         "5.Tilt fine",
-        "5.Tilt Speed",
-        "Color Wheel 5",
-        "6.Tilt",
+        "channel235TiltSpeed",
+        "colorWheel5",
+        "channel176Tilt",
         "6.Tilt fine",
-        "6.Tilt Speed",
-        "Color Wheel 6",
-        "Operating Modes"
+        "channel246TiltSpeed",
+        "colorWheel6",
+        "operatingModes"
       ],
       "shortName": "27ch"
     }
@@ -1902,6 +1706,6 @@
       "channelCount": 27
     }
   ],
-  "image": "/data/fixtures/ayra/ayra-ero-hexabeam.png",
+  "image": "ayra-ero-hexabeam.png",
   "manual": "/data/fixtures/ayra/ayra-ero-hexabeam.pdf"
 }
